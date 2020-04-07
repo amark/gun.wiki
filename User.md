@@ -173,7 +173,7 @@ Returns a reference to the gun root chain.
 ### Unexpected Behavior
 
 There is no callback called at this time to confirm successful logging out. 
-Personal recommendation of the author (@dletta) of this part of the documentation is to check if user._.sea exists after leave is called. If it no longer contains a keypair, you are succesfully logged out. It should be 'undefined' and a truth check would come back false.
+Personal recommendation of the author (@dletta) of this part of the documentation is to check if user._.sea exists after leave is called. If it no longer contains a keypair, you are successfully logged out. It should be 'undefined' and a truth check would come back false.
 
 ## User.delete
 
