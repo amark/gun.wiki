@@ -6,7 +6,7 @@ This is useful, because it lets you verify that data has not been changed even i
 
 Here is a quick example of how to get started:
 
-```
+```html
 <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gun/sea.js"></script>
 <script>
