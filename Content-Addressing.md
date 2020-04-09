@@ -28,3 +28,17 @@ gun.get('#').get(hash).put("hi");
 ```
 
 And you'll see an error that the hashes are not the same.
+
+You should be able to mix & match this, for instance, creating an immutable inbox:
+
+```
+gun.get('notfy@Alice/2020/1/1#').get(notificationHash)
+```
+
+This would let you send notifications to Alice that she could read that others cannot edit. If you do not want others to be able to read these notifications, you can encrypt them with a [key pair](SEA#quickstart).
+
+ > Note: If you want it to be anonymous, you can generate a throw-away key pair.
+
+Just remember, taking the hash is always the last operation. If you encrypt the message, you must take the hash of the encrypted message, not of the original message.
+
+Need help? Discuss this further on [the chat](http://chat.gun.eco/) and/or please update this wiki with new insights!
