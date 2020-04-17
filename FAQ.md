@@ -229,3 +229,40 @@ Gun.chain.onceComment = function(cb){
 Now gun.get('comment').onceComment(cb) only fires once with valid comment 
 
 <a href='FAQ#top'>Back to Top</a>
+
+-----------------
+
+A response to ["A Local-first Database"](https://jaredforsyth.com/posts/local-first-database-gun-js/) while it was in draft. Below sections cover a lot of subject areas and worth being added here until that article finalizes or this information is merged into the FAQ.
+
+This was taken from the chat room:
+
+Correctness:
+
+- "last write wins" is a nice summary, tho no such thing exists in a distributed system so may confuse some people or (what I'm concerned about) mislead them to assume incorrect classification.
+
+- Yes, consistency verification built in, our famous "Holy Grail" test is pretty cool at demonstrating this... wow 5 years ago: 1 of the first and most important things GUN does https://youtu.be/nG3yz1FsAxc?t=1800 
+
+- Preserve intent: The "CRDT" answer here should actually be moved up & replace the "last write win". Preserving intent is viewed as a good thing, and you say that GUN does do it, but at this layer GUN does not (lol, most of my comments will be "you said GUN does not do this, but it does", this is 1 of the few where I'm saying opposite, "you oversold GUN!"), but GUN is designed to allow other CRDTs run on top that DO preserve intent for specific use-cases, for example see a counter CRDT implemented in 12 lines of code (this should be mind boggling for anyone familiar with CRDTs) https://gun.eco/docs/Counter and remember, you additionally get for free all the networking mechanics built into GUN which for most CRDT implementations ignore.
+
+Cost:
+ - I'm not sure if I understand section. My comment would be just that "GUN peers can store only the data they want, or all data." (ie: Blockchain nodes must store all data vs. Master-Replica databases store only portions. GUN can do either)
+Network Transfer: Is the Big O(N) referencing total data or just the diff of data?
+- :open_mouth: what 12 tests failing?? Travis shows me 126 passing, 10 pending, 0 failures. Where did 130 come from!?
+- Committers: true core is pretty quiet & small, lots of modules collaborated on by many tho, they're just not in core.
+
+Flexibility:
+ - Up for mentioning `.set(` in the "no Arrays"? Then + `.open(`  loads nested data for you. ( https://gun.eco/docs/API#open )
+ - Used heavily with other _storage engines_ (indexedDB, file systems, blob/object stores, LevelDB, etc.) but yeah, dumping into MySQL/Mongo/etc. pretty pointless, either lose GUN perks or lose other DB's perks.
+ - :P nothing stops you from running GUN peer inside Dropbox/etc., haha, I actually do this. Dropbox then syncs the persisted GUN data to other machine. Tho yes, they'll conflict if both run at same time.
+ - Encryption is supported, but not automatic! 1 of the few "you oversold GUN" in my list. Data under your user graph is _signed_ but not encrypted unless you (or app dev) remembers to.
+ - Multiuser collab, yes majorly supported, please see the list of apps I mentioned in my first tag to you (Iris, old DTube PMs, Linked In example, Cale's video tutorial, etc.)
+ - Hmm, `LWW-Map` actually not too bad, I know I was just complaining about that above, but this seemed more accurate in thsi context
+ - Collaborative text been built on top a bunch of times :D check out (A) our cartoon explainer on this stuff https://gun.eco/explainers/school/class.html , (B) @nmaro's CRDT library on top of GUN for this https://github.com/nmaro/crdt-continuous-sequence (C) demo of it in a wiki editor here https://gun-preview.nmaro.now.sh/?id=collabtext (tho just noticed terribly slow currently, was fast few months ago) and (D) even early prototypes I demoed in 2016 ( https://www.youtube.com/watch?v=rci89p0o2wQ ) and (E) been working on a project in examples/docs.html that takes a slightly different approach that is more scalable but "cheats" a little, see my explanation at https://twitter.com/marknadal/status/1216976371617947649
+
+Production Ready:
+ - "no sync without central server" would highly confuse people GUN is centralized after couple paragraph before saying it is p2p. I think what should clarify is (A) browser-to-browser sync works if you have the WebRTC module added (B) without the WebRTC module you'd need to be connected to at least 1 of many _relay peers_ (again: not necessary if you are WebRTC connected, but WebRTC fails a lot so relay peers proxy *without* centralizing) to get live updates. For example of this, see https://www.youtube.com/watch?v=-FN_J3etdvY (wow, yet another 4~5 year old video!).
+ - https://github.com/amark/gun/wiki/FAQ#lost_password . And if possible, clarify that private graphs are allowed. Custom auth systems being built now, like Iris, and the new Houses system Cale/etc. working on. So we're very much designing for this. :) 
+
+Other Notes:
+ - valid point that all gun peers treat all protocol operations as allowed. I feel you present this in a negative light "oh you'll get spammed", if all peers enforce app-specific rules the whole network will be broken, walled gardened, incompatible, and siloed off, not useful to anyone. Now, that said (and my strong words for it!), many of the most popular apps are already doing this anyways, notabug (p2p reddit, quite popular, beware of content!) rejects any update not matching its schema (go1dfish even wrote custom typescript ports of GUN), and https://github.com/zrrrzzt/bullet-catcher frequently referenced by community on how to add custom rules.
+ - I think as others mentioned, IndexedDB very much supported https://gun.eco/docs/RAD#install
