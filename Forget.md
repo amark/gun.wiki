@@ -8,8 +8,10 @@ Try it yourself:
 2. gun.get('room-name<?60').set("Mark Nadal")
 3. gun.get('room-name<?60').map().once(console.log)
 
+Experiment with:
+
  - This tells SEA to hardcode 60 seconds (1 minute) expiry of records. (Set the limit you want, but it cannot be changed later unless new object, new soul with different limit).
- - Hyper mode: Combine it with [content hashed tables](./Content-Addressing)! `gun.get('room#name<?86400').get(hash).put(data)`! Nobody can edit, can only add, index forgets after 1 day.
+ - Hyper mode: Combine it with [content hashed tables](./Content-Addressing)! `gun.get('room#name<?86400').get(hash).put(data)`, nobody can edit, can only add, index forgets after 1 day.
  - Note: **data may still be stored on disk**, but it does stop them from syncing to other peers, we can deal with disk later.
 
 Now after 1min+ try reloading, and you'll see map().once not trigger old values!
