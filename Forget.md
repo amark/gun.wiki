@@ -5,8 +5,8 @@ Forget, omit, do not sync, etc. this is a new GUN + SEA enforced rule in `>=0.20
 Try it yourself:
 
 1. Run local peer, open 2 browsers.
-2. gun.get('room-name<?60').set("Mark Nadal")
-3. gun.get('room-name<?60').map().once(console.log)
+2. `gun.get('room-name<?60').set("Mark Nadal")`
+3. `gun.get('room-name<?60').map().once(console.log)`
 
 Experiment with:
 
