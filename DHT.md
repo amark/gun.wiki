@@ -51,12 +51,12 @@ Mark Nadal @amark 15:38
 it would be cool if we could combine "current subscribers" and the Radix DHT
 but I'm thinking current subscirbers = lots of high churn peers
 @JamieRez ROFL
-@rogowski and realistically the radix DHT is primarily about indexing superpeers that are sharding whole radix subsets
+@rogowski and realistically the radix DHT is primarily about indexing relay peers that are sharding whole radix subsets
 (so honestly... it wouldn't even be soul+key, it would just be... 'a', 'b', 'c', up to certain radix depth)
 @rogowski one of my other thoughts was storing that list of peers on the value
 as a unique set that is stringified into GUN rather than on its own
 so that way we avoid the whole "deleting data in GUN keeps tombstone" around issue
-now it might be possible two superpeers come online at same time, and both add themselves to the same radix prefix
+now it might be possible two relay peers come online at same time, and both add themselves to the same radix prefix
 and since they are stringifying the result, the concurrency would result in only 1 of the 2 being listed
 but I feel like that can be easily fixed
 by these peers have a heartbeat anyways
