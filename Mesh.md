@@ -56,7 +56,7 @@ but not necessarily daisy-chain or rebroadcast.
 so this means there are only directed "up" peers, broadcast "down" peers, and broadcast "shout" blind.
 an earbud might be directed "up" to a phone, and a phone directed "up" to a tower. This is hierarchical but can be represented instead as a directed mesh to unify mesh algorithms and routing algorithms.
 modeling things after the physical topology
-a user will usually be connected "directed up" to 3 towers. So I think AXE should by default have browsers connected to 3 superpeers.
+a user will usually be connected "directed up" to 3 towers. So I think AXE should by default have browsers connected to 3 relay peers.
 
 But what defines something as a tower or not, I'm hoping doesn't need to be some special option
 but simply as to whether other peers have "reached out" to connect to me.
