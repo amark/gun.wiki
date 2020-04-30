@@ -117,7 +117,7 @@ gun = (Gun = require('gun'))({web: require('http').createServer(Gun.serve(__dirn
 
 ### Where does data get stored?
 
-Unlike Bitcoin which has to store all data on all peers, GUN can have any peer store any (or all) data. What they actually store is usually decided by what data the peer is subscribed to (we'll cover this in the next sections). Relay peers, however, will try to opt into "superpeer" mode and store everything (if they can).
+Unlike Bitcoin which has to store all data on all peers, GUN can have any peer store any (or all) data. What they actually store is usually decided by what data the peer is subscribed to (we'll cover this in the next sections). Relay peers, however, will try to opt into "relay peer" mode and store everything (if they can).
 
 In browsers, data will get stored in `localStorage` by default, but an `indexedDB` adapter also exists using RAD (our Radix storage engine).
 
