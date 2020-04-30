@@ -32,7 +32,7 @@ Works with the RSE.
 
 ## IPFS
 
-In the future We foresee GUN using RSE with IPFS/Filecoin bindings not S3, as RSE will allow for easy super-peer storage-sharding (although I do not recommend people do sharding by default).
+In the future We foresee GUN using RSE with IPFS/Filecoin bindings not S3, as RSE will allow for easy relay-peer storage-sharding (although I do not recommend people do sharding by default).
 
 # Third Party Storage Solutions
 
