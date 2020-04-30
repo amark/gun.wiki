@@ -15,4 +15,4 @@ The RSE (Radix Storage Engine) will become the new default and will be productio
 
 The currently community-agreed upon custom storage engine is @d3x0r 's. We do not recommend using the Mongo/MySQL adapters, even though that is possible, simply because that is overkill and not the future - more like a toy example of integration.
 
-In the future We foresee GUN using RSE with IPFS/Filecoin bindings not S3, as RSE will allow for easy super-peer storage-sharding (although I do not recommend people do sharding by default).
+In the future We foresee GUN using RSE with IPFS/Filecoin bindings not S3, as RSE will allow for easy relay-peer storage-sharding (although I do not recommend people do sharding by default).
