@@ -29,6 +29,8 @@
 
 [Can i use .on with event.off as an alternative for .once?](#event.off)
 
+[Collaborative document or text editing?](#text)
+
 ***
 
 #### Is GUN a distributed database?<a name="is-gun-a-distributed-database"></a>
@@ -257,6 +259,9 @@ Flexibility:
  - Encryption is supported, but not automatic! 1 of the few "you oversold GUN" in my list. Data under your user graph is _signed_ but not encrypted unless you (or app dev) remembers to.
  - Multiuser collab, yes majorly supported, please see the list of apps I mentioned in my first tag to you (Iris, old DTube PMs, Linked In example, Cale's video tutorial, etc.)
  - Hmm, `LWW-Map` actually not too bad, I know I was just complaining about that above, but this seemed more accurate in thsi context
+
+#### Collaborative document or text editing?<a name="text"></a>
+
  - Collaborative text been built on top a bunch of times :D check out (A) our cartoon explainer on this stuff https://gun.eco/explainers/school/class.html , (B) @nmaro's CRDT library on top of GUN for this https://github.com/nmaro/crdt-continuous-sequence (C) demo of it in a wiki editor here https://gun-preview.nmaro.now.sh/?id=collabtext (tho just noticed terribly slow currently, was fast few months ago) and (D) even early prototypes I demoed in 2016 ( https://www.youtube.com/watch?v=rci89p0o2wQ ) and (E) been working on a project in examples/docs.html that takes a slightly different approach that is more scalable but "cheats" a little, see my explanation at https://twitter.com/marknadal/status/1216976371617947649
 
 Production Ready:
