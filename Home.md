@@ -1,7 +1,10 @@
-The GUN Documentation can be found at:
 
-[Latest GUN Documentation](https://gun.eco/docs)
 
-If you would like to help improve the docs, just edit this wiki and the website will update.
+# Deprecated !!!
+This Wiki as well as the Documentation has been moved to this 
 
-Thank you!
+[repo](https://github.com/Parables/amark-gun-wiki) to allow others to fork it and contribute to improving the docs. 
+
+[Read the Latest GUN Documentation with Dark Theme here]()
+
+Thank You
