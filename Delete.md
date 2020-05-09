@@ -23,6 +23,10 @@ Another way of thinking about deletion is that you're not removing the data, but
 
 If you have any more questions about removing data from gun, ping us on [Gitter](https://gitter.im/amark/gun) and we'll do our best to help out.
 
+Finally, do note that GUN is one of only a few systems that supports both mutable & immutable data in a decentralized environment. So if you have an object like `{a: "asdf"}` the `asdf` takes up 4 bytes. When it gets updated to `{a: "z"}` that string only takes up 1 byte. The *old* data is not kept unless you are using an immutable module or some append-only log for it.
+
+Meanwhile, for `{a: {...}}` if you `{a: null}` that, the sub-object will still "exist somewhere" in the universal graph. It is this stuff that future attempts on the storage adapter level will need to garbage collect, but this is not a priority for now as storage is cheap - unless you want to help contribute that sooner than later.
+
 ## Options
 
 Check out `lib/memdisk`, `lib/erase`, `lib/forget` (**Call for Help**: We need documentation for these modules!) are all adapters for deleting/discarding old or unused data. Depending on what your application needs are, one of them should work.
