@@ -1,10 +1,5 @@
+This wiki is where all the GUN website documentation comes from.
 
+You can read it here or on the website, but the website has some special features like rendering some markdown extensions to create interactive coding tutorials.
 
-# Deprecated !!!
-This Wiki as well as the Documentation has been moved to this 
-
-[repo](https://github.com/Parables/amark-gun-wiki) to allow others to fork it and contribute to improving the docs. 
-
-[Read the Latest GUN Documentation with Dark Theme here]()
-
-Thank You
+Please feel free to improve the docs itself, we need contributions!
