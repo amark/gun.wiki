@@ -1,10 +1,5 @@
-# !!! Attention !!!
-### Want to contribute to this Wiki?
+This wiki is where all the GUN website documentation comes from.
 
-[Fork it and send a pull request.](https://github.com/Parables/amark-gun-wiki)
+You can read it here or on the website, but the website has some special features like rendering some markdown extensions to create interactive coding tutorials.
 
-Please read docs at [gun.eco/docs](https://gun.eco/docs) !
-
-This wiki is has been moved to this [repo](https://github.com/Parables/amark-gun-wiki).
-
-# !!! Attention !!!
+Please feel free to improve the docs itself, we need contributions!
