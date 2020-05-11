@@ -1,4 +1,6 @@
-Gun works out of the box with React Native.
+GUN works out of the box with React Native.
+
+SEA & RAD are currently being improved to work by default in React Native, see how to configure storage in the RAD section below.
 
 We will show you how to build a mobile app version of the Hello World [example](https://gun.eco/docs/Hello-World) with live synchronization between the mobile and the web app.
 
@@ -79,12 +81,27 @@ react-native run-android
 react-native run-ios
 ```
 You should be able to see the Hello line update on both app and web page with a new name when you press Submit button on either side.
+
+
 # Development Tips
-## Long Term Storage
 
-In the browser, Gun will dump the graph into LocalStorage to achieve longer-term storage. On a Node server, it can dump into a JSON file or into another storage system via an adapter.
+## Storage
 
-In React Native, if you want to retain application data for either offline use or for long-term storage on the device itself, you can plug Gun into a few community-built adapters:
+In the browser, GUN will dump the graph into LocalStorage to achieve longer-term storage. in NodeJS, it uses RAD by default.
+
+In React Native, we need to configure GUN to use RAD with the React Native asyncStorage plugin:
+
+```
+// versions AFTER but not 0.2020.430
+var Gun = require('gun/gun');
+require('gun/lib/radix');
+require('gun/lib/radisk');
+require('gun/lib/store');
+require('gun/lib/rasyncstorage');
+var gun = Gun({store: RasyncStorage() });
+```
+
+ > These older community-contributed storage adapters have been deprecated:
 
 * [AsyncStorage](https://github.com/staltz/gun-asyncstorage) by [staltz](https://github.com/staltz)
 * [SQLite](https://github.com/sjones6/gun-react-native-sqlite) by [sjones6](https://github.com/sjones6)
