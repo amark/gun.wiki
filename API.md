@@ -832,7 +832,9 @@ Loads the full object once. It is the same as `open` but with the behavior of [`
 
 
 
-## <a name="then"></a> gun.then(cb)
+## <a name="then"></a> gun.then(cb) (not official yet)
+
+ > Could be buggy until official!
 
 > Warning: Not included by default! You must include it yourself via `require('gun/lib/then.js')` or `<script src="https://cdn.jsdelivr.net/npm/gun/lib/then.js"></script>`!
 
@@ -848,7 +850,9 @@ Returns a promise for you to use.
 
 
 
-## .promise(cb)
+## .promise(cb) (not official yet)
+
+ > Could be buggy until official!
 
 `.then(cb)` has a cousin of `.promise(cb)` which behaves the same way except that `resolved` is an object with:
 
