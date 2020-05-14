@@ -52,7 +52,7 @@ The store below is a simplified version of the official Svelte `writable` store.
 import Gun from "gun/gun"
 const gun = Gun()
 
-function gunStore(ref, methods = {}) {
+function customStore(ref, methods = {}) {
   const store = {}
   const subscribers = []
 
