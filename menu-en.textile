@@ -2,7 +2,7 @@
   <li>
     <a href="/" class="gunlogo">GUN DOCS</a>
   </li>
-  <li class="active has-sub" var="name">
+  <li class="active" var="name">
     <a href="/docs/Introduction">Getting Started :-)</a>
     <ul>
       <li>
@@ -30,13 +30,13 @@
       <li><a href="/docs/Crash-Course">Crash Course</a></li>
     </ul>
   </li>
-  <li class="active has-sub">
+  <li class="active">
     <a href="/">Learn</a>
     <ul>
-      <li class="active has-sub">
+      <li class="active">
         <a href="/">Tutorials</a>
         <ul>
-          <li class="active has-sub">
+          <li class="active">
             <a href="/docs/Todo-Dapp">Todo Dapp</a>
             <ul>
               <li><a href="/docs/Todo-Dapp#Peers">Peers!</a></li>
@@ -45,7 +45,7 @@
               <li><a href="/docs/Todo-Dapp#Deploy">Deploy</a></li>
             </ul>
           </li>
-          <li class="active has-sub">
+          <li class="active">
             <a href="/docs/Learn-Code">Learn to Code</a>
             <ul>
               <li><a href="/docs/Learn-Code#Step2">Step 2</a></li>
@@ -56,7 +56,7 @@
               <li><a href="/docs/Learn-Code#Step8">Step 8</a></li>
             </ul>
           </li>
-          <li class="active has-sub">
+          <li class="active">
             <a href="/docs/Basic-Todo-App-Tutorial">Basic Todo List</a>
             <ul>
               <li><a href="/docs/Basic-Todo-App-Tutorial#Step2">Add GUN</a></li>
@@ -198,7 +198,7 @@
       </li>
     </ul>
   </li>
-  <li class="active has-sub">
+  <li class="active">
     <a href="/docs/API">API</a>
     <ul>
       <li>
