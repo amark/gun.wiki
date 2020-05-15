@@ -208,10 +208,10 @@
             <a href="/docs/API#-core-api-">-- Core API --</a>
             <ul>
               <li><a href="/docs/API#options">Gun(options)</a></li>
-              <li><a href="/docs/API#gunputdata-callback">gun.put(data, callback)</a></li>
-              <li><a href="/docs/API#gungetkey">gun.get(key)</a></li>
-              <li><a href="/docs/API#-gunoptoptions">gun.opt(options)</a></li>
-              <li><a href="/docs/API#gunbackamount">gun.back(amount)</a></li>
+              <li><a href="/docs/API#-a-name-put-a-gun-put-data-callback-">gun.put(data, callback)</a></li>
+              <li><a href="/docs/API#-a-name-get-a-gun-get-key-">gun.get(key)</a></li>
+              <li><a href="/docs/API#-a-name-opt-a-gun-opt-options-">gun.opt(options)</a></li>
+              <li><a href="/docs/API#-a-name-back-a-gun-back-amount-">gun.back(amount)</a></li>
             </ul>
           </li>
 
