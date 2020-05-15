@@ -48,23 +48,23 @@
           <li class="active">
             <a href="/docs/Learn-Code">Learn to Code</a>
             <ul>
-              <li><a href="/docs/Learn-Code#Step2">Step 2</a></li>
-              <li><a href="/docs/Learn-Code#Step3">Step 3</a></li>
-              <li><a href="/docs/Learn-Code#Step4">Step 4</a></li>
-              <li><a href="/docs/Learn-Code#Step6">Step 6</a></li>
-              <li><a href="/docs/Learn-Code#Step7">Step 7</a></li>
-              <li><a href="/docs/Learn-Code#Step8">Step 8</a></li>
+              <li><a href="/docs/Learn-Code#step2">Step 2</a></li>
+              <li><a href="/docs/Learn-Code#step3">Step 3</a></li>
+              <li><a href="/docs/Learn-Code#step=Peers">Step 4</a></li>
+              <li><a href="/docs/Learn-Code#step=Deploy">Step 6</a></li>
+              <li><a href="/docs/Learn-Code#step=Thoughts">Step 7</a></li>
+              <li><a href="/docs/Learn-Code#step=Thoughts">Step 8</a></li>
             </ul>
           </li>
           <li class="active">
             <a href="/docs/Basic-Todo-App-Tutorial">Basic Todo List</a>
             <ul>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#Step2">Add GUN</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#Step3">Show the todos</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#Step4">Edit todos</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#Step5">Add a done state</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#Step6">Delete todos</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#Step7">Well done</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step2">Add GUN</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step3">Show the todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step=Peers">Edit todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#step=Deploy">Add a done state</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#e">Delete todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#other-questions">Well done</a></li>
             </ul>
           </li>
         </ul>
@@ -208,20 +208,21 @@
             <a href="/docs/API#-core-api-">-- Core API --</a>
             <ul>
               <li><a href="/docs/API#options">Gun(options)</a></li>
-              <li><a href="/docs/API#-a-name-put-a-gun-put-data-callback-">gun.put(data, callback)</a></li>
-              <li><a href="/docs/API#-a-name-get-a-gun-get-key-">gun.get(key)</a></li>
-              <li><a href="/docs/API#-a-name-opt-a-gun-opt-options-">gun.opt(options)</a></li>
-              <li><a href="/docs/API#-a-name-back-a-gun-back-amount-">gun.back(amount)</a></li>
+              <li><a href="/docs/API#gunputdata-callback">gun.put(data, callback)</a></li>
+              <li><a href="/docs/API#gungetkey">gun.get(key)</a></li>
+              <li><a href="/docs/API#-gunoptoptions">gun.opt(options)</a></li>
+              <li><a href="/docs/API#gunbackamount">gun.back(amount)</a></li>
             </ul>
           </li>
 
           <li>
             <a href="/docs/API#-main-api-">-- Main API --</a>
             <ul>
-              <li><a href="/docs/API#-a-name-on-a-gun-on-callback-option-">gun.on(callback, option)</a></li>
-              <li><a href="/docs/API#-a-name-once-a-gun-once-callback-option-">gun.once(callback, option)</a></li>
-              <li><a href="/docs/API#-a-name-set-a-gun-set-data-callback-">gun.set(data, callback)</a></li>
-              <li><a href="/docs/API#-a-name-map-a-gun-map-callback-">gun.map(callback)</a></li>
+              <li><a href="/docs/API#-gunoncallback-option">gun.on(callback, option)</a></li>
+              <li><a href="/docs/API#-gunoncecallback-option">gun.once(callback, option)</a></li>
+              <li>
+                <a href="/docs/API#gunsetdata-callback">gun.set(data, callback) gun.map(callback)</a>
+              </li>
             </ul>
           </li>
 
