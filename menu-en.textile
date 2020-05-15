@@ -218,11 +218,10 @@
           <li>
             <a href="/docs/API#-main-api-">-- Main API --</a>
             <ul>
-              <li><a href="/docs/API#-gunoncallback-option">gun.on(callback, option)</a></li>
-              <li><a href="/docs/API#-gunoncecallback-option">gun.once(callback, option)</a></li>
-              <li>
-                <a href="/docs/API#gunsetdata-callback">gun.set(data, callback) gun.map(callback)</a>
-              </li>
+              <li><a href="/docs/API#-a-name-on-a-gun-on-callback-option-">gun.on(callback, option)</a></li>
+              <li><a href="/docs/API#-a-name-once-a-gun-once-callback-option-">gun.once(callback, option)</a></li>
+              <li><a href="/docs/API#-a-name-set-a-gun-set-data-callback-">gun.set(data, callback)</a></li>
+              <li><a href="/docs/API#-a-name-map-a-gun-map-callback-">gun.map(callback)</a></li>
             </ul>
           </li>
 
