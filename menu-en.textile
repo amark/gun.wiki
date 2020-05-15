@@ -59,12 +59,12 @@
           <li class="active has-sub">
             <a href="/docs/Basic-Todo-App-Tutorial">Basic Todo List</a>
             <ul>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#step2">Add GUN</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#step3">Show the todos</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#step=Peers">Edit todos</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#step=Deploy">Add a done state</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#e">Delete todos</a></li>
-              <li><a href="/docs/Basic-Todo-App-Tutorial#other-questions">Well done</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#Step2">Add GUN</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#Step3">Show the todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#Step4">Edit todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#Step5">Add a done state</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#Step6">Delete todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Tutorial#Step7">Well done</a></li>
             </ul>
           </li>
         </ul>
