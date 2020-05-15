@@ -2,7 +2,7 @@
   <li>
     <a href="/" class="gunlogo">GUN DOCS</a>
   </li>
-  <li class="active has-sub" var="name">
+  <li class="active" var="name">
     <a href="/docs/Introduction">Primeros pasos</a>
     <ul>
       <li>
@@ -31,7 +31,7 @@
       <li><a href="/docs/Crash-Course">Curso intensivo</a></li>
     </ul>
   </li>
-  <li class="active has-sub">
+  <li class="active">
     <a href="/">Aprender</a>
     <ul>
       <li>
@@ -137,7 +137,7 @@
       </li>
     </ul>
   </li>
-  <li class="active has-sub">
+  <li class="active">
     <a href="/">API</a>
     <ul>
       <li>
