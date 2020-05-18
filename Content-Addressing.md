@@ -1,4 +1,4 @@
-A hash is a short yet unique "fingerprint" of your data. It can be used as a name that is self-referencing to itself, frozen at some point in time. For instance, if the data were to change, then it would also get a new name.
+A hash is a short yet unique "fingerprint" (see the [cartoon explainers](./Cartoon-Cryptography#signatures)) of your data. It can be used as a name that is self-referencing to itself, frozen at some point in time. For instance, if the data were to change, then it would also get a new name.
 
 This is useful, because it lets you verify that data has not been changed even if it is in a public place. And using [SEA](./SEA) with GUN, it prevent peers from changing the data if some name/key combo of `'#'+hash` is used.
 
