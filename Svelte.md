@@ -4,10 +4,57 @@
 ## Quick example
 If you would rather get started without understanding the internals of a binding between GUN data and Svelte components here is your quick and easy setup guide:
 
+1. Initialize GUN
+
+```javascript
+// ./src/gun.js
+import Gun from "gun/gun"
+
+Gun.chain.subscribe = function(publish) {
+  var gun = this
+  var at = gun._
+  var isMap = !!at && !!at.back && !!at.back.each
+
+  if (isMap) {
+    var store = new Map()
+    publish(Array.from(store))
+    gun = gun.on((data, _key, as) => {
+      var key = _key || Gun.node.soul(data) || as.via.soul
+      if (data === null) {
+        store.delete(key)
+      } else {
+        store.set(key, data)
+      }
+      publish(Array.from(store))
+    })
+  } else {
+    gun = gun.on(data => publish(data))
+  }
+
+  return gun.off()
+}
+export const gun = Gun()
+export default Gun
 ```
 
-### 
+2. Use GUN directly in Svelte components
+```html
+// ./src/App.svelte
+<script>
+import { gun } from "./gun"
+const cats = gun.get("pets").get("cats").map()
 
+let catName = ""
+</script>
+
+{#each $cats as [key, cat]}
+<div key={key} id={key}>{cat.name}</div>
+{/each}
+
+<input bind:value={catName} on:submit={() => cats.set({ name: catName }) />
+```
+
+# In-depth guide
 
  > Check out [Svelte GUN chat](https://github.com/vnglst/svelte-gundb-chat) for a good starting example!
 
@@ -15,11 +62,8 @@ Svelte has an [approach to reactivity](https://svelte.dev/blog/svelte-3-rethinki
 
 Check out the examples below or try your hand in at a simple [Todos example with the Svelte REPL](https://svelte.dev/repl/634ff063c3424bb9a203bd38cbaa2d73?version=3.16.4)
 
-## The easy way: Create an extension to the GUN chain API
 
-
-
-## The hard way: Create your own gun bindings
+#" Create your own GUN bindings
 Sometimes you would rather use a store to do additional processing of Gun data, for example to render a date with a specific format.
 
 We have two recommended approaches to bind data to GUN with custom stores. One for use directly in Svelte components and one for writing stores that can be reused across components.
