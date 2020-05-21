@@ -42,8 +42,8 @@ export default Gun
 
 2. Use GUN directly in Svelte components
 ```html
-// ./src/App.svelte
 <script>
+// ./src/App.svelte
 import { gun } from "./gun"
 const cats = gun.get("pets").get("cats").map()
 
