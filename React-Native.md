@@ -25,12 +25,10 @@ import SEA from 'gun/sea'
 import 'gun/lib/radix.js'
 import 'gun/lib/radisk.js'
 import 'gun/lib/store.js'
-import Store from 'gun/lib/ras.js'
+import asyncStore from 'gun/lib/ras.js'
 
 // Warning: Android AsyncStorage has 6mb limit by default!
-const asyncStore = Store({AsyncStorage});
-//start gun
-Gun({ store: asyncStore })
+Gun({ store: asyncStore({ AsyncStorage }) })
 ```
 
 To see a working example, check out [this repo](https://github.com/gooddollar/gun-webcrypto-react-native).
