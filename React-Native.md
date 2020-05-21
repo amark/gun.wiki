@@ -123,6 +123,20 @@ Let's say you've got a GUN relay running on a NodeJS process on your machine; wh
 const gun = new Gun("http://192.168.0.01:8765/gun"); // example, replace with your IP!
 ```
 
+## Notes
+
+Like NodeJS we need to shim WebCrypto, we do this with the webview bridge. `isomorphic-webcrypto` can also work but lacks in performance and has issues with encrypting large files. Some of the performance issues are related to the javascript engine, which can be improved by switching to JIT enabled versions of v8 or jsc:
+- [react-native-v8](https://www.npmjs.com/package/react-native-v8)
+- optimized for speed and space: [android-v8-nointl-jit](https://www.npmjs.com/package/v8-android-jit-nointl)
+
+Also, you can pass any storage plugin to the Store that implements the AsyncStorage setItem/getItem API.
+
+ > Request! We're looking for a contributor to enable Expo support & write a higher-performance and no-limit based RAD storage plugin using one of the following:
+
+ - https://docs.expo.io/versions/latest/sdk/filesystem/ 
+ - https://github.com/itinance/react-native-fs
+ - https://github.com/benwixen/react-native-filesystem
+
 ## Old
 
 These older community-contributed storage adapters have been deprecated:
