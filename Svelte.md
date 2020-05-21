@@ -51,10 +51,10 @@ let catName = ""
 </script>
 
 {#each $cats as [key, cat]}
-<div key={key} id={key}>{cat.name}</div>
+    <div key={key} id={key}>{cat.name}</div>
 {/each}
 
-<input bind:value={catName} on:submit={() => cats.set({ name: catName }) />
+<input bind:value={catName} on:submit={() => cats.set({ name: catName })} />
 ```
 
 # In-depth guide
