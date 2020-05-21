@@ -2,7 +2,10 @@
 
 
 ## Quick example
-If you would rather get started without understanding the internals of a binding between GUN data and Svelte components here is your quick and easy setup guide:
+If you would rather get started without understanding the internals of a binding between GUN data and Svelte components here is your quick and easy setup guide.
+
+> See this approach in action in the [Svelte REPL](https://svelte.dev/repl/3c87b6cae4da4382b02d85c961490719?version=3.22.3)
+
 
 1. Initialize GUN
 
