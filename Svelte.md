@@ -1,12 +1,28 @@
 # Want to use GUN with Svelte?
 
+
+## Quick example
+If you would rather get started without understanding the internals of a binding between GUN data and Svelte components here is your quick and easy setup guide:
+
+```
+
+### 
+
+
  > Check out [Svelte GUN chat](https://github.com/vnglst/svelte-gundb-chat) for a good starting example!
 
 Svelte has an [approach to reactivity](https://svelte.dev/blog/svelte-3-rethinking-reactivity) that couples very well with GUN, since you are able to use gun directly as a store within Svelte components. As a result, you can easily bind GUN data to Svelte in a way that feels like vanilla JavaScript, and is similar to the vanilla examples used in most of GUNs documentation.
 
 Check out the examples below or try your hand in at a simple [Todos example with the Svelte REPL](https://svelte.dev/repl/634ff063c3424bb9a203bd38cbaa2d73?version=3.16.4)
 
-We have two recommended approaches to bind data to GUN. One for use directly in Svelte components and one for writing stores that can be reused across components.
+## The easy way: Create an extension to the GUN chain API
+
+
+
+## The hard way: Create your own gun bindings
+Sometimes you would rather use a store to do additional processing of Gun data, for example to render a date with a specific format.
+
+We have two recommended approaches to bind data to GUN with custom stores. One for use directly in Svelte components and one for writing stores that can be reused across components.
 
 #### Using GUN in a single component
 The recommended approach to bind GUN data directly to a Svelte component is this:
