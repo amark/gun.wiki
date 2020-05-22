@@ -37,9 +37,9 @@
       <li>
         <a href="/">Tutoriales</a>
         <ul>
-          <li><a href="/docs/Todo-Dapp">Lista de tareas Dapp</a></li>
-          <li><a href="/">Aprende a codificar</a></li>
-          <li><a href="/">Lista de tareas básicas</a></li>
+          <li class="active"><a href="/docs/Todo-Dapp">Lista de tareas Dapp</a></li>
+          <li class="active"><a href="/docs/Learn-Code">Aprende a programar</a></li>
+          <li class="active"><a href="/docs/Basic-Todo-App-Tutorial">Lista de tareas básicast</a></li>
         </ul>
       </li>
       <li>
