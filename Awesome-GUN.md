@@ -132,6 +132,7 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
 - [gun-ui-gauge](https://github.com/Stefdv/gun-ui-gauge)
   - (Still under development to fit the latest Gun version ( 0.9.x ) )
   - Add a GunDB controlled gauge to your webpage ~ By [Stefdv](https://github.com/Stefdv)
+- [Node-RED](https://github.com/TotallyInformation/node-red-contrib-gun-db) ~ By [TotallyInformation](https://github.com/TotallyInformation)
 
 ## Alternative Implementations
 
