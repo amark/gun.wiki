@@ -19,7 +19,7 @@ Now in your app initiate GUN like so:
 
 ```
 // Only works in GUN v0.2020.520+
-import {AsyncStorage} from 'react-native'
+import AsyncStorage from "@react-native-community/async-storage";
 import Gun from 'gun/gun'
 import SEA from 'gun/sea'
 import 'gun/lib/radix.js'
