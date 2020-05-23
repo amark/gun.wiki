@@ -7,7 +7,7 @@ GUN works out of the box with React Native.
 SEA & RAD require special configuration for React Native that currently do not work with Expo, so please make sure you follow these instructions:
 
 ```
-npm install --save buffer text-encoding react-native-webview react-native-webview-bridge react-native-webview-crypto react-native-get-random-values
+npm install --save buffer text-encoding react-native-webview react-native-webview-bridge react-native-webview-crypto react-native-get-random-values @react-native-community/async-storage
 react-native link
 ```
 
