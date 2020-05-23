@@ -61,14 +61,11 @@
           <li>
             <a href="/docs/React-Native">React Native</a>
             <ul>
-              <li><a href="/docs/React-Native#prerequisites">Prerequisites</a></li>
-              <li><a href="/docs/React-Native#web-hello-world">Web Hello World</a></li>
-              <li><a href="/docs/React-Native#react-native-dev-environment">React Native Dev Environment</a></li>
-              <li><a href="/docs/React-Native#hello-world-gun-in-react-native">Hello World GUN in React Native</a></li>
-              <li><a href="/docs/React-Native#development-tipss">Development Tips</a></li>
-              <li><a href="/docs/React-Native#long-term-storage">Long Term Storage</a></li>
-              <li><a href="/docs/React-Native#local-development">Long Term Storage</a></li>
-              <li><a href="/docs/React-Native#example-application">Example Application</a></li>
+              <li><a href="/docs/React-Native#dependencies">Dependencies</a></li>
+              <li><a href="/docs/React-Native#tutorial">Tutorial</a></li>
+              <li><a href="/docs/React-Native#step-1">Step 1</a></li>
+              <li><a href="/docs/React-Native#step-2-react-native-dev-environment">Step 2: React Native Dev Environment</a></li>
+              <li><a href="/docs/React-Native#local-development">Local Development</a></li>
             </ul>
           </li>
           <li><a href="/docs/Using-Amazon-S3-for-Storage">AWS S3</a></li>
