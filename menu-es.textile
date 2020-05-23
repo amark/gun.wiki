@@ -42,17 +42,39 @@
           <li class="active"><a href="/docs/Basic-Todo-App-Tutorial">Lista de tareas básicast</a></li>
         </ul>
       </li>
+
       <li>
-        <a href="/">Guías</a>
+        <a href="/docs/Graph-Guide">Guides</a>
         <ul>
-          <li><a href="/">Introducción a los gráficos</a></li>
-          <li><a href="/">Lista de tareas básicas</a></li>
-          <li><a href="/">React Native</a></li>
-          <li><a href="/">AWS S3</a></li>
-          <li><a href="/">Ejemplo de blog</a></li>
-          <li><a href="/">React</a></li>
-          <li><a href="/">dWeb: la web descentralizada</a></li>
-          <li><a href="/">Privacidad: lo que necesita saber</a></li>
+          <li><a href="/docs/Graph-Guide">Intro to Graphs</a></li>
+          <li>
+            <a href="/docs/Basic-Todo-App-Guide">Basic Todo List</a>
+            <ul>
+              <li><a href="/docs/Basic-Todo-App-Guide#the-basic-html">Intro to Graphs</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#add-gun">Add GUN</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#show-the-todos">Show the todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#edit-todos">Edit todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#add-a-done-state">Add a done state</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#delete-todos">Delete todos</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#now-refresh-the-browser">Now refresh the browser</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#the-full-code">The full code</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="/docs/React-Native">React Native</a>
+            <ul>
+              <li><a href="/docs/React-Native#dependencies">Dependencias</a></li>
+              <li><a href="/docs/React-Native#tutorial">Tutorial</a></li>
+              <li><a href="/docs/React-Native#step-1">Paso 1</a></li>
+              <li><a href="/docs/React-Native#step-2-react-native-dev-environment">Paso 2: React Native entorno de desarrollo</a></li>
+              <li><a href="/docs/React-Native#local-development">Desarrollo local</a></li>
+            </ul>
+          </li>
+          <li><a href="/docs/Using-Amazon-S3-for-Storage">AWS S3</a></li>
+          <li><a href="/docs/Design-Examples">Ejemplo de blog</a></li>
+          <li><a href="/docs/React-Tutorial">React</a></li>
+          <li><a href="/docs/dWeb-The-Decentralized-Web">dWeb: la web descentralizada</a></li>
+          <li><a href="/docs/Privacy-What-You-Need-To-Know">Privacidad: lo que necesita saber</a></li>
         </ul>
       </li>
       <li><a href="/">Preguntas frecuentes</a></li>
