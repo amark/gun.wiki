@@ -54,7 +54,7 @@ It is now easy to iterate through our list of people.
 
 ```javascript
 // Note: `.val` changed to `.once`
-people.map().val(function(person){
+people.map().once(function(person){
   console.log("The person is", person);
 });
 ```
@@ -79,7 +79,8 @@ var company = gun.get('startup/hype').put({
 Now let's read it out!
 
 ```javascript
-company.val(function(startup){
+// `.val` changed to `.once`
+company.once(function(startup){
   console.log("The startup:", startup);
 });
 ```
@@ -90,7 +91,7 @@ So what if you want to actually access the city property on the company's addres
 
 ```javascript
 // Note: `.val` changed to `.once`
-company.get('address').get('city').val(function(value, key){
+company.get('address').get('city').once(function(value, key){
   console.log("What is the city?", value);
 });
 ```
@@ -135,7 +136,7 @@ Finally, let's read some data out. Starting with getting a key/value, then navig
 
 ```javascript
 // Note: `.val` changed to `.once`
-gun.get('person/alice').get('spouse').get('employer').get('employees').map().get('name').val(function(data, key){
+gun.get('person/alice').get('spouse').get('employer').get('employees').map().get('name').once(function(data, key){
   console.log("The employee's", key, data);
 });
 ```
