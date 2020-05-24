@@ -66,11 +66,19 @@
               <li><a href="/docs/React-Native#step-1">Step 1</a></li>
               <li><a href="/docs/React-Native#step-2-react-native-dev-environment">Step 2: React Native Dev Environment</a></li>
               <li><a href="/docs/React-Native#local-development">Local Development</a></li>
+              <li><a href="/docs/React-Native#notes">Notest</a></li>
+              <li><a href="/docs/React-Native#old">Old</a></li>
             </ul>
           </li>
           <li><a href="/docs/Using-Amazon-S3-for-Storage">AWS S3</a></li>
           <li><a href="/docs/Design-Examples">Blog Example</a></li>
-          <li><a href="/docs/React-Tutorial">React</a></li>
+          <li>
+            <a href="/docs/React-Tutorial">React</a>
+            <ul>
+              <li><a href="/docs/React-Tutorial#intro-to-decentralized-databases-with-gun">Intro to Decentralized Databases with GUN</a></li>
+              <li><a href="/docs/React-Tutorial#a-working-example">A Working Example</a></li>
+            </ul>
+          </li>
           <li><a href="/docs/dWeb-The-Decentralized-Web">dWeb: The Decentralized Web</a></li>
           <li><a href="/docs/Privacy-What-You-Need-To-Know">Privacy: What You Need To Know</a></li>
         </ul>
