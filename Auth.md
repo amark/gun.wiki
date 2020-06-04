@@ -1,12 +1,12 @@
-So you want to build a decentralized Twitter with end-to-end encryption, that works right in the browser? All with MIT licensed Open Source code?
+So you want to build a decentralized Twitter with cryptographic verification and that works right in the browser? All with MIT licensed Open Source code?
 
-Then you've come to the right spot. First, watch these 1 minute explainer videos on how cryptography works:
+Then you've come to the right spot. First, watch these 1 minute cartoon explainer videos on how cryptography works:
 
-<a href="https://gun.eco/explainers/data/security.html" title="2 min demo of auth"><img src="http://img.youtube.com/vi/ccKThyaDR30/0.jpg" width="425px"></a>
+<a href="./Cartoon-Cryptography"><img src="http://img.youtube.com/vi/ccKThyaDR30/0.jpg" width="100%"></a>
 
-Second, thanks to the work of [@mhelander](https://github.com/mhelander) on the SEA (Security, Encryption, Authorization) framework, your app will use the latest native Web Crypto API for all the functions explained in the video series, like ECDSA, PBKDF2, AES, and more. Here is a demo of it working in action:
+Second, thanks to the work of [@mhelander](https://github.com/mhelander) on SEA (Security, Encryption, Authorization), your app will use the latest native Web Crypto API for all the functions explained in the video series, like ECDSA, PBKDF2, AES, and more. Here is a demo of it working in action:
 
-<a href="https://youtu.be/52Z72bDCtMU" title="2 min demo of auth"><img src="http://img.youtube.com/vi/52Z72bDCtMU/0.jpg" width="425px"></a>
+<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://youtu.be/52Z72bDCtMU" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
 
 To get started building your app, just include SEA in your app:
 
@@ -48,7 +48,7 @@ Finally, you can then save data to their account that nobody else can write to, 
 
 ```javascript
 var alice = {name: "Alice"};
-alice.boss = {name: "Fluffy", species: "Kitty", slave: alice};
+alice.boss = {name: "Fluffy", species: "Kitty", peon: alice};
 user.get('profile').put(alice);
 ```
 
@@ -57,16 +57,14 @@ When it is stored on disk or sent over the wire, it uses cryptographic signature
 And then when you use GUN to read the data, it automatically verifies the data for you:
 
 ```javascript
-user.get('profile').get('boss').get('slave').get('name').once(function(data){
-  console.log("The boss's slave's name is:", data); // Alice
+user.get('profile').get('boss').get('peon').get('name').once(function(data){
+  console.log("The boss's peon's name is:", data); // Alice
 });
 ```
 
 Try running it yourself at https://codepen.io/anon/pen/QajxOz?editors=1012 !
 
-Now that you have P2P identities, we will combine it to create a list of tweets from the user:
-
-To do this, [follow along the 5 minute interactive P2P tutorial](https://gun.eco/docs/Todo-Dapp)!
+Now that you have P2P identities, we will combine it to create a list of tweets from the user - [follow along the 5 minute interactive P2P tutorial](https://gun.eco/docs/Todo-Dapp)!
 
 Now you have built a fully decentralized app with GUN, congratulations! Check out the rest of the docs to learn more, like how to synchronize your data with other peers or about the rest of the API.
 
