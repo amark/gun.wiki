@@ -215,6 +215,7 @@
               <li><a href="/docs/API#-gunbye">gun.bye()</a></li>
               <li><a href="/docs/API#-gunlatercb-seconds">gun.later(cb, seconds)</a></li>
               <li><a href="/docs/API#-gununsetnode">gun.unset(node)</a></li>
+              <li><a href="/docs/Forget">Forget (experimental)</a></li>
             </ul>
           </li>
 
