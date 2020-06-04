@@ -199,6 +199,7 @@
               <li><a href="/">gun.bye()</a></li>
               <li><a href="/">gun.later(cb, seconds)</a></li>
               <li><a href="/">gun.unset(node)</a></li>
+              <li><a href="/docs/Forget">Forget (experimental)</a></li>
             </ul>
           </li>
 
