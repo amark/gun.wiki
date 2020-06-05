@@ -85,7 +85,7 @@
       </li>
       <li><a href="/docs/FAQ">FAQ</a></li>
       <li>
-        <a href="/">How</a>
+        <a href="/docs/">How</a>
         <ul>
           <li><a href="/docs/How-to-Run-A-GUN-Server">How to Run A GUN Server</a></li>
           <li><a href="/docs/Partials-and-Circular-References">How Writes Work</a></li>
@@ -105,13 +105,13 @@
         </ul>
       </li>
       <li>
-        <a href="/">Why</a>
+        <a href="/docs/">Why</a>
         <ul>
           <li><a href="/docs/100000-ops-sec-in-IE6-on-2GB-Atom-CPU">Why Performance Matters</a></li>
         </ul>
       </li>
       <li>
-        <a href="/">Who</a>
+        <a href="/docs/">Who</a>
         <ul>
           <li><a href="/docs/Help">How to Help</a></li>
           <li><a href="/docs/Contributing">How to Contribute</a></li>
@@ -119,14 +119,14 @@
         </ul>
       </li>
       <li>
-        <a href="/">What</a>
+        <a href="/docs/">What</a>
         <ul>
           <li><a href="/docs/Roadmap">Roadmap</a></li>
           <li><a href="/docs/Why-GUN-Won%27t-Shut-Down">Why GUN Won't Shut Down</a></li>
         </ul>
       </li>
       <li>
-        <a href="/">Architecture</a>
+        <a href="/docs/">Architecture</a>
         <ul>
           <li>
             <a href="/docs/Porting-GUN">How to Port GUN</a>
@@ -256,7 +256,7 @@
       </li>
       <li><a href="/docs/JOY">JOY API</a></li>
       <li>
-        <a href="/">Adapters</a>
+        <a href="/docs/">Adapters</a>
         <ul>
           <li>
             <a href="/docs/Storage">Storage</a>
