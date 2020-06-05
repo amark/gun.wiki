@@ -32,10 +32,10 @@
     </ul>
   </li>
   <li class="active">
-    <a href="/">Aprender</a>
+    <a href="/docs/Todo-Dapp">Aprender</a>
     <ul>
       <li>
-        <a href="/">Tutoriales</a>
+        <a href="/docs/Todo-Dapp">Tutoriales</a>
         <ul>
           <li class="active"><a href="/docs/Todo-Dapp">Lista de tareas Dapp</a></li>
           <li class="active"><a href="/docs/Learn-Code">Aprende a programar</a></li>
