@@ -34,7 +34,7 @@
     <a href="/docs/Todo-Dapp">Learn</a>
     <ul>
       <li class="active">
-        <a href="/docs/">Tutorials</a>
+        <a href="/docs/Todo-Dapp">Tutorials</a>
         <ul>
           <li class="active"><a href="/docs/Todo-Dapp">Todo Dapp</a></li>
           <li class="active"><a href="/docs/Learn-Code">Learn to Code</a></li>
