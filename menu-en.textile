@@ -31,7 +31,7 @@
     </ul>
   </li>
   <li class="active">
-    <a href="/">Learn</a>
+    <a href="/docs/">Learn</a>
     <ul>
       <li class="active">
         <a href="/docs/">Tutorials</a>
