@@ -29,6 +29,12 @@ gun.get('#').get(hash).put("hi");
 
 And you'll see an error that the hashes are not the same.
 
+You can also make your data organized and searchable using RAD:
+
+```
+gun.get('#anything').get('2020-06-06-keyword#'+hash).put('hello world')
+```
+
 You should be able to mix & match this, for instance, creating an immutable inbox:
 
 ```
