@@ -79,6 +79,13 @@
               <li><a href="/docs/React-Tutorial#a-working-example">A Working Example</a></li>
             </ul>
           </li>
+          <li>
+            <a href="/docs/Svelte">React</a>
+            <ul>
+              <li><a href="/docs/Svelte#guide">Guide</a></li>
+              <li><a href="/docs/Svelte#tutorial">Tutorial</a></li>
+            </ul>
+          </li>
           <li><a href="/docs/dWeb-The-Decentralized-Web">dWeb: The Decentralized Web</a></li>
           <li><a href="/docs/Privacy-What-You-Need-To-Know">Privacy: What You Need To Know</a></li>
         </ul>
