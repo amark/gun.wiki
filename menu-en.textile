@@ -80,7 +80,7 @@
             </ul>
           </li>
           <li>
-            <a href="/docs/Svelte">React</a>
+            <a href="/docs/Svelte">Svelte</a>
             <ul>
               <li><a href="/docs/Svelte#guide">Guide</a></li>
               <li><a href="/docs/Svelte#tutorial">Tutorial</a></li>
