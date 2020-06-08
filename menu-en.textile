@@ -48,7 +48,7 @@
           <li>
             <a href="/docs/Basic-Todo-App-Guide">Basic Todo List</a>
             <ul>
-              <li><a href="/docs/Basic-Todo-App-Guide#the-basic-html">Intro to Graphs</a></li>
+              <li><a href="/docs/Basic-Todo-App-Guide#the-basic-html">The basic html</a></li>
               <li><a href="/docs/Basic-Todo-App-Guide#add-gun">Add GUN</a></li>
               <li><a href="/docs/Basic-Todo-App-Guide#show-the-todos">Show the todos</a></li>
               <li><a href="/docs/Basic-Todo-App-Guide#edit-todos">Edit todos</a></li>
