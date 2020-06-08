@@ -141,7 +141,7 @@
               <li><a href="/docs/Porting-GUN#running-a-server">Running a Server</a></li>
               <li><a href="/docs/Porting-GUN#graph">Graph</a></li>
               <li><a href="/docs/Porting-GUN#gun-wire-spec">GUN Wire Spec</a></li>
-              <li><a href="/docs/Porting-GUN#conflict-resolution---this-section-is-not-finished-and-will-probably-be-entirely-rewritten">Conflict Resolution - THIS SECTION IS NOT FINISHED AND WILL PROBABLY BE ENTIRELY REWRITTEN</a></li>
+              <li><a href="/docs/Porting-GUN#conflict-resolution-this-section-is-not-finished-and-will-probably-be-entirely-rewritten">Conflict Resolution - THIS SECTION IS NOT FINISHED AND WILL PROBABLY BE ENTIRELY REWRITTEN</a></li>
               <li><a href="/docs/Porting-GUN#work-in-progress">Work in Progress</a></li>
             </ul>
           </li>
@@ -204,9 +204,8 @@
             <ul>
               <li><a href="/docs/API#-gunoncallback-option">gun.on(callback, option)</a></li>
               <li><a href="/docs/API#-gunoncecallback-option">gun.once(callback, option)</a></li>
-              <li>
-                <a href="/docs/API#gunsetdata-callback">gun.set(data, callback) gun.map(callback)</a>
-              </li>
+              <li><a href="/docs/API#gunsetdata-callback">gun.set(data, callback)</a></li>
+              <li><a href="/docs/API#gunsetdata-callback">gun.map(callback)</a></li>
             </ul>
           </li>
 
