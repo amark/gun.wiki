@@ -157,13 +157,63 @@
           <li><a href="/docs/GUN’s-Data-Format-%28JSON%29">Graph Data Structure 2</a></li>
           <li><a href="/docs/Hypothetical-Amnesia-Machine">Hypothetical Amnesia Machine</a></li>
           <li><a href="/docs/Security%2C-Authentication%2C-Authorization">Authentication</a></li>
-          <li><a href="/docs/Adapter-Performance">Adapter Performance</a></li>
+          <li>
+            <a href="/docs/Adapter-Performance">Adapter Performance</a>
+            <ul>
+              <li><a href="/docs/Adapter-Performance#key-considerations">Key Considerations</a></li>
+              <li><a href="/docs/Adapter-Performance#how-benchmarks-work">How Benchmarks Work</a></li>
+              <li><a href="/docs/Adapter-Performance#gun-db">Gun-DB</a></li>
+              <li><a href="/docs/Adapter-Performance#gun-mongo-key">Gun-Mongo-key</a></li>
+              <li><a href="/docs/Adapter-Performance#gun-mongo">Gun-Mongo</a></li>
+              <li><a href="/docs/Adapter-Performance#gun-file">Gun-File</a></li>
+              <li><a href="/docs/Adapter-Performance#gun-level">Gun-Level</a></li>
+              <li><a href="/docs/Adapter-Performance#running-benchmarks">Running Benchmarks</a></li>
+              <li><a href="/docs/Adapter-Performance#future-work">Future work</a></li>
+            </ul>
+          </li>
           <li><a href="/docs/Service-Discovery">Service Discovery</a></li>
           <li><a href="/docs/Glossary">Terminology</a></li>
-          <li><a href="/docs/Sharding">Sharding</a></li>
-          <li><a href="/docs/javascript">JavaScript</a></li>
-          <li><a href="/docs/shim.js">Shim</a></li>
-          <li><a href="/docs/Null">Null</a></li>
+          <li>
+            <a href="/docs/Sharding">Sharding</a>
+            <ul>
+              <li><a href="/docs/Sharding#advantages">Advantages </a></li>
+              <li><a href="/docs/Sharding#observations">Observations</a></li>
+              <li><a href="/docs/Sharding#misconception">Misconception</a></li>
+              <li><a href="/docs/Sharding#conclusion">Conclusion</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="/docs/javascript">JavaScript</a>
+            <ul>
+              <li><a href="/docs/javascript#type">Type</a></li>
+              <li><a href="/docs/javascript#event">Event</a></li>
+              <li><a href="/docs/javascript#state">State</a></li>
+              <li><a href="/docs/javascript#graphs">Graphs</a></li>
+              <li><a href="/docs/javascript#deduplication">Deduplication</a></li>
+              <li><a href="/docs/javascript#implementation">Implementation</a></li>
+              <li><a href="/docs/javascript#root">Root</a></li>
+              <li><a href="/docs/javascript#chain">Chain</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="/docs/shim.js">Shim</a>
+            <ul>
+              <li><a href="/docs/shim.js#use">Use</a></li>
+              <li><a href="/docs/shim.js#nodejs">Answer</a></li>
+              <li><a href="/docs/shim.js#browser">Browser</a></li>
+              <li><a href="/docs/shim.js#firebase">Firebase</a></li>
+              <li><a href="/docs/shim.js#-code-on-value-cb-code-">.on('value', cb)</a></li>
+              <li><a href="/docs/shim.js#-code-ondisconnect-code-">.onDisconnect()</a></li>
+              <li><a href="/docs/shim.js#-code-connected-cb-code-">.connected(cb)</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="/docs/Null">Null</a>
+            <ul>
+              <li><a href="/docs/Null#question">Question</a></li>
+              <li><a href="/docs/Null#answer">Answer</a></li>
+            </ul>
+          </li>
         </ul>
       </li>
 
@@ -178,6 +228,7 @@
           <li><a href="/docs/AXE#roadmap">Roadmap</a></li>
           <li><a href="/docs/AXE#code">Code</a></li>
           <li><a href="/docs/AXE#faq">FAQ</a></li>
+          <li><a href="/docs/AXE#chats">Chats</a></li>
         </ul>
       </li>
     </ul>
