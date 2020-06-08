@@ -212,15 +212,15 @@
           <li>
             <a href="/docs/API#-extended-api-">-- Extended API --</a>
             <ul>
-              <li><a href="/docs/API#gunpathkey">gun.path(key)</a></li>
-              <li><a href="/docs/API#-gunnotcallback">gun.not(callback)</a></li>
-              <li><a href="/docs/API#-gunopencallback">gun.open(callback)</a></li>
-              <li><a href="/docs/API#-gunloadcb-opt">gun.load(cb, opt)</a></li>
-              <li><a href="/docs/API#-gunthencb">gun.then(cb)</a></li>
-              <li><a href="/docs/API#promisecb">.promise(cb)</a></li>
-              <li><a href="/docs/API#-gunbye">gun.bye()</a></li>
-              <li><a href="/docs/API#-gunlatercb-seconds">gun.later(cb, seconds)</a></li>
-              <li><a href="/docs/API#-gununsetnode">gun.unset(node)</a></li>
+              <li><a href="/docs/API#-a-name-path-a-gun-path-key-">gun.path(key)</a></li>
+              <li><a href="/docs/API#-a-name-not-a-gun-not-callback-">gun.not(callback)</a></li>
+              <li><a href="/docs/API#-a-name-open-a-gun-open-callback-">gun.open(callback)</a></li>
+              <li><a href="/docs/API#-a-name-load-a-gun-load-cb-opt-">gun.load(cb, opt)</a></li>
+              <li><a href="/docs/API#-a-name-then-a-gun-then-cb-not-official-yet-">gun.then(cb)</a></li>
+              <li><a href="/docs/API#-promise-cb-not-official-yet-">.promise(cb)</a></li>
+              <li><a href="/docs/API#-a-name-bye-a-gun-bye-">gun.bye()</a></li>
+              <li><a href="/docs/API#-a-name-later-a-gun-later-cb-seconds-">gun.later(cb, seconds)</a></li>
+              <li><a href="/docs/API#-a-name-unset-a-gun-unset-node-">gun.unset(node)</a></li>
               <li><a href="/docs/Forget">Forget (experimental)</a></li>
             </ul>
           </li>
@@ -228,9 +228,9 @@
           <li>
             <a href="/docs/API#-a-name-utilities-a-gun-utils-">-- Gun utils --</a>
             <ul>
-              <li><a href="/docs/API#gunnodeisdata">Gun.node.is(data)</a></li>
-              <li><a href="/docs/API#gunnodesouldata">Gun.node.soul(data)</a></li>
-              <li><a href="/docs/API#gunnodeifyjson">Gun.node.ify(json)</a></li>
+              <li><a href="/docs/API#gun-node-is-data-">Gun.node.is(data)</a></li>
+              <li><a href="/docs/API#gun-node-soul-data-">Gun.node.soul(data)</a></li>
+              <li><a href="/docs/API#gun-node-ify-json-">Gun.node.ify(json)</a></li>
             </ul>
           </li>
         </ul>
