@@ -275,8 +275,8 @@
               <li><a href="/docs/Storage#ipfs">IPFS</a></li>
               <li><a href="/docs/Storage#third-party-storage-solutions">Third Party Storage Solutions</a></li>
               <li><a href="/docs/Storage#level">Level</a></li>
-              <li><a href="/docs/Storage#file-system-alt1">File System (Alt1) </a></li>
-              <li><a href="/docs/Storage#sqliteodbc-sack">Sqlite/ODBC (SACK)</a></li>
+              <li><a href="/docs/Storage#file-system-alt1-">File System (Alt1) </a></li>
+              <li><a href="/docs/Storage#sqlite-odbc-sack-">Sqlite/ODBC (SACK)</a></li>
               <li><a href="/docs/Storage#flint">Flint</a></li>
               <li><a href="/docs/Storage#mongodb">MongoDB</a></li>
               <li><a href="/docs/Storage#mysql">MySQL</a></li>
@@ -295,13 +295,13 @@
             <a href="/docs/Building-Storage-Adapters">Building Storage Adapters</a>
             <ul>
               <li><a href="/docs/Building-Storage-Adapters#use-rad-instead">Use RAD Instead</a></li>
-              <li><a href="/docs/Building-Storage-Adapters#hook-into-gun--v02019x-io-events">Hook Into Gun <= v0.2019.x IO Events</a></li>
-              <li><a href="/docs/Building-Storage-Adapters#storing-data-put-requests">Storing data (put requests)</a></li>
-              <li><a href="/docs/Building-Storage-Adapters#storing-data-put-requests/request-formats">Request Formats</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#hook-into-gun-code-v0-2019-x-code-io-events">Hook Into Gun <= v0.2019.x IO Events</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#storing-data-code-put-code-requests-">Storing data (put requests)</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#request-formats">Request Formats</a></li>
               <li><a href="/docs/Building-Storage-Adapters#acknowledge-a-write">Acknowledge a write</a></li>
-              <li><a href="/docs/Building-Storage-Adapters#retrieving-data-get-requests">Retrieving data (get requests)</a></li>
-              <li><a href="/docs/Building-Storage-Adapters#get-request-format">get request format</a></li>
-              <li><a href="/docs/Building-Storage-Adapters#acknowledging-a-get--send-back-data">Acknowledging a get / send back data</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#retrieving-data-code-get-code-requests-">Retrieving data (get requests)</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#-code-get-code-request-format">get request format</a></li>
+              <li><a href="/docs/Building-Storage-Adapters#acknowledging-a-code-get-code-send-back-data">Acknowledging a get / send back data</a></li>
               <li><a href="/docs/Building-Storage-Adapters#streaming-data-back-to-gun">Streaming Data back to Gun</a></li>
               <li><a href="/docs/Building-Storage-Adapters#gun-helper-methods">Gun Helper Methods</a></li>
               <li><a href="/docs/Building-Storage-Adapters#words-of-caution">Words of Caution</a></li>
