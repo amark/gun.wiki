@@ -18,7 +18,7 @@
 
 - https://github.com/amark/gun/wiki [en]
 
-- https://github.com/estebanrfp/gun/wiki [es]
+- https://github.com/estebanrfp/gun.eco/wiki [es]
 
 ### Source / menu [en / es]
 
