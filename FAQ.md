@@ -195,7 +195,7 @@ Again, this is more "centralized" logic which is perfectly possible in GUN, the 
 
 #### Can a lost password be recovered?<a name="lost_password"></a>
 
-Because of the p2p design of GUN, there is no server storing the password, so a lost password can not be recovered. That is indeed an issue, as users tend to lose passwords.
+Because of the p2p design of GUN, there is no server storing the password, so a lost password cannot be recovered unless you use one of the following designs:
 
 **One** way to solve it is to have a separate server for password recovery (bad design in p2p).
 
