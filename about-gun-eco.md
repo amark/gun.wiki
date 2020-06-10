@@ -14,13 +14,13 @@
 
 ## Dynamic language loading from gists files
 
-### Source documents
+### Source / documents
 
 - https://github.com/amark/gun/wiki [en]
 
 - https://github.com/estebanrfp/gun/wiki [es]
 
-### Source menu en / es
+### Source / menu [en / es]
 
 https://gist.github.com/estebanrfp/f4a1c0b1ff2ccd620bc98d84538571e8
 
