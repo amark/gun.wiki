@@ -12,7 +12,7 @@
 
 - Adaptive document search system
 
-- Theme color module & switch font-size module
+- Theme color & Switch font-size options
 
 - Based on "Keep it simple" concept
 
