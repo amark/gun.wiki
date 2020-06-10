@@ -1,6 +1,6 @@
-So you want to build a decentralized Twitter with cryptographic verification and that works right in the browser? All with MIT licensed Open Source code?
+So you want to build a decentralized Twitter with cryptographic verification and that works right in the browser, with normal user logins that work from any device? All with MIT licensed Open Source code? 
 
-Then you've come to the right spot. First, watch these 1 minute cartoon explainer videos on how cryptography works:
+Then you've come to the right spot! First, watch these 1 minute cartoon explainer videos on how cryptography works:
 
 <a href="./Cartoon-Cryptography"><img src="http://img.youtube.com/vi/ccKThyaDR30/0.jpg" width="100%"></a>
 
@@ -33,7 +33,7 @@ user.create('alice', 'unsafepassword', function(ack){
 });
 ```
 
-Once you have created a user, you can log them in with:
+Once you have created a user, you can log into it from any other device because the keypairs are encrypted with the PBKDF2 proof of work (to prevent hackers from brute forcing your account) and synced to your other devices for you to locally login with your normal username and password combo:
 
 ```javascript
 // Browser Native Web Crypto API is used to PBKDF2 extend your password.
