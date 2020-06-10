@@ -12,6 +12,8 @@
 
 - Adaptive document search system
 
+- Theme color module & switch font-size module
+
 - Based on "Keep it simple" concept
 
 ## Dynamic language loading from gists files
