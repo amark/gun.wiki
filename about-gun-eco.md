@@ -10,6 +10,8 @@
 
 - Offline First
 
+- Adaptive document search system
+
 - Based on "Keep it simple" concept
 
 ## Dynamic language loading from gists files
