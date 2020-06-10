@@ -28,6 +28,6 @@ https://gist.github.com/estebanrfp/f4a1c0b1ff2ccd620bc98d84538571e8
 
 - Decentralised & P2P by GUN
 
-- + Other language sources
+- +Other language sources
 
 Made with love for the Gun community by estebanrfp
