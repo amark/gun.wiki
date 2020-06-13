@@ -1,9 +1,9 @@
 Think these docs could be improved? Contribute to the wiki! Or [comment](https://github.com/amark/gun/issues/70).
 
 **Core API**
- - [Gun constructor](#gun)
- - [gun.put](#put)
- - [gun.get](#get)
+ - [Gun constructor](/docs/API#gun)
+ - [gun.put](/docs/API#put)
+ - [gun.get](/docs/API#get)
  - [gun.opt](#opt)
  - [gun.chain](#chain)
  - [gun.back](#back)
