@@ -271,3 +271,5 @@ Production Ready:
 Other Notes:
  - valid point that all gun peers treat all protocol operations as allowed. I feel you present this in a negative light "oh you'll get spammed", if all peers enforce app-specific rules the whole network will be broken, walled gardened, incompatible, and siloed off, not useful to anyone. Now, that said (and my strong words for it!), many of the most popular apps are already doing this anyways, notabug (p2p reddit, quite popular, beware of content!) rejects any update not matching its schema (go1dfish even wrote custom typescript ports of GUN), and https://github.com/zrrrzzt/bullet-catcher frequently referenced by community on how to add custom rules.
  - I think as others mentioned, IndexedDB very much supported https://gun.eco/docs/RAD#install
+
+Have a question? Jump into the [chat](http://chat.gun.eco)!
