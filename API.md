@@ -4,15 +4,15 @@ Think these docs could be improved? Contribute to the wiki! Or [comment](https:/
  - [Gun constructor](/docs/API#gun)
  - [gun.put](/docs/API#put)
  - [gun.get](/docs/API#get)
- - [gun.opt](#opt)
- - [gun.chain](#chain)
- - [gun.back](#back)
+ - [gun.opt](/docs/API#opt)
+ - [gun.chain](/docs/API#chain)
+ - [gun.back](/docs/API#back)
 
 **Main API**
- - [gun.on](#on)
- - [gun.once](#once) ([gun.val](#val))
- - [gun.set](#set)
- - [gun.map](#map)
+ - [gun.on](/docs/API#on)
+ - [gun.once](/docs/API#once) ([gun.val](#val))
+ - [gun.set](/docs/API#set)
+ - [gun.map](/docs/API#map)
 
 **User API (authenticated)**
  - [gun.user.create](https://gun.eco/docs/User#create)
@@ -26,17 +26,17 @@ Think these docs could be improved? Contribute to the wiki! Or [comment](https:/
  - [gun.user.secret](https://gun.eco/docs/User#secret) TBD
 
 **Extended API**
- - [gun.path](#path)
- - [gun.not](#not)
- - [gun.open](#open)
- - [gun.load](#load)
- - [gun.then](#then)
- - [gun.bye](#bye)
- - [gun.later](#later)
- - [gun.unset](#unset)
+ - [gun.path](/docs/API#path)
+ - [gun.not](/docs/API#not)
+ - [gun.open](/docs/API#open)
+ - [gun.load](/docs/API#load)
+ - [gun.then](/docs/API#then)
+ - [gun.bye](/docs/API#bye)
+ - [gun.later](/docs/API#later)
+ - [gun.unset](/docs/API#unset)
 
 **Utils**
- - [Gun.node](#utilities)
+ - [Gun.node](/docs/API#utilities)
 
 
 ----
