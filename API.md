@@ -528,7 +528,7 @@ Add a unique item to an unordered list.
 
 `gun.set` works like a mathematical set, where each item in the list is unique. If the item is added twice, it will be merged. This means only objects, for now, are supported.
 
-_To remove items from a set, see [gun.unset](#unset)._
+_To remove items from a set, see [gun.unset](#-a-name-unset-a-gun-unset-node-)._
 
 ### Data
 Data should be a gun reference or an object.
@@ -745,7 +745,7 @@ If you need to know whether a property or key exists, you can check with `.not`.
 > **Warning:** `.not` has no guarantees, since data could theoretically exist on an unrelated peer that we have no knowledge of. If you only have one server, and data is synced through it, then you have a pretty reasonable assurance that a `not` found means that the data doesn't exist yet. Just be mindful of how you use it.
 
 ### Callback(key)
-If there's reason to believe the data doesn't exist, the callback will be invoked. This can be used as a check to prevent implicitly writing data (as described in [`.put`](#put)).
+If there's reason to believe the data doesn't exist, the callback will be invoked. This can be used as a check to prevent implicitly writing data (as described in [`.put`](#-a-name-put-a-gun-put-data-callback-).
 
 ### Key
 The name of the property or key that could not be found.
