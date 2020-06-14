@@ -28,9 +28,11 @@
 
 https://gist.github.com/estebanrfp/f4a1c0b1ff2ccd620bc98d84538571e8
 
-### Staging site for testing new features 
-- https://gun-eco.now.sh/ [primary]
-- https://gun-eco-ml.netlify.app/ [alternative]
+### Staging site for testing new features
+
+- https://gun-site-staging.netlify.app/docs/
+
+This site replicates gun.eco settings and environment for testing purposes.
 
 ## Future
 
