@@ -709,7 +709,7 @@ Navigating to a property
 */
 gun.get('user').path('name')
 ```
-Once you've focused on the `name` property, you can chain other methods like [`.put`](#put) or [`.on`](#-a-name-on-a-gun-on-callback-option-) to interact with it.
+Once you've focused on the `name` property, you can chain other methods like [`.put`](/docs/API#-a-name-put-a-gun-put-data-callback-) or [`.on`](/docs/API#-a-name-on-a-gun-on-callback-option-) to interact with it.
 
 Moving through multiple properties
 ```javascript
