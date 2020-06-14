@@ -1,42 +1,42 @@
 Think these docs could be improved? Contribute to the wiki! Or [comment](https://github.com/amark/gun/issues/70).
 
 **Core API**
- - [Gun constructor](/docs/API#gun)
- - [gun.put](/docs/API#put)
- - [gun.get](/docs/API#get)
- - [gun.opt](/docs/API#opt)
- - [gun.chain](/docs/API#chain)
- - [gun.back](/docs/API#back)
+ - [Gun constructor](/docs/API#-a-name-gun-a-gun-options-)
+ - [gun.put](/docs/API#-a-name-put-a-gun-put-data-callback-)
+ - [gun.get](/docs/API#-a-name-get-a-gun-get-key-)
+ - [gun.opt](/docs/API#-a-name-opt-a-gun-opt-options-)
+ - [gun.chain](/docs/API#chain-context)
+ - [gun.back](/docs/API#-a-name-back-a-gun-back-amount-)
 
 **Main API**
- - [gun.on](/docs/API#on)
- - [gun.once](/docs/API#once) ([gun.val](#val))
- - [gun.set](/docs/API#set)
- - [gun.map](/docs/API#map)
+ - [gun.on](/docs/API#-a-name-on-a-gun-on-callback-option-)
+ - [gun.once](/docs/API#-a-name-once-a-gun-once-callback-option-) ([gun.val](#val))
+ - [gun.set](/docs/API#-a-name-set-a-gun-set-data-callback-)
+ - [gun.map](/docs/API#-a-name-map-a-gun-map-callback-)
 
 **User API (authenticated)**
- - [gun.user.create](https://gun.eco/docs/User#create)
- - [gun.user.auth](https://gun.eco/docs/User#auth) TBD
- - [gun.user.leave](https://gun.eco/docs/User#leave) TBD
- - [gun.user.delete](https://gun.eco/docs/User#delete) TBD
- - [gun.user.recall](https://gun.eco/docs/User#recall) TBD
- - [gun.user.alive](https://gun.eco/docs/User#alive) TBD
- - [gun.user.trust](https://gun.eco/docs/User#trust) TBD
- - [gun.user.grant](https://gun.eco/docs/User#grant) TBD
- - [gun.user.secret](https://gun.eco/docs/User#secret) TBD
+ - [gun.user.create](/docs/User#user-create)
+ - [gun.user.auth](/docs/User#user-auth) TBD
+ - [gun.user.leave](/docs/User#user-leave) TBD
+ - [gun.user.delete](/docs/User#user-delete) TBD
+ - [gun.user.recall](/docs/User#user-recall) TBD
+ - [gun.user.alive](/docs/User#user-alive) TBD
+ - [gun.user.trust](/docs/User#user-trust) TBD
+ - [gun.user.grant](/docs/User#user-grant) TBD
+ - [gun.user.secret](/docs/User#user-secret) TBD
 
 **Extended API**
- - [gun.path](/docs/API#path)
- - [gun.not](/docs/API#not)
- - [gun.open](/docs/API#open)
- - [gun.load](/docs/API#load)
- - [gun.then](/docs/API#then)
- - [gun.bye](/docs/API#bye)
- - [gun.later](/docs/API#later)
- - [gun.unset](/docs/API#unset)
+ - [gun.path](/docs/API#-a-name-path-a-gun-path-key-)
+ - [gun.not](/docs/API#-a-name-not-a-gun-not-callback-)
+ - [gun.open](/docs/API#-a-name-open-a-gun-open-callback-)
+ - [gun.load](/docs/API#-a-name-load-a-gun-load-cb-opt-)
+ - [gun.then](/docs/API#-a-name-then-a-gun-then-cb-not-official-yet-)
+ - [gun.bye](/docs/API#-a-name-bye-a-gun-bye-)
+ - [gun.later](/docs/API#-a-name-later-a-gun-later-cb-seconds-)
+ - [gun.unset](/docs/API#-a-name-unset-a-gun-unset-node-)
 
 **Utils**
- - [Gun.node](/docs/API#utilities)
+ - [Gun.node](/docs/API#-a-name-utilities-a-gun-utils-)
 
 
 ----
@@ -138,7 +138,7 @@ You do not need to re-save the entire object every time, gun will automatically 
 
 Other values, like `undefined`, `NaN`, `Infinity`, `arrays`, will be rejected.
 
-> Traditional arrays are dangerous in real-time apps. Use [gun.set](#set) instead.
+> Traditional arrays are dangerous in real-time apps. Use [gun.set](#-a-name-set-a-gun-set-data-callback-) instead.
 
 > **Note:** when using `.put`, if any part of the chain does not exist yet, it will implicitly create it as an empty object.
 ```javascript
@@ -256,7 +256,7 @@ It takes two parameters:
 
 `gun.get('key').get('property', function(ack){})`
 
-You will usually be using [gun.on](#on) or [gun.once](#once) to actually retrieve your data, not this `callback` (it is intended for more low level control, for module and extensions).
+You will usually be using [gun.on](#-a-name-on-a-gun-on-callback-option-) or [gun.once](#-a-name-once-a-gun-once-callback-option-) to actually retrieve your data, not this `callback` (it is intended for more low level control, for module and extensions).
 
 ### Key
 The `key` is the ID or property name of the data that you saved from earlier (or that will be saved later).
@@ -276,7 +276,7 @@ gun.get('key').on(function(data, key){
  - `ack.put`, the raw data.
  - `ack.get`, the key, ID, or property name of the data.
 
-The callback is a listener for read errors, not found, and updates. It may be called multiple times for a single request, since gun uses a reactive streaming architecture. Generally, you'll find [`.not`](#not), [`.on`](#on), and [`.once`](#once) as more convenient for every day use. Skip to those!
+The callback is a listener for read errors, not found, and updates. It may be called multiple times for a single request, since gun uses a reactive streaming architecture. Generally, you'll find [`.not`](#-a-name-not-a-gun-not-callback-), [`.on`](#-a-name-on-a-gun-on-callback-option-), and [`.once`](#-a-name-once-a-gun-once-callback-option-) as more convenient for every day use. Skip to those!
 
 ```javascript
 gun.get(key, function(ack){
@@ -309,7 +309,7 @@ gun.get(key, function(ack){
 ### Chain context
 Chaining multiple `get`s together changes the context of the chain, allowing you to access, traverse, and navigate a graph, node, table, or document.
 
-> Note: For users upgrading versions, prior to v0.5.x `get` used to always return a context from the absolute root of the database. If you want to go back to the root, either save a reference `var root = Gun();` or now use [`.back(-1)`](#back).
+> Note: For users upgrading versions, prior to v0.5.x `get` used to always return a context from the absolute root of the database. If you want to go back to the root, either save a reference `var root = Gun();` or now use [`.back(-1)`](#-a-name-back-a-gun-back-amount-).
 
 ```javascript
 gun.get('user').get('alice') /* same context as */ gun.get('users').get('alice')
@@ -325,7 +325,7 @@ Most callbacks in gun will be called multiple times.
 ## <a name="opt"></a> gun.opt(options)
 Change the configuration of the gun database instance.
 
-The `options` argument is the same object you pass to the [constructor](#gun). The `options`'s properties replace those in the instance's configuration but `options.peers` are **added** to peers known to the gun instance.
+The `options` argument is the same object you pass to the [constructor](#-a-name-gun-a-gun-options-). The `options`'s properties replace those in the instance's configuration but `options.peers` are **added** to peers known to the gun instance.
 
 ### Examples
 Create the gun instance.
@@ -465,7 +465,7 @@ gun.get(key).on(handler) /* is the same as */ gun.get(key)
 
 ### Unexpected behavior
 
-Data is only 1 layer deep, a full document is not returned (see the [gun.open](#open) extension for that), this helps keep things fast.
+Data is only 1 layer deep, a full document is not returned (see the [gun.open](#-a-name-open-a-gun-open-callback-) extension for that), this helps keep things fast.
 
 It will be called many times.
 
@@ -518,7 +518,7 @@ Example for `once` firing again with an update from within:
       node.get('something').put('something')
     }
 
-Data is only 1 layer deep, a full document is not returned (see the [gun.load](#open) extension for that), this helps keep things fast.
+Data is only 1 layer deep, a full document is not returned (see the [gun.load](#-a-name-open-a-gun-open-callback-) extension for that), this helps keep things fast.
 
 
 
@@ -709,7 +709,7 @@ Navigating to a property
 */
 gun.get('user').path('name')
 ```
-Once you've focused on the `name` property, you can chain other methods like [`.put`](#put) or [`.on`](#on) to interact with it.
+Once you've focused on the `name` property, you can chain other methods like [`.put`](#put) or [`.on`](#-a-name-on-a-gun-on-callback-option-) to interact with it.
 
 Moving through multiple properties
 ```javascript
@@ -782,7 +782,7 @@ gun.get(key).not(handler) /* is the same as */ gun.get(key)
 
 > Warning: Not included by default! You must include it yourself via `require('gun/lib/open.js')` or `<script src="https://cdn.jsdelivr.net/npm/gun/lib/open.js"></script>`!
 
-Open behaves very similarly to [gun.on](#on), except it gives you **the full depth of a document** on every update. It also works with graphs, tables, or other data structures. Think of it as opening up a live connection to a document.
+Open behaves very similarly to [gun.on](#-a-name-on-a-gun-on-callback-option-), except it gives you **the full depth of a document** on every update. It also works with graphs, tables, or other data structures. Think of it as opening up a live connection to a document.
 
 > Note: This will automatically load everything it can find on the context. This may sound convenient, but may be unnecessary and excessive - resulting in more bandwidth and slower load times for larger data. It could also result in your entire database being loaded, if your app is highly interconnected.
 
@@ -820,7 +820,7 @@ gun.get('company/acme').open(cb).get('employees').map().once(cb)
 
 ### Unexpected behavior
 
-If you do not use a schema with `.open(cb)` it can only best guess and approximate whether the data is fully loaded or not. As a result, do not assume all the data will be available on the first callback - it may take several calls for things to fully load, so code defensively! By default, it waits 1ms after each piece of data it receives before triggering the callback. You can change the default by passing an option like `.open(cb, {wait: 99})` which forces it to wait 99ms before triggering (which is the default [gun.once](#once) has).
+If you do not use a schema with `.open(cb)` it can only best guess and approximate whether the data is fully loaded or not. As a result, do not assume all the data will be available on the first callback - it may take several calls for things to fully load, so code defensively! By default, it waits 1ms after each piece of data it receives before triggering the callback. You can change the default by passing an option like `.open(cb, {wait: 99})` which forces it to wait 99ms before triggering (which is the default [gun.once](#-a-name-once-a-gun-once-callback-option-) has).
 
 
 
@@ -828,7 +828,7 @@ If you do not use a schema with `.open(cb)` it can only best guess and approxima
 
 > Warning: Not included by default! You must include it yourself via `require('gun/lib/load.js')` or `<script src="https://cdn.jsdelivr.net/npm/gun/lib/open.js"></script><script src="https://cdn.jsdelivr.net/npm/gun/lib/load.js"></script>`!
 
-Loads the full object once. It is the same as `open` but with the behavior of [`once`](#once).
+Loads the full object once. It is the same as `open` but with the behavior of [`once`](#-a-name-once-a-gun-once-callback-option-).
 
 
 
