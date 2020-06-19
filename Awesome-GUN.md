@@ -112,6 +112,11 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
   - Explore and change your hue lighting with gun! ~ By [PsychoLlama](https://github.com/PsychoLlama)
 - [gun-ui-lcd](https://github.com/Stefdv/gun-ui-lcd) 
   - Component to attach an html lcd to Gun ~ By [Stefdv](https://github.com/Stefdv)
+- [gun-util](https://github.com/diatche/gun-util)
+  - Convenience and utility methods for Gun, including:
+    1. [DateTree](https://github.com/diatche/gun-util#DateTree): A time graph for efficient storage, iteration and lookup of time based data.
+    2. [Encryption](https://github.com/diatche/gun-util#Encryption): Easy bulk encryption.
+    3. [GunUser](https://github.com/diatche/gun-util#GunUser): Promises and safety checks for authentication.
 
 ## Framework Integrations
 
