@@ -202,7 +202,7 @@ message = await SEA.sign(data, pair)
 Adds a signature to a message, for data that you want to prevent attackers tampering with.
 
  - `data` is the content that you want to prove is authorized.
- - `pair` is from [`.pair`](#pair).
+ - `pair` is from [`.pair`](/docs/SEA#pair).
 
 ### Example
 
@@ -224,8 +224,8 @@ data = await SEA.verify(message, pair.pub)
 
 Gets the data if and only if the message can be verified as coming from the person you expect.
 
- - `message` is what comes from [`.sign`](#sign).
- - `pair` from [`.pair`](#pair) or its public key text (`pair.pub`).
+ - `message` is what comes from [`.sign`](/docs/SEA#sign).
+ - `pair` from [`.pair`](/docs/SEA#pair) or its public key text (`pair.pub`).
 
 ### Example
 
@@ -250,7 +250,7 @@ message = await SEA.encrypt(data, pair)
 Takes some data that you want to keep secret and encrypts it so nobody else can read it.
 
  - `data` is the content that you want to encrypt.
- - `pair` from [`.pair`](#pair) or a passphrase you want to use as a cypher to encrypt with.
+ - `pair` from [`.pair`](/docs/SEA#pair) or a passphrase you want to use as a cypher to encrypt with.
 
 ### Example
 
@@ -267,8 +267,8 @@ data = await SEA.encrypt(message, pair)
 
 Read the secret data, if and only if you are allowed to.
 
- - `message` is what comes from [`.encrypt`](#encrypt).
- - `pair` from [`.pair`](#pair) or the passphrase to decypher the message.
+ - `message` is what comes from [`.encrypt`](/docs/SEA#encrypt).
+ - `pair` from [`.pair`](/docs/SEA#pair) or the passphrase to decypher the message.
 
 ### Example
 
