@@ -30,7 +30,7 @@ GUN is fully decentralized (peer-to-peer or multi-master), meaning that changes 
 ### But how does it work?
 *If you are feeling lost in buzzwords, the following description might give you a general idea about what's going on.*
 
-The gun graph database is stored across all peers participating in the network. Most data distribution scenarios that one could think of are possible to occur: Every peer might possess the complete graph, or only a subset of the complete graph and may posses data that does not exist on any other node (yet). The whole database is considered to be the union of all peers' graphs.
+The gun graph database is stored across all peers participating in the network. Most data distribution scenarios that one could think of are possible to occur: Every peer might possess the complete graph, or only a subset of the complete graph and may possess data that does not exist on any other node (yet). The whole database is considered to be the union of all peers' graphs.
 
 There is no theoretical limit for the total size of a gun graph. The amount of data that a peer has locally available is limited by the memory constraints of the host environment, like operating system, browser, etc. The amount of data that can be persisted beyond the running process depends on the storage engine. In a web browser it will usually be 5MB of localStorage. A relay peer with Radix file storage can persist much bigger amounts of data.
 
