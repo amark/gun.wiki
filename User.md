@@ -212,6 +212,13 @@ User data will be null'd out. It will most likely appear as if the user never ex
 
 Recall saves a users credentials in [sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage) of the browser. As long as the tab of your app is not closed the user stays logged in, even through page refreshes and reloads.
 
+check the [User Basic Example](https://github.com/amark/gun/blob/master/examples/basic/user.html) to get a better idea of how to use it.
+
+```
+var gun = Gun();
+var user = gun.user().recall({sessionStorage: true});
+```
+
 ### Syntax
 
 ```
@@ -221,6 +228,12 @@ user.recall(opt, cb)
 ### Parameters
 
 opt (object) - option object 
+```
+{
+    sessionStorage // use the browser storage to keep credentials.
+}
+```
+
 If you want to use browser sessionStorage to allow users to stay logged in as long as the session is open, set opt.sessionStorage to true
 
 cb(userReference) (function) - internally the callback is passed on to the user.auth function to logged the user back in. Refer to user.auth for callback documentation.
