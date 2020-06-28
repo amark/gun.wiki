@@ -68,13 +68,13 @@ user.auth(alias, pass, cb, opt)
 
 ### Parameters
 
-alias (string) - Username or Alias which can be used to find a user.
+`alias` (string) - Username or Alias which can be used to find a user.
 
-pass (string) - Passphrase for the user
+`pass` (string) - Passphrase for the user
 
-cb(userReference) (function) - Callback that is to be called upon authentication of the user.
+`cb`(userReference) (function) - Callback that is to be called upon authentication of the user.
 
-opt (object) - Option Object containing options for authentiaction. (In gun options are added at end of syntax. opt is rarely used, hence is added at the end.)
+`opt` (object) - Option Object containing options for authentiaction. (In gun options are added at end of syntax. `opt` is rarely used, hence is added at the end.)
 
 ### Return via Callback
 
