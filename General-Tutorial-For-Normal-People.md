@@ -1,5 +1,5 @@
 # Basics
-> Gun.js has some core APIs. It's essential for you to understand those basics before you getting started.
+> Gun.js has some core APIs. It's essential for you to understand those basics before getting started.
 
 * gun.get
 * gun.put
