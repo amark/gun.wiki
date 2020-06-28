@@ -31,7 +31,7 @@ Let's create a simple Hello World app in 1 small file that will contain both our
 </html>
 ```
 
-Try it out but entering your name above. The hello message will show your name.
+Try it out by entering your name above. The hello message will show your name.
 
 Now refresh the whole page. After the refresh your name will still be there as GUN will load it for you.
 
