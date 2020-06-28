@@ -111,7 +111,7 @@ Returns the key pair in the form of an object as below.
 
 **NOTE: Deprecated due to use of  MetaMask/Party/etc. private keys may not be exposed.  You will get the following message:**
 
-```javascript
+```
 user.pair() IS DEPRECATED AND WILL BE DELETED!!!
 ```
 
