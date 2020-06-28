@@ -40,7 +40,7 @@ Use Array to represent a set. Then you can `.set("x")`
 For any type that not an Array, `.set()` will be typed as `.set(value: never)` to prevent you call it accidentally.
 
 ### `back(level: number)`
-Apparently, this cannot be typed. It will return a `GunInstance<?>`. Avoid using it in Typescript. Always get gun node from `root` so you can get typed.
+Apparently, this cannot be typed. It will return a `GunInstance<?>`. Avoid using it in TypeScript. Always get gun node from `root` so you can get typed.
 
 ### `path?(path: string | string[])`
 Same as `back`. Can't be typed. Avoid using it.
@@ -48,7 +48,7 @@ Same as `back`. Can't be typed. Avoid using it.
 ### All the addons
 Like `promise()`, `then()` etc. Typed as `?`. You should make sure you have already imported the file need yourself.
 
-When you use addons, use it like `then!()`. Add a `!` after the method name to let typescript know you want to ignore the `?`.
+When you use addons, use it like `then!()`. Add a `!` after the method name to let TypeScript know you want to ignore the `?`.
 
 ## Gun.SEA
 
