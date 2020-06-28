@@ -260,7 +260,7 @@ user (user reference) - a user you trust.
 ## User.grant
 
 Still in development, might be deleted or changed.
-Intent of this function is to grant the right to read your encrypted data. Imagine having some data you want to grant access to, then you can do gun.user().get('address').grant(acmeCorp).
+Intent of this function is to grant the right to read your encrypted data. Imagine having some data you want to grant access to, then you can do `gun.user().get('address').grant(acmeCorp)`.
 
 ### Syntax
 
