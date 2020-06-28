@@ -270,7 +270,7 @@ user.get('address').grant(Mark) // allow Mark to read my address
 
 ### Parameters
 
-user (user reference) - a user you grant access to.
+`user` (user reference) - a user you grant access to.
 
 ## User.secret
 
