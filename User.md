@@ -39,7 +39,7 @@ On successful creation of the user the callback is called with an 'ack' object. 
 ```
 
 On failure you will receive an 'ack' object. (acknowledgment)
-```
+```javascript
 //calls cb(ack) where ack is an object as below
 {
     err: // with one of 2 possible errors described below
@@ -62,7 +62,7 @@ Authenticates a user, previously created via User.create.
 
 ### Syntax
 
-```
+```javascript
 user.auth(alias, pass, cb, opt)
 ```
 
@@ -78,7 +78,7 @@ opt (object) - Option Object containing options for authentiaction. (In gun opti
 
 ### Return via Callback
 
-```
+```javascript
 // on success calls callback with a reference to the gun user
 // cb(at) where at is an object as below
 {
@@ -111,13 +111,13 @@ Returns the key pair in the form of an object as below.
 
 **NOTE: Deprecated due to use of  MetaMask/Party/etc. private keys may not be exposed.  You will get the following message:**
 
-```
+```javascript
 user.pair() IS DEPRECATED AND WILL BE DELETED!!!
 ```
 
 ### Syntax
 
-```
+```javascript
 var pair = user.pair();
 ```
 
@@ -129,7 +129,7 @@ None
 
 Returns the key pairs of the current authenticated user as an object as below
 
-```
+```javascript
 {
     epriv: EncryptionPrivateKey,
     epub: EncryptionPublicKey,
@@ -141,7 +141,7 @@ Returns the key pairs of the current authenticated user as an object as below
 
 To check if you are currently logged in...
 
-```
+```javascript
 if (user.is) {
    console.log('You are logged in');
 } else {
@@ -156,15 +156,15 @@ Log out currently authenticated user. Parameters are unused in the current imple
 
 ### Syntax
 
-```
+```javascript
 user.leave(opt, cb)
 ```
 
 ### Parameters
 
-opt (object) - unused in current implementation.
+`opt` (object) - unused in current implementation.
 
-cb (function) - unused in current implementation.
+`cb` (function) - unused in current implementation.
 
 ### Returns
 
@@ -181,7 +181,7 @@ Deletes a user from the current gun instance and propagates the delete to other 
 
 ### Syntax
 
-```
+```javascript
 user.delete(alias, pass, cb)
 ```
 
@@ -196,7 +196,7 @@ cb({ok: 0}) (function) - Callback that is called when the user was successfully 
 ### Return via Callback
 
 Callback is called with an object:
-```
+```javascript
 {
     ok:0
 }
@@ -214,21 +214,21 @@ Recall saves a users credentials in [sessionStorage](https://developer.mozilla.o
 
 check the [User Basic Example](https://github.com/amark/gun/blob/master/examples/basic/user.html) to get a better idea of how to use it.
 
-```
+```javascript
 var gun = Gun();
 var user = gun.user().recall({sessionStorage: true});
 ```
 
 ### Syntax
 
-```
+```javascript
 user.recall(opt, cb)
 ```
 
 ### Parameters
 
-opt (object) - option object 
-```
+`opt` (object) - option object 
+```javascript
 {
     sessionStorage // use the browser storage to keep credentials.
 }
@@ -236,7 +236,7 @@ opt (object) - option object
 
 If you want to use browser sessionStorage to allow users to stay logged in as long as the session is open, set opt.sessionStorage to true
 
-cb(userReference) (function) - internally the callback is passed on to the user.auth function to logged the user back in. Refer to user.auth for callback documentation.
+`cb`(userReference) (function) - internally the callback is passed on to the user.auth function to logged the user back in. Refer to user.auth for callback documentation.
 
 ### Unexpected Behavior
 
@@ -249,7 +249,7 @@ Intent of this function was to allow users to trust other users, which would all
 
 ### Syntax
 
-```
+```javascript
 user.get('name').trust(user) //trust him with my name
 ```
 
@@ -264,7 +264,7 @@ Intent of this function is to grant the right to read your encrypted data. Imagi
 
 ### Syntax
 
-```
+```javascript
 user.get('address').grant(Mark) // allow Mark to read my address
 ```
 
@@ -279,7 +279,7 @@ Intent of this function is to save encrypted data to your user graph only truste
 
 ### Syntax
 
-```
+```javascript
 user.get('mysecrets').secret(string, callback)
 ```
 
@@ -287,7 +287,7 @@ user.get('mysecrets').secret(string, callback)
 
 ### Syntax
 
-```
+```javascript
 gun.get('~@alias').once((data, key)=>{});
 //data is a gun node object and key is a string with ~ before alias
 {
@@ -302,7 +302,7 @@ If you know a users publicKey you can get his user graph and see any unencrypted
 
 ### Syntax
 
-```
+```javascript
 gun.user(publicKey).once(console.log)
 ```
 
