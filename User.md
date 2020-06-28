@@ -13,24 +13,24 @@ Creates a new user and calls callback upon completion.
 
 ### Syntax
 
-```
+```javascript
 user.create(alias, pass, cb, opt)
 ```
 
 ### Parameters
 
-alias (string) - Username or Alias which can be used to find a user. 
+`alias` (string) - Username or Alias which can be used to find a user. 
 
-pass (string) - Passphrase that will be extended with PBKDF2 to make it a secure way to login.
+`pass` (string) - Passphrase that will be extended with PBKDF2 to make it a secure way to login.
 
-cb(ack) (function) - Callback that is to be called upon creation of the user.
+`cb`(ack) (function) - Callback that is to be called upon creation of the user.
 
-opt (object) - Option Object containing options for creation. (In gun options are added at end of syntax. opt is rarely used, hence is added at the end.)
+`opt` (object) - Option Object containing options for creation. (In gun options are added at end of syntax. opt is rarely used, hence is added at the end.)
 
 ### Return via Callback
 
 On successful creation of the user the callback is called with an 'ack' object. (acknowledgment)
-```
+```javascript
 //calls cb(ack) where ack is an object as below
 {
     ok: 0,
