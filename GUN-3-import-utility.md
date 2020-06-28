@@ -33,4 +33,4 @@ gun.get(record.id).on(function(data){
 
 It works!
 
-NOTE: Caveats! The import code imports directly to localStorage, so right now it **can only be used in the browser** (but upon request, we can make it plug into file.js/data.json [which are for local testing purposes only] for NodeJS also). This also means that the importing alone **will not** actually sync the data or bring it into memory for your app to use. **You still must** use the GUN api to then do the rest.
+NOTE: Caveats! The import code imports directly to localStorage, so right now it **can only be used in the browser** (but upon request, we can make it plug into file.js/data.json [which are for local testing purposes only] for NodeJS also). This also means that the importing alone **will not** actually sync the data or bring it into memory for your app to use. **You still must** use the GUN API to then do the rest.
