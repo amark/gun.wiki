@@ -54,7 +54,7 @@ Each peer initiates an instance of gun. Depending on application logic, the peer
 #### How do I delete data?<a name="delete"></a>
 
 Tombstoning problem in distributed system:
-To delete, you need to null data with gun.get('data').put(null), so anytime someone comes online, they know it's to be deleted. If you do not 'tombstone' a peer may overwrite your data, as it thinks your data doesn't exist.
+To delete, you need to null data with `gun.get('data').put(null)`, so anytime someone comes online, they know it's to be deleted. If you do not 'tombstone' a peer may overwrite your data, as it thinks your data doesn't exist.
 
 Many a solution has been proposed to deleting in distributed systems, including adding 'expiration dates' on data, but the base issue remains, that if you delete something, whilst not all peers are available at the same time to also do the delete. (e.g. a user is offline) When another peer comes, from his standpoint, his 'old' data is new data to be sent to other clients. And you would receive back the data you have deleted as new data.
 When you put null and a peer comes online, he in turn will receive an update to null his 'old' data, making it eventually consistent across the world (and the universe).
