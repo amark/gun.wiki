@@ -8,7 +8,7 @@ Please see https://github.com/amark/gun/blob/master/examples/simple/space.html a
 
 Or copy & paste this into JSbin or a HTML file:
 
-```
+```html
 <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gun/lib/space.js"></script>
 <script>
