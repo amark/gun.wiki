@@ -48,7 +48,7 @@ Same as `back`. Can't be typed. Avoid using it.
 ### All the addons
 Like `promise()`, `then()` etc. Typed as `?`. You should make sure you have already imported the file need yourself.
 
-When you use addons, use it like `then!()`. Add a `!` after the method name to let typescript know you want to ignore the `?`.. Add a `!` after the method name to let typescript know you want to ignore the `?`.
+When you use addons, use it like `then!()`. Add a `!` after the method name to let typescript know you want to ignore the `?`..
 
 ## Gun.SEA
 
