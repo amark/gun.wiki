@@ -47,7 +47,7 @@ GUN's API is a wrapper around its wire spec, so the root instance listens for `g
 
 Let us assume no data currently exists, and we are the only ones to create it. We generate an event and emit it out to the root:
 
-```
+```javascript
 gun._.on('out', {
 	put: {
 		ASDF: {_:{'#':'ASDF','>':{...}}
@@ -69,7 +69,7 @@ It runs through the root and is emitted as a put event. The default listener sho
 
 Now we can GET the data we just saved by generating an event that follows the wire spec:
 
-```
+```javascript
 gun._.on('out', {
 	get: {'#':'ASDF'}
 	'#': gun._.ask(function(msg){
