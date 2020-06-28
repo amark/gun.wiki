@@ -250,7 +250,7 @@ Intent of this function was to allow users to trust other users, which would all
 ### Syntax
 
 ```javascript
-user.get('name').trust(user) //trust him with my name
+user.get('name').trust(user) // trust him with my name
 ```
 
 ### Parameters
