@@ -1,6 +1,6 @@
 Let's create a simple Hello World app in 1 small file that will contain both our HTML and JS code:
 
-> This editors has a live preview. You can change the code and see the result right away.
+> This editor has a live preview. You can change the code and see the result right away.
 
 ```html
 ::: {codepen: 'link', tab1: 'codemirror'} :::
