@@ -187,11 +187,11 @@ user.delete(alias, pass, cb)
 
 ### Parameters
 
-alias (string) - Username or alias.
+`alias` (string) - Username or alias.
 
-pass (string) - Passphrase for the user.
+`pass` (string) - Passphrase for the user.
 
-cb({ok: 0}) (function) - Callback that is called when the user was successfully deleted.
+`cb`({ok: 0}) (function) - Callback that is called when the user was successfully deleted.
 
 ### Return via Callback
 
