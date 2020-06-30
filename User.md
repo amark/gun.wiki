@@ -242,7 +242,7 @@ If you want to use browser sessionStorage to allow users to stay logged in as lo
 
 Please let us know if you find anything.
 
-## User.trust
+## User.trust (Deprecated)
 
 **NOTE: Completely broken as of 2020-06-29. Throws error about undefined variable `path`.**
 
@@ -259,7 +259,7 @@ user.get('name').trust(user) // trust him with my name
 
 user (user reference) - a user you trust.
 
-## User.grant
+## User.grant (Deprecated)
 
 Still in development, might be deleted or changed.
 Intent of this function is to grant the right to read your encrypted data. Imagine having some data you want to grant access to, then you can do `gun.user().get('address').grant(acmeCorp)`.
