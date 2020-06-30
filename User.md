@@ -246,7 +246,7 @@ Please let us know if you find anything.
 
 **NOTE: Completely broken as of 2020-06-29. Throws error about undefined variable `path`.**
 
-~Still in development, might be deleted or changed.~
+Still in development, might be deleted or changed.
 Intent of this function was to allow users to trust other users, which would allow them to read/write data from your user graph.
 
 ### Syntax
