@@ -244,7 +244,7 @@ Please let us know if you find anything.
 
 ## User.trust
 
-**NOTE: Completely broken as of 2020-06-29**
+**NOTE: Completely broken as of 2020-06-29. Throws errors about undefined variable `path`, etc.**
 
 Still in development, might be deleted or changed.
 Intent of this function was to allow users to trust other users, which would allow them to read/write data from your user graph.
