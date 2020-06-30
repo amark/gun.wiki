@@ -242,7 +242,9 @@ If you want to use browser sessionStorage to allow users to stay logged in as lo
 
 Please let us know if you find anything.
 
-## User.trust (Completely broken as of 2020-06-29)
+## User.trust
+
+**NOTE: Completely broken as of 2020-06-29**
 
 Still in development, might be deleted or changed.
 Intent of this function was to allow users to trust other users, which would allow them to read/write data from your user graph.
