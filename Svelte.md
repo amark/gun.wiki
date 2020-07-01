@@ -30,6 +30,22 @@ Svelte has an [approach to reactivity](https://svelte.dev/blog/svelte-3-rethinki
 
 Check out the examples below or try your hand in at a simple [todos example with the Svelte REPL](https://svelte.dev/repl/634ff063c3424bb9a203bd38cbaa2d73?version=3.16.4):
 
+## Using SEA
+
+if you try to use SEA with the default rollup config you will get an error about buffer not being defined. modify your rollup.config.js so that you ensure `preferBultins: false` is set
+
+```
+export default {
+     plugins: [
+          resolve({
+		browser: true,
+	        dedupe: importee => importee === 'svelte' || importee.startsWith('svelte/'),
+		preferBuiltins: false
+	  }),
+     ]
+}
+```
+
 ## Create your own GUN bindings
 Sometimes you would rather use a store to do additional processing of Gun data, for example to render a date with a specific format.
 
