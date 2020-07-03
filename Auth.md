@@ -6,7 +6,7 @@ Then you've come to the right spot! First, watch these 1 minute cartoon explaine
 
 Second, thanks to the work of [@mhelander](https://github.com/mhelander) on SEA (Security, Encryption, Authorization), your app will use the latest native Web Crypto API for all the functions explained in the video series, like ECDSA, PBKDF2, AES, and more. Here is a demo of it working in action:
 
-<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://youtu.be/52Z72bDCtMU" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
+<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/52Z72bDCtMU" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
 
 To get started building your app, just include SEA in your app:
 
