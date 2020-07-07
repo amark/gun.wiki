@@ -32,7 +32,7 @@ Check out the examples below or try your hand in at a simple [todos example with
 
 ## Using SEA
 
-if you try to use SEA with the default rollup config you will get an error about buffer not being defined. modify your rollup.config.js so that you ensure `preferBultins: false` is set
+if you try to use SEA with the default rollup config you will get an error about buffer not being defined. modify your rollup.config.js so that you ensure `preferBuiltins: false` is set
 
 ```
 export default {
