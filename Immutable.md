@@ -1,8 +1,6 @@
-To actually use immutable append-only data in GUN, check [this out](Content-Addressing).
-
-This page, instead, is an excerpt from a chat about how and why immutability does not scale and how that problem turned into GUN being created.
-
  > **TL;DR:** Mutable systems can do both immutability and mutability, so they're a more powerful and versatile foundation to build on.
+
+This page is an excerpt from a chat about the difficulties we experienced trying to use immutability as our base data layer. If you're looking for an API to actually use, hack, and build stuff on, please see <a href="https://gun.eco/docs/Content-Addressing">this page instead</a>.
 
 Scalability of immutable/append-only logs. Yeah, to maintain performance, algorithmically, either need to do compaction which generates roughly `B1+(B2+B1)...` Bytes of excess storage -for every `B` byte delta to a record, you need to regenerate a full snapshot of the final head/state, if you want users to have a fast render time. If you're allowed to delete old snapshots, this saves a lot of space/money, but... if the underlying system is immutable, then you either have to use an external system - proving immutability is not a universal foundation - or you use your same system, and swallow the overhead cost.
 
