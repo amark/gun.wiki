@@ -1,3 +1,5 @@
+<div id="content">Immutable and Mutable Data</div>
+
  > **TL;DR:** Mutable systems can do both immutability and mutability, so they're a more powerful and versatile foundation to build on.
 
 This page is an excerpt from a chat about the difficulties we experienced trying to use immutability as our base data layer. If you're looking for an API to actually use, hack, and build stuff on, please see <a href="https://gun.eco/docs/Content-Addressing">this page instead</a>.
