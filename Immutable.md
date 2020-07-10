@@ -2,6 +2,8 @@ To actually use immutable append-only data in GUN, check [this out](Content-Addr
 
 This page, instead, is an excerpt from a chat about how and why immutability does not scale and how that problem turned into GUN being created.
 
+ > **TL;DR:** Mutable systems can do both immutability and mutability, so they're a more powerful and versatile foundation to build on.
+
 Scalability of immutable/append-only logs. Yeah, to maintain performance, algorithmically, either need to do compaction which generates roughly `B1+(B2+B1)...` Bytes of excess storage -for every `B` byte delta to a record, you need to regenerate a full snapshot of the final head/state, if you want users to have a fast render time. If you're allowed to delete old snapshots, this saves a lot of space/money, but... if the underlying system is immutable, then you either have to use an external system - proving immutability is not a universal foundation - or you use your same system, and swallow the overhead cost.
 
 If you don't do compaction ahead of time to get `O(1)` render, then you're forced to do `O(N)` lookups on client reads - yes you can optimize this a little for machines that already have history on it, you just need `N-Nx` (items since last seen) but that is still `N` not `1`.
