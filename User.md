@@ -65,12 +65,19 @@ Authenticates a user, previously created via User.create.
 ```javascript
 user.auth(alias, pass, cb, opt)
 ```
+ or also
+
+```javascript
+user.auth(pair, cb, opt)
+```
 
 ### Parameters
 
 `alias` (string) - Username or Alias which can be used to find a user.
 
 `pass` (string) - Passphrase for the user
+
+`pair` (object) - Object containing the key pair of the user
 
 `cb`(userReference) (function) - Callback that is to be called upon authentication of the user.
 
