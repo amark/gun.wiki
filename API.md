@@ -403,7 +403,17 @@ Once initially and whenever the property or node you're focused on changes, this
 
 Since gun streams data, the callback will probably be called multiple times as new chunk comes in.
 
-To remove a listener call .off() on the same property or node.
+To remove a listener call .off() on the same property or node. This removes all listeners. To remove a specific listener, the best current solution is as follows ([more details here](https://github.com/amark/gun/issues/713)): 
+```javascript
+var ev = null
+var listenerHandler = (value, key, _msg, _ev) => {
+  ev = _ev
+  //...
+}
+node.on(listenerHandler)
+node.get('someValue').put(6) //trigger listener to set ev
+ev.off() //remove listener
+```
 
  > Note: If data is a node (object), it may have `_` meta property on it. If you [delete](/docs/Delete) an item, you might get a `null` tombstone.
 
