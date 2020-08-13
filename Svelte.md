@@ -334,7 +334,7 @@ Gun.chain.subscribe = function(publish) {
     gun = gun.on(data => publish(data))
   }
 
-  return gun.off()
+  return gun.off
 }
 export const gun = Gun()
 export default Gun
