@@ -59,6 +59,8 @@ gun._.on('out', {
 
 It runs through the root and is emitted as a put event. The default listener should do the following:
 
+ > In 2020, we're rethinking the format of this event due to performance issues around large `put` graphs. It is perfectly valid to send a large graph, but the javascript performance of iterating over it is pathetic, especially if each listener winds up doing it. A better way that is both faster and reduces code, is if GUN does a CPU scheduled looping for you, and listeners receive each atomic value individually.
+
 1. Make sure the data is a valid graph.
 2. Calculate the diff from the current graph using the conflict resolution rule.
 3. Merge the diff into the graph for whatever data this peer is tracking.
