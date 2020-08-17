@@ -67,6 +67,10 @@ It runs through the root and is emitted as a put event. Here are some things tha
 4. Merge the diff into the graph for whatever data this peer is tracking & emit diff down the chain. (API)
 5. Save the data to disk. (Ack)
 
+Maybe this can be summarized as two types of operations, a "reject/continue" and a "success/ack". Rejects should ack immediately and be viewed as totaling, however a completion does not necessarily mean success. Likewise, a storage-like operation's success should ack, but not necessarily right away or does it represent completeness.
+
+This means 2020+ versions of GUN should include some sort of core ack aggregation mechanism, to maintain network performance (reducing noisy acks on a per-value level) yet also get disk performance improvements (scheduling per-value processing and batching). 
+
 ### GET
 
 Now we can GET the data we just saved by generating an event that follows the wire spec:
