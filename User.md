@@ -315,6 +315,13 @@ If you know a users publicKey you can get his user graph and see any unencrypted
 gun.user(publicKey).once(console.log)
 ```
 
+## Acting upon successful user Authentication
+
+After creating a user (`user.create()`) and authenticating it (`user.auth()` and/or `user.recall()`), you can use `gun.on('auth', cb)` in order to run code that's relying on a user being authenticated:
+
+```javascript
+gun.on( 'auth', ack => console.log('Authentication was successful: ', ack))
+```
 
 ## SEA
 
