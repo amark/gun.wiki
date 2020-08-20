@@ -120,6 +120,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
 
 ## Framework Integrations
 
+- [Google Cloud Function](https://github.com/mimiza/google-cloud-function-gun)
+  - An example of using Google Cloud Function + Gun by [mimiza](https://github.com/mimiza)
 - [svelte gundb example](https://github.com/ak5/svelte-gun-example)
   - This is a project template for Svelte apps with the gun database.
 - [sapper/svelte gundb example](https://gitlab.com/trokster/svelte-sapper-gun-template)
