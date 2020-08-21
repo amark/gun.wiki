@@ -38,7 +38,7 @@ gun.get('#anything').get('2020-06-06-keyword#'+hash).put('hello world')
 You should be able to mix & match this, for instance, creating an immutable inbox:
 
 ```
-gun.get('notfy@Alice/2020/1/1#').get(notificationHash)
+gun.get('notify@Alice/2020/1/1#').get(notificationHash)
 ```
 
 This would let you send notifications to Alice that she could read that others cannot edit. If you do not want others to be able to read these notifications, you can encrypt them with a [key pair](SEA#quickstart).
