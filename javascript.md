@@ -69,7 +69,7 @@ It runs through the root and is emitted as a put event. Here are some things tha
 
 Maybe this can be summarized as two types of operations, a "reject/continue" and a "success/ack". Rejects should ack immediately and be viewed as totaling, however a completion does not necessarily mean success. Likewise, a storage-like operation's success should ack, but not necessarily right away or does it represent completeness.
 
-This means 2020+ versions of GUN should include some sort of core ack aggregation mechanism, to maintain network performance (reducing noisy acks on a per-value level) yet also get disk performance improvements (scheduling per-value processing and batching). 
+This means 2020+ versions of GUN should include some sort of core ack aggregation mechanism, to maintain network performance (reducing noisy acks on a per-value level) yet also get disk performance improvements (scheduling per-value processing and batching). Messages that may get split up should try to determine the lexical ranges or hash trees to ack on in advance, and noisy acks can be reduced by each peer specifying network/subscriber size and minimum ack threshold, meaning browser peers will toss a random coin to determine to ack or not, and if not enough acks come back then sender can retry.
 
 ### GET
 
