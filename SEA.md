@@ -276,3 +276,32 @@ Read the secret data, if and only if you are allowed to.
 var msg = await SEA.encrypt("Please do not tell this to anybody", 'secret passphrase');
 console.log(await SEA.decrypt(msg, 'passphrase secret')); // false
 ```
+
+## Troubleshooting
+
+### ReferenceError: CryptoKey is not defined
+
+In some scenarios (Node.js and browser), the following code result in an error:
+
+```javascript
+const Gun = require('gun');
+require('gun/sea');
+
+let gun = Gun();
+let user = gun.user();
+
+user.create('alice', 'unsafepassword', ack => {
+    // Causes ReferenceError: CryptoKey is not defined.
+})
+```
+
+When this happens and you inspect `Gun`, you will find that `Gun.SEA` is undefined.
+A temporary workaround for this is to set it manually:
+
+```javascript
+const Gun = require('gun');
+const SEA = require('gun/sea');
+if (typeof Gun.SEA === 'undefined') {
+    Gun.SEA = SEA;
+}
+```
