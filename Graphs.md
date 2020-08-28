@@ -1,8 +1,10 @@
-[THE CRASH COURSE PAGE HAS CHANGED LOCATIONS, CLICK HERE!](Crash-Course)
+Graph data structures have the advantage of supporting all other data types, such as key/value pairs, relational or table-based data, documents, and even hypergraphs. They look like this:
 
-(This page will be used for explaining data structures in the future).
+![Graphs](https://gun.eco/see/graphs.gif)
 
-This article will go over how it is easy to create interconnected data with GUN's graph features, combining key/value, relational, and document based data together. It will also be a great introductory guide on how to use pretty much every one of GUN's API methods.
+All these records can be updated at extremely fast speeds in a p2p network, thanks to the [conflict resolution](Conflict-Resolution-with-Guns) algorithm, to support things like realtime GPS coordinates or live streaming video.
+
+The rest of this article will now go over how it is easy to create interconnected data with GUN's graph features, combining a variety of data types together. It will also be a great introductory guide on how to use pretty much every one of GUN's core API methods.
 
 > Note: This article requires gun v0.8.x or above.
 
