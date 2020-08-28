@@ -2,9 +2,9 @@ Graph data structures have the advantage of supporting all other data types, suc
 
 ![Graphs](https://gun.eco/see/graphs.gif)
 
-All these records can be updated at extremely fast speeds in a p2p network, thanks to the [conflict resolution](Conflict-Resolution-with-Guns) algorithm, to support things like realtime GPS coordinates or live streaming video.
+All of these records can be updated at extremely fast speeds in a p2p network, thanks to the [conflict resolution](Conflict-Resolution-with-Guns) algorithm, to support things like realtime GPS coordinates or live streaming video. To see a bunch of visual examples of the variety of applications graphs can be used for, check out the [main repo](https://github.com/amark/gun#readme). The reason that this is the case is because in mathematics any data structure can be represented as a graph. For instance tables as "matrices" or documents as "trees", but not all graphs can be represented accurately as just a tree alone.
 
-The rest of this article will now go over how it is easy to create interconnected data with GUN's graph features, combining a variety of data types together. It will also be a great introductory guide on how to use pretty much every one of GUN's core API methods.
+It is also easy to prove this out with GUN in code by creating interconnected data using only a couple core [API](./API) methods. So here is an introductory  guide on how to combine a variety of different data types together.
 
 > Note: This article requires gun v0.8.x or above.
 
