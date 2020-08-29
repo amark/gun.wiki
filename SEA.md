@@ -277,38 +277,6 @@ var msg = await SEA.encrypt("Please do not tell this to anybody", 'secret passph
 console.log(await SEA.decrypt(msg, 'passphrase secret')); // false
 ```
 
-### Directly put() to user space WITHOUT user.authenticate()
-(added by [mimiza](https://github.com/mimiza) _for the sake of a better world. But this knowledge is his own, it's some one else's discovery_ :))
-```
-// THE LONG WAY
-var pair = await sea.pair()
-var key = `anything~${pair.pub}.` // notice 'anything', it can be any string (cool huh?)
-var sig = await sea.sign(
-    {
-        "#": key,
-        ".": "rel",
-        ":": { "#": "foo" },
-        // ">": +new Date()
-    },
-    pair
-)
-
-await gun
-    .get(key)
-    .get("rel")
-    .put(sig)
-
-await gun
-    .get(key)
-
-// THE SHORT WAY
-
-var pair = await sea.pair()
-var key = `anything~${pair.pub}.`
-var sig = await sea.sign({":": "hello world"}, pair)
-await gun.get(key).put(sig)
-```
-
 ## Troubleshooting
 
 ### ReferenceError: CryptoKey is not defined
