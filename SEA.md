@@ -292,15 +292,21 @@ var sig = await sea.sign(
     },
     pair
 )
-await gun
-    .get(key)
 
-// THE SHORT WAY
 await gun
     .get(key)
     .get("rel")
     .put(sig)
 
+await gun
+    .get(key)
+
+// THE SHORT WAY
+
+var pair = await sea.pair()
+var key = `anything~${pair.pub}.`
+var sig = await sea.sign({":": "hello world"}, pair)
+await gun.get(key).put(sig)
 ```
 
 ## Troubleshooting
