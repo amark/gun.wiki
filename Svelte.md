@@ -199,7 +199,7 @@ import { gun } from "./initGun.js"
 // ...
 
 let input = ""
-const create = () => gun.get("todos").key(input).put({ title: input, done: false })
+const create = () => gun.get("todos").get(input).put({ title: input, done: false })
 </script>
 
 <input placeholder="Add todo" bind:value={input} />
