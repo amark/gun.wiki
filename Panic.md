@@ -30,11 +30,15 @@ cd <gun root>
 npm run test test/panic/load.js
 ```
 
+### Troubleshooting
+
 If:
 
 - You see `Server error: Cannot find module 'gun'`; or
 - The test `1) GUN has spawned!` fails (indicated by red color);
 
 then go back to setup.
+
+If you see `1) Uncaught error outside test suite`, make sure there are no other Gun servers (or other services) running on the same port(s) and try again.
 
 Feel free to jump on http://chat.gun.eco if you get stuck.
