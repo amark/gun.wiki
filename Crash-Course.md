@@ -1,6 +1,6 @@
 The 2 minute Crash Course!
 
-[embed broken, click here for the interactive scrimba tutorial](https://scrimba.com/scrim/cW2Vsa.embed)
+[embed broken, click here for the scrimba screencast](https://scrimba.com/scrim/cW2Vsa.embed)
 
 ### Next up?
 
