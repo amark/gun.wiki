@@ -119,7 +119,7 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
     3. [GunUser](https://github.com/diatche/gun-util#GunUser): Promises and safety checks for authentication.
 
 ## Framework Integrations
-
+- [Gun Phaser Multiplayer Boilerplate](https://github.com/mimiza/webpack-gun-phaser-multiplayer-boilerplate)
 - [Google Cloud Function](https://github.com/mimiza/google-cloud-function-gun)
   - An example of using Google Cloud Function + Gun by [mimiza](https://github.com/mimiza)
 - [svelte gundb example](https://github.com/ak5/svelte-gun-example)
