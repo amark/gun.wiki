@@ -62,6 +62,8 @@ There are plenty of great tools out there (Figma, etc.) but unless it is Open So
 
 Yes :). Not necessarily for my storyline (the main one I want everyone to play), but their own games that their friends can play. This is my comment about "culture" earlier. I don't know how familiar you are with my 6+ years of [GUN](https://github.com/amark/gun), I am an extremely voluntaryist free-will based person that hates hates hates hates telling anybody to ever do anything even if they say "what can I do for you?" :P the fact I'm talking to you this much is like... hospitalizing for me. But the [Freeism economics](http://math.free.eco) (I assume you have seen those articles & video tho?) has made me realize that the risk of AI only being controlled by Facebook/Google/China could absolutely lead to dystopia for humanity and I'm not convinced any other system could stop that, or that itself wouldn't be worse (yes, I view most Blockchains as pretty much equal to all the problems of the current system we have now, just a little less corruptable, but still systemically the same).
 
+<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/1HJdrBk3BlE" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
+
  > I have big frustrations with Google in particular. I have been thinking and working on open source, open data and customizable ranking algorithm for search for 5 years although unsuccessful.
 
 :D you should team up with Martti! (Satoshi's 1st contributor to Bitcoin! He stopped in 2011 on Bitcoin and switched in 2014 to building a p2p Google algorithm that he thinks is more important than Bitcoin itself. And I agree!) Bitcoin / Blockchain are "slightly better" systems, but fundamentally have the same categories of problems (debt), so they won't actually lead to major world changes. However, Martti's algorithm (which I baked into my economic models for Freeism), I think and believe can result in real change. He's also on our team if you're in our GUN community chat you've probably seen him around.
@@ -124,3 +126,5 @@ Its 7am here, I've been up all night... so I gotta run but I'm super super super
 <3 <3 <3 <3
 
  > Do take rest and sleep!
+
+And you, dear reader, do you want to help us create games of compassion? [Message me](https://twitter.com/marknadal)!
