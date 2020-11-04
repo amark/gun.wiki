@@ -581,6 +581,18 @@ Map iterates over each property and item on a node, passing it down the chain, b
 
 > Note: As of `v0.6.x` the transform function is in experimental mode. Please play with it and report bugs or suggestions on how it could be improved to be more useful.
 
+### Disclaimer
+ If your data is cyclic and has a lot of self-references, you may receive multiple callbacks with the same result.
+ For example:
+ "Alice is both the president of the company, the wife of Bob, and the friend to the cat."
+ This would return 3 times:
+ ```
+  key: president value: alice,
+  key: wife value: alice,
+  key: friend value: alice
+ ```
+ .map does not exclude or unify nodes, because they exist in different contexts, it is up to you on either UI side or in structuring your data to   take this into account.
+
 ### Examples
 Iterate over an object
 ```javascript
