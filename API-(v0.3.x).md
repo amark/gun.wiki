@@ -570,12 +570,12 @@ If you don't know the property names to [`.path`](#path) into, or need to `"forE
 ### Disclaimer
  If your data is cyclic and has a lot of self-references, you may receive multiple callbacks with the same result.
  For example:
- "Alice is both the president of the company, the wife of Bob, and the slave to the cat."
+ "Alice is both the president of the company, the wife of Bob, and the friend to the cat."
  This would return 3 times:
  ```
   key: president value: alice,
   key: wife value: alice,
-  key: slave value: alice
+  key: friend value: alice
  ```
  .map does not exclude or unify nodes, because they exist in different contexts, it is up to you on either UI side or in structuring your data to   take this into account.
 
