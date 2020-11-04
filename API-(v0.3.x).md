@@ -567,6 +567,18 @@ If you don't know the property names to [`.path`](#path) into, or need to `"forE
  - a `Callback` function
  - an `Options` object
 
+### Disclaimer
+ If your data is cyclic and has a lot of self-references, you may receive multiple callbacks with the same result.
+ For example:
+ "Alice is both the president of the company, the wife of Bob, and the slave to the cat."
+ This would return 3 times:
+ ```
+  key: president value: alice,
+  key: wife value: alice,
+  key: slave value: alice
+ ```
+ .map does not exclude or unify nodes, because they exist in different contexts, it is up to you on either UI side or in structuring your data to   take this into account.
+
 ## Callback(value, property)
 The callback is invoked as new data becomes available, and is subscribed to subsequent changes like [`.on`](#on). Since there may be multiple peers and several layers of data, the callback may be invoked with the same data multiple times, but it will always be the latest at that point in time. It's given both the value and the field it was placed under.
 
