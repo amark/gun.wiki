@@ -128,3 +128,9 @@ Its 7am here, I've been up all night... so I gotta run but I'm super super super
  > Do take rest and sleep!
 
 And you, dear reader, do you want to help us create games of compassion? [Message me](https://twitter.com/marknadal)!
+
+ # Video
+
+Let's skip ahead to what I suspect will be some of the harder parts of Meta Editor: Video encoding. Javascript is notoriously slow, so the proper way for us to do this is to implement this all in Rust with a WebGL renderer (see the section above on video game UI menu system), however I'd need somebody to contribute help in this area because I lack graphics programming. Till then, we're just going to have to cheat.
+
+Exporting images is easy enough, but I was not sure if exporting video was possible. It seems like we can [copy video into a canvas element](https://youtu.be/K00jm5A4E8c), and then we can [record a video](https://mozdevs.github.io/MediaRecorder-examples/record-canvas-to-video.html) ([code](https://github.com/mozdevs/MediaRecorder-examples/blob/gh-pages/record-canvas-to-video.js)) from the canvas and make it [downloadable](https://mozdevs.github.io/MediaRecorder-examples/download-blob.html) - all from the browser, no servers! This will be useful for trimming or combining multiple videos into 1 video.
