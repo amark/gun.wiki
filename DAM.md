@@ -20,12 +20,20 @@ If you are connected to another GUN peer, you can ask them to connect to another
 
 ```javascript
 var gun = Gun('http://localhost:8765/gun'); // Connect to a local peer
-var mesh = gun.back('opt.mesh'); // DAM;
+var mesh = gun.back('opt.mesh'); // DAM
 // Ask local peer to connect to another peer.
 mesh.say({dam: 'opt', opt: {peers: 'https://guntest.herokuapp.com/gun'}});
 ```
 
 Note, just because you ask for the peer to connect, does not mean they have to. To prevent abuse, the asked peer may only connect up to 6 other peers on a first-come first-serve basis, and may quickly drop peers if they go offline for longer than a few minutes and stop retrying connections until asked again.
+
+ ### Removing Peers
+
+```
+var mesh = gun.back('opt.mesh'); // DAM
+var peers = gun.back('opt.peers');
+Object.keys(peers).forEach(id => mesh.bye(id)); // if this doesn't work, please complain on chat.
+```
 
  ### Neighbor Messages
 
