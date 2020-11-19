@@ -30,6 +30,11 @@ var bob = await SEA.pair();
 var enc = await SEA.encrypt('shared data', await SEA.secret(bob.epub, alice));
 await SEA.decrypt(enc, await SEA.secret(alice.epub, bob));
 // `.secret` is Elliptic-curve Diffie–Hellman
+// Bob allows Alice to write to part of his graph, he creates a certificate for Bob
+var certificate = await SEA.certify(alice.pub, ["^AliceOnly.*"], bob)
+// Alice logged in, she has a certificate signed by Bob
+await gun.get('~'+bob.pub).get('AliceOnly').get('do-not-tell-anyone').put(enc, null, {opt: {cert: certificate}})
+await gun.get('~'+bob.pub).get('AliceOnly').get('do-not-tell-anyone').once(console.log) // return 'enc'
 })();
 </script>
 ```
@@ -215,6 +220,33 @@ console.log(await SEA.verify(msg, other.pub)); // false
 ```
 
 The default cryptographic primitive signs a SHA256 fingerprint of the data.
+
+## Certify
+
+THIS IS AN EARLY EXPERIMENTAL COMMUNITY SUPPORTED METHOD THAT MAY CHANGE API BEHAVIOR WITHOUT WARNING IN ANY FUTURE VERSION.
+
+```javascript
+SEA.certify(certificants, patterns, issuer, cb, opt)
+```
+
+### Example
+
+```javascript
+var alice = await SEA.pair()
+var dave = await SEA.pair()
+var bob = await SEA.pair()
+
+var certificate = await SEA.certify([dave, bob], ['^techTeam.*'], alice, null, {expiry: Gun.state() + 60*60*24*7}) // expired in 7 days
+// Bob logged in, he can write to Alice's graph
+await gun.get('~'+alice.pub).get('techTeam').get('any').get('thing').get('else').put('this is a secret', null, {opt: {cert: certificate}})
+```
+### Parameters
+
+#### "certificants": A string (Bob.pub) || a pair || an array of pubs/pairs. These people will have the rights.
+#### "patterns": A string (^inbox.*), or an array of strings [^inbox.*, ^secret\-group.*]. These patterns will be used to check against soul+'/'+key
+#### "issuer": Key pair or priv of the certificate issuer
+#### "cb": A callback function after all things are done
+#### "opt": If opt.expiry (a timestamp) is set, SEA won't sync data after opt.expiry. If opt.expiry is not set, this certificate will be valid PERMANENTLY.
 
 ## verify
 
