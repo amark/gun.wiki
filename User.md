@@ -83,7 +83,7 @@ user.auth(pair, cb, opt)
 
 `opt` (object) - Option Object containing options for authentiaction. (In gun options are added at end of syntax. `opt` is rarely used, hence is added at the end.)
 
-    `opt = {change:'newPassword'}` can be used to change user's password to `'newPassword'`
+`opt = {change:'newPassword'}` can be used to change user's password to `'newPassword'`
 
 ### Return via Callback
 
