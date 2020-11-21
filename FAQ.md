@@ -27,7 +27,9 @@
 
 [Can I use GUN timestamps for ordering lists of nodes in UI?](#timestamps)
 
-[Can i use .on with event.off as an alternative for .once?](#event.off)
+[Can I use .on with event.off as an alternative for .once?](#event.off)
+
+[Can I use GUN inside a Web Worker?](#webworker)
 
 [Collaborative document or text editing?](#text)
 
@@ -233,6 +235,44 @@ Now gun.get('comment').onceComment(cb) only fires once with valid comment
 <a href='FAQ#top'>Back to Top</a>
 
 -----------------
+
+***
+#### Can I use GUN in a Web Worker? <a name="webworker"></a>
+
+Yes! You just need to fake the `window` object and then load all the scripts with `importScipts()`. Web Workers don't have access to localStorage, so you'll have to use indexedDB RAD adapter to be able to persist data in the browser IndexedDB. So you can have a separate thread to handle GUN requests. But mind that a worker will have to load and execute all those scripts at the start and that may create a delay before the first message being processed.
+
+```
+const window = {
+  crypto: self.crypto,
+  TextEncoder: self.TextEncoder,
+  TextDecoder: self.TextDecoder,
+  WebSocket: self.WebSocket,
+}
+
+importScripts('../js/gun.min.js')
+importScripts('../js/sea.js')
+importScripts('../js/radix.js')
+importScripts('../js/radisk.js')
+importScripts('../js/store.js')
+importScripts('../js/rindexed.js')
+
+const gun = new window.Gun({ localStorage: false })
+
+onmessage = (e) => {
+  gun
+    .get(e.data)
+    .map()
+    .on((d, k) => {
+      postMessage({ k, d })
+    })
+}
+```
+
+<a href='FAQ#top'>Back to Top</a>
+
+-----------------
+
+
 
 A response to ["A Local-first Database"](https://jaredforsyth.com/posts/local-first-database-gun-js/) while it was in draft. Below sections cover a lot of subject areas and worth being added here until that article finalizes or this information is merged into the FAQ.
 
