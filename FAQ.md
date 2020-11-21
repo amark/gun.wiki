@@ -234,8 +234,6 @@ Now gun.get('comment').onceComment(cb) only fires once with valid comment
 
 <a href='FAQ#top'>Back to Top</a>
 
------------------
-
 ***
 #### Can I use GUN in a Web Worker? <a name="webworker"></a>
 
