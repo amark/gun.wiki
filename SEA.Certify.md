@@ -1,6 +1,6 @@
 _**THIS IS AN EARLY EXPERIMENTAL COMMUNITY SUPPORTED METHOD THAT MAY CHANGE API BEHAVIOR WITHOUT WARNING IN ANY FUTURE VERSION.**_
 
-Do you want to write data to allow someone to write to parts of your graph using their own key pair? Yes, this feature is for you. With SEA.certify, you can **create a Certificate and give it to the people that you allow to write to your own graph**. A Certificate is a plain text that describe **WHO** have the right to write to your graph, and **WHERE** they can write, and until **WHEN**. You don't need to encrypt the Certificate, because it must be readable by everyone and every peer so that everyone/every-peer could sync the incoming writes (using _**gun.put(data, null, {opt: {cert: certificate}})**_).
+Do you want to allow someone to write to parts of your graph using their own key pair? Yes, this feature is for you. With SEA.certify, you can **create a Certificate and give it to the people that you allow to write to your own graph**. A Certificate is a plain text that describe **WHO** have the right to write to your graph, and **WHERE** they can write, and until **WHEN**. You don't need to encrypt the Certificate, because it must be readable by everyone and every peer so that everyone/every-peer could sync the incoming writes (using _**gun.put(data, null, {opt: {cert: certificate}})**_).
 
 Your pub won't be shown in the Certificate. No one knows who created a Certificate. When the Certificate is used in a gun.put function, it will be verified by SEA against the pub of the graph owner.
 
