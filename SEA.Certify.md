@@ -57,7 +57,7 @@ gun.get('~'+Alice.pub).get('inbox').get('deeper').put('hello world', null, {opt:
 user.get('blacklist').get(Bob.pub).put(true) // OPTION 1: She directly manages her blacklist, in her graph.
 
 // OPTION 2: Alice could point the blacklist to her husband's graph:
-user.get('blacklist').put({'#': AliceHusband.pub+'/blacklist'})
+user.get('blacklist').put({'#': '~'+AliceHusband.pub+'/blacklist'})
 
 // Now on AliceHusband's side, HE can add Bob to his blacklist:
 user.get('blacklist').get(Bob.pub).put(true)
