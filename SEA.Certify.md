@@ -15,7 +15,7 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * A group of people _**[Array]**_: [Bob.pub, Dave.pub, Lili] <-- _Lili_ is an Object that contains _pub_ as a key, and SEA.certify will look for _Lili.pub_.
   * A person _**[String || Object]**_: Pub of a person (ie. Bob.pub), or an Object that contains _pub_ as a key (ie. just Bob).
 
-* **patterns** _**[String || Array]**_: The rules of the Certificate. These rules are RegEx (Regular Expressions). These rules are used to check against **path**. **Path is a string that stands after your Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```javascript gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```javascript private/deep/deeper```. Some example:
+* **patterns** _**[String || Array]**_: The rules of the Certificate. These rules are RegEx (Regular Expressions). These rules are used to check against **path**. **Path is a string that stands after your Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep/deeper```. Some examples of patterns:
 ```javascript
 .* // every WHERE
 
@@ -30,8 +30,8 @@ SEA.certify(certificants, patterns, authority, cb, opt)
 
 * **cb**: A callback function that runs after a Certificate is created.
 
-* **opt**: Options of the Certificate. _Opt_ is an object that describe WHEN the Certificate expires, and a BLACKLIST incase you want to revoke access you gave to someone.
-  * **opt.expiry** **[Integer || Float]**: A timestamp (_Date.now()_ or _Gun.state()_) to set the Certificate to expires in the future.
+* **opt**: Options of the Certificate. _Opt_ is an object that describe WHEN the Certificate expires, and a BLACKLIST in case you want to revoke access that you gave to someone.
+  * **opt.expiry** **[Integer || Float]**: A timestamp (ie. _Date.now()+10000_ or _Gun.state()+10000_) to set the Certificate to expires in the future.
     * If **opt.expiry** IS NOT SET, the Certificate is valid PERMANENTLY, and this is dangerous!
   * **opt.blacklist** **[String]**: A blacklist, in case you want to revoke _ie. Bob_ after giving him the Certificate.
     * If **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at ```javascript gun.get('~AlicePub/blacklist').get('BobPub').once(**value** => value === true || value === 1)```
