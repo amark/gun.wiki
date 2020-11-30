@@ -34,8 +34,8 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * **opt.expiry** **[Integer || Float]**: A timestamp (ie. _Date.now()+10000_ or _Gun.state()+10000_) to set the Certificate to expires in the future.
     * If **opt.expiry** IS NOT SET, the Certificate is valid PERMANENTLY, and this is dangerous!
   * **opt.blacklist** **[String]**: A blacklist, in case you want to revoke _ie. Bob_ after giving him the Certificate.
-    * If **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at ```javascript gun.get('~AlicePub/blacklist').get('BobPub').once(**value** => value === true || value === 1)```
-    * If **opt.blacklist** starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at ```javascript gun.get('~YourPub').get('blacklist').get('BobPub').once(**value** => value === true || value === 1)```
+    * If **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at ```gun.get('~AlicePub/blacklist').get('BobPub').once(value => value === true || value === 1)```
+    * If **opt.blacklist** starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at ```gun.get('~YourPub').get('blacklist').get('BobPub').once(value => value === true || value === 1)```
     * If SEA finds the **value** and it equals **true** or **1**, then Bob is blacklisted and SEA won't sync his writes.
 
 # SOME EXAMPLES
