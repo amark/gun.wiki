@@ -58,6 +58,8 @@
   - Raspberry Pi thermostat application using Gun to sync client UIs ~ By [paullj1](https://github.com/paullj1)
 - [Gewd Notes](https://gewd-notes.surge.sh/#/)
   - Workflowy clone using gun ~ By [negue](https://github.com/negue)
+- [CHAIN](https://itsvetobaby.github.io/chain/)
+  - Point of sale using gun w' no signup ~ By [VETO](https://github.com/itsvetobaby)
 
 ## Plugins / Helpers
 
