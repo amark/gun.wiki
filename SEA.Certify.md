@@ -16,6 +16,7 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * A person _**[String || Object]**_: Pub of a person (ie. Bob.pub), or an Object that contains _pub_ as a key (ie. just Bob).
 
 * **patterns** _**[String || Array]**_: The rules of the Certificate. These rules are RegEx (Regular Expressions). These rules are used to check against **path**. **Path is a string that stands after your Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep/deeper```. Some examples of patterns:
+
 ```javascript
 .* // every WHERE
 
