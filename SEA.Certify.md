@@ -1,13 +1,13 @@
 _**THIS IS AN EARLY EXPERIMENTAL COMMUNITY SUPPORTED METHOD THAT MAY CHANGE API BEHAVIOR WITHOUT WARNING IN ANY FUTURE VERSION.**_
 
-Do you want to allow someone to write to parts of your graph using their own key pair? Yes, this feature is for you. With SEA.certify, you can **create a Certificate and give it to the people that you allow to write to your own graph**. A Certificate is a plain text that describe **WHO** have the right to write to your graph, and **WHERE** they can write, and until **WHEN**. You don't need to encrypt the Certificate, because it must be readable by everyone and every peer so that everyone/every-peer could sync the incoming writes (using _**gun.put(data, null, {opt: {cert: certificate}})**_).
+Do you want to allow someone to write to parts of your graph using their own key pair? Yes, this feature is for you. With SEA.certify, you can **create a Certificate and give it to the people that you allow to write to your own graph**. A Certificate is a plain text that describes **WHO** have the right to write to your graph, and **WHERE** they can write, and until **WHEN**. You don't need to encrypt the Certificate, because it must be in plain text and interpretable by everyone and every peer/machine so that everyone/every peer/every machine could sync the incoming writes (using _**gun.put(data, null, {opt: {cert: certificate}})**_).
 
-Your pub won't be shown in the Certificate. No one knows who created a Certificate. When the Certificate is used in a gun.put function, it will be verified by SEA against the pub of the graph owner.
+When you issue a Certificate, your pub won't be shown in the Certificate. No one knows who created a Certificate. When the Certificate is used in a gun.put function, it will be verified by SEA against the pub of the graph owner.
 
 # HOW TO USE SEA.CERTIFY
 
 ```javascript
-SEA.certify(certificants, patterns, authority, cb, opt)
+SEA.certify(certificants, policies, authority, cb, opt)
 ```
 
 * **certificants**: Certificants of the Certificate. These are the people you allow to write to your own graph. This could be:
@@ -15,16 +15,20 @@ SEA.certify(certificants, patterns, authority, cb, opt)
   * A group of people _**[Array]**_: [Bob.pub, Dave.pub, Lili] <-- _Lili_ is an Object that contains _pub_ as a key, and SEA.certify will look for _Lili.pub_.
   * A person _**[String || Object]**_: Pub of a person (ie. Bob.pub), or an Object that contains _pub_ as a key (ie. just Bob).
 
-* **patterns** _**[String || Array]**_: The rules of the Certificate. These rules are RegEx (Regular Expressions). These rules are used to check against **path**. **Path is a string that stands after your Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep/deeper```. Some examples of patterns:
-
+* **policies** _**[LEX String || Array of LEXs || LEX Object]**_: The rules of the Certificate. A string ('inbox'), or a LEX object {'*': 'inbox'}, or an Array of [LEX objects || strings]. These rules are used to check against Path and Key using Gun.text.match or String.match. These rules are used to check against **path**. **Path is a string that stands after the graph owner's Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value is ```secret```.
+  * **policies.read** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for "read" permissions, TO BE DEVELOPED.
+  * **policies.write** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for "write" permissions. You can set "write" rules directly in the policies if there is no **policies.read**. In case you have **policies.read**, you need to set **policies.write**
+  *  **OVERWRITE-PROOF**: If any LEX object is matched, and it has Key "+" and its Value contains "*", Path string or Key string must contain Certificant's Pub (the one who puts) string.
+  * To learn more about RAD/LEX, please check out these docs: https://gun.eco/docs/RAD or https://gun.eco/docs/LEX
+  * Some examples of policies:
 ```javascript
-.* // every WHERE
+{"*": "notifications", "+": "*"} // Path must start with "notifications", then Path or Key must contain Certificant's Pub (it's just .indexOf())
 
-^inbox.* // must starts with "inbox" and then every WHERE after "inbox". "get('inbox').get('Alice').get('secret').put('abc')" and "get('inbox').get('Bob').get('sensitive').put('something')" ARE ALL OK.
+{"#": {"*": "inbox"}} // must starts with "inbox" and then every WHERE after "inbox". "get('inbox').get('Alice').get('secret').put('abc')" and "get('inbox').get('Bob').get('sensitive').put('something')" ARE ALL OK.
 
-^inbox\/Bob$ // ONLY "get('inbox').get('Bob').put('something')" is OK, "get('inbox').get('Bob').get('deeper').put('something')" IS NOT OK
+"inbox/Bob" // Path must equal "inbox/Bob", it is LEX exact match. {"=":"inbox/Bob"}
 
-[^inbox.*, ^projects.*, ^employees.*] // an Array of patterns/rules
+[inbox, {"*":"projects", "+": "*"}, {"*":"employees"}] // an Array of rules, if any matches, continue
 ```
 
 * **authority**: Certificate Authority or Certificate Issuer. This is your priv, or your key pair.
