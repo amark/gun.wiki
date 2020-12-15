@@ -22,13 +22,13 @@ SEA.certify(certificants, policies, authority, cb, opt)
   * To learn more about RAD/LEX, please check out these docs: https://gun.eco/docs/RAD or https://gun.eco/docs/LEX
   * Some examples of policies:
 ```javascript
-{"*": "notifications", "+": "*"} // Path must start with "notifications", then Path or Key must contain Certificant's Pub (it's just .indexOf())
+{"*": "notifications", "+": "*"} // Path must start with "notifications", then Path or Key must contain Certificant's Pub (it's just (path||key).indexOf(pub))
 
-{"#": {"*": "inbox"}} // must starts with "inbox" and then every WHERE after "inbox". "get('inbox').get('Alice').get('secret').put('abc')" and "get('inbox').get('Bob').get('sensitive').put('something')" ARE ALL OK.
+{"#": {"*": "inbox"}} // Path must start with "inbox". "get('inbox').get('Alice').get('secret').put('abc', null, cert)" and "get('inbox').get('Bob').get('sensitive').put('something', null, cert)" ARE ALL OK.
 
-"inbox/Bob" // Path must equal "inbox/Bob", it is LEX exact match. {"=":"inbox/Bob"}
+"inbox/Bob" // Path must equal "inbox/Bob", it is a LEX exact match {"=":"inbox/Bob"}
 
-[inbox, {"*":"projects", "+": "*"}, {"*":"employees"}] // an Array of rules, if any matches, continue
+["inbox", {"*":"projects", "+": "*"}, {"*":"employees"}] // an Array of rules. If any matches, continue.
 ```
 
 * **authority**: Certificate Authority or Certificate Issuer. This is your priv, or your key pair.
@@ -38,9 +38,11 @@ SEA.certify(certificants, policies, authority, cb, opt)
 * **opt**: Options of the Certificate. _Opt_ is an object that describe WHEN the Certificate expires, and a BLACKLIST in case you want to revoke access that you gave to someone.
   * **opt.expiry** **[Integer || Float]**: A timestamp (ie. _Date.now()+10000_ or _Gun.state()+10000_) to set the Certificate to expires in the future.
     * If **opt.expiry** IS NOT SET, the Certificate is valid PERMANENTLY, and this is dangerous!
-  * **opt.blacklist** **[String]**: A blacklist, in case you want to revoke _ie. Bob_ after giving him the Certificate.
-    * If **opt.blacklist** starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at ```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
-    * If **opt.blacklist** starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at ```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+  * **opt.blacklist** **[String || Object]**: A blacklist, in case you want to revoke _ie. Bob_ after giving him the Certificate.
+    * **opt.blacklist.read [String || Object]**: path or a Gun ref object ```{'#': '~ManagerPub/blacklist'}``` to the READ blacklist.
+    * **opt.blacklist OR opt.blacklist.write [String || Object]**: path or a Gun ref object ```{'#': '~ManagerPub/blacklist'}``` to the WRITE blacklist.
+    * If it is a string and starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at ```gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+    * If it starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at ```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
     * If SEA finds the **value** and it equals **true** or **1**, then Bob is blacklisted and SEA won't sync his writes.
 
 # SOME EXAMPLES
