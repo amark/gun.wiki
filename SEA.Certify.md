@@ -55,7 +55,7 @@ var Dave = await SEA.pair()
 
 // Alice wants to allow Bob and Dave to use write to her "inbox" and "stories" UNTIL TOMORROW
 // On Alice's side:
-var certificate = await SEA.certify([Bob.pub, Dave.pub], ['^inbox.*', '^stories.*'], Alice.priv, null, {expiry: Gun.state()+(60*60*24*1000), blacklist: 'blacklist'})
+var certificate = await SEA.certify([Bob.pub, Dave.pub], [{"*": "inbox", "+": "*"}, {"*": "stories"}], Alice.priv, null, {expiry: Gun.state()+(60*60*24*1000), blacklist: 'blacklist'})
 
 // Now on Bob/Dave's side, they can write to Alice's graph using gun.put:
 gun.get('~'+Alice.pub).get('inbox').get('deeper').put('hello world', null, {opt: {cert: certificate}}) // {opt: {cert: certificate}} is how you use Certificate in gun.put
