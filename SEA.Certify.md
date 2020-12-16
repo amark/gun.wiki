@@ -15,16 +15,25 @@ SEA.certify(certificants, policies, authority, cb, opt)
   * A group of people _**[Array]**_: [Bob.pub, Dave.pub, Lili] <-- _Lili_ is an Object that contains _pub_ as a key, and SEA.certify will look for _Lili.pub_.
   * A person _**[String || Object]**_: Pub of a person (ie. Bob.pub), or an Object that contains _pub_ as a key (ie. just Bob).
 
-* **policies** _**[LEX String || Array of LEXs || LEX Object]**_: The rules of the Certificate. A string ('inbox'), or a LEX object {'*': 'inbox'}, or an Array of [LEX objects || strings]. These rules are used to check against Path and Key using Gun.text.match or String.match. These rules are used to check against **path**. **Path is a string that stands after the graph owner's Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value is ```secret```.
-  * **policies.read** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for "read" permissions, TO BE DEVELOPED.
-  * **policies.write** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for "write" permissions. You can set "write" rules directly in the policies if there is no **policies.read**. In case you have **policies.read**, you need to set **policies.write**
-  *  **OVERWRITE-PROOF**: If any LEX object is matched, and it has Key "+" and its Value contains "*", Path string or Key string must contain Certificant's Pub (the one who puts) string.
-  * To learn more about RAD/LEX, please check out these docs: https://gun.eco/docs/RAD or https://gun.eco/docs/LEX
-  * Some examples of policies:
+* **policies** _**[LEX String || Array of LEXs || LEX Object]**_: The rules of the Certificate. A string ('inbox'), or a LEX object {'*': 'inbox'}, or an Array of [LEX objects || strings]. These rules are used to check against Path and Key using Gun.text.match or String.match. These rules are used to check against **path**.
+  
+  **Path is the string that stands after the graph owner's Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: ```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')```. In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value is ```secret```.
+  * **policies.read** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for **read** permissions, TO BE DEVELOPED.
+  * **policies.write** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for **write** permissions. You can set **write** rules directly in **policies** if there is no **policies.read**. In case you have **policies.read**, you need to set **policies.write**.
+  
+  **OVERWRITE-PROOF**: If any LEX object is matched, and that LEX object has Key "+" and its Value contains "*", like this ```{"*": "something", "+": "*"}```, then **either Path string or Key string must contain Certificant's Pub string**. Certificant's Pub is the pub key of the one who puts. This feature helps fight against data overwrite, but it is flexible because multiple users can still update the same Path, and everyone can still have their own space if required.
+
+  **KEEP IN MIND:** The above OVERWRITE-PROOF feature is not part of RAD/LEX feature, although it is injected to a LEX object. RAD/LEX only have 4 operators: ```=, *, >, <```
+  
+  To learn more about RAD/LEX, please check out these docs: https://gun.eco/docs/RAD or https://gun.eco/docs/LEX
+  
+  **Some examples of policies:**
 ```javascript
 {"*": "notifications", "+": "*"} // Path must start with "notifications", then Path or Key must contain Certificant's Pub (it's just (path||key).indexOf(pub))
 
 {"#": {"*": "inbox"}} // Path must start with "inbox". "get('inbox').get('Alice').get('secret').put('abc', null, cert)" and "get('inbox').get('Bob').get('sensitive').put('something', null, cert)" ARE ALL OK.
+
+{"#": {"*": "project"}, ".": {"*": "Bob"}, {"+": "*"}} // Path must start with "project" and Key must start with "Bob", then Path or Key must contain Certificant's Pub.
 
 "inbox/Bob" // Path must equal "inbox/Bob", it is a LEX exact match {"=":"inbox/Bob"}
 
