@@ -119,6 +119,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
     1. [DateTree](https://github.com/diatche/gun-util#DateTree): A time graph for efficient storage, iteration and lookup of time based data.
     2. [Encryption](https://github.com/diatche/gun-util#Encryption): Easy bulk encryption.
     3. [GunUser](https://github.com/diatche/gun-util#GunUser): Promises and safety checks for authentication.
+- [griffin](https://github.com/GiraffeKey/griffin)
+  - A decentralized document-oriented database. Built with Gun and implements an API and query language similar to MongoDB.
 
 ## Framework Integrations
 - [Gun Phaser Multiplayer Boilerplate](https://github.com/mimiza/webpack-gun-phaser-multiplayer-boilerplate)
