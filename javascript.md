@@ -1,5 +1,7 @@
 The javascript implementation of GUN is built on layers of functional utility libraries.
 
+ > Mandatory: Read the [Warning label](./internals) First!
+
 ## Type
 
 The first and most important one is a Type library that normalizes javascript's behavior across different browsers and environments. This is unfortunately necessary due to javascript's language quirks. GUN's constructor directly inherits from this library.
