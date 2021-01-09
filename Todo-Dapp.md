@@ -33,13 +33,13 @@ Let's start with some basic HTML, to create a multi-user public todo app:
 
  > This code editor is interactive! Change it, and it live updates the app.
 
-First, we need to include [GUN](https://gun.eco/), [SEA](https://gun.eco/docs/SEA), and the WebRTC adapter right above the closing `</body>` tag! (Plus some jQuery, but you could use React/Vue/etc.)
+First, we need to include [GUN](https://gun.eco/), [SEA](https://gun.eco/docs/SEA), and the WebRTC adapter (disabled due to a bug) right above the closing `</body>` tag! (Plus some jQuery, but you could use React/Vue/etc.)
 
 ```html
     <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gun/sea.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script>
+    <!-- script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script -->
     <script>
     // dApp code will go here!
     </script>
@@ -68,7 +68,7 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/explainers/dat
     <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gun/sea.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script>
+    <!-- script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script -->
     <script>
 ::: {endblock: '3'} :::
     // dApp code will go here!
