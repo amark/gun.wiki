@@ -14,6 +14,8 @@
 
 ## Apps
 
+- [readthis.space](https://github.com/thrownness/readthis.space) [demo](https://readthis.space/)
+  - It's a decentralized, throwaway authoring platform.
 - [GUN Kanban](https://github.com/nmaro/gun-kanban/) [demo](https://gun-kanban.nmaro.now.sh/)
   - A P2P KanBan!
 - [gun-poll](https://github.com/nmaro/gun-poll/) [demo](https://gun-poll.nmaro.now.sh/)
