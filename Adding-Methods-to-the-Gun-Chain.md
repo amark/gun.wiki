@@ -59,4 +59,4 @@ var user = new Gun(serverURL).get('profile')
 users.path('nickname').replace('UberLlama').val()
 ```
 
-That should get you started with extensions. If you have any questions, post an issue to this repository or our [gitter channel](https://gitter.im/amark/gun) and we'll do our best to answer them! We'd love to hear from you!
+That should get you started with extensions. If you have any questions, post an issue to this repository or our [discord channel](https://discord.gg/naNKwx9g) and we'll do our best to answer them! We'd love to hear from you!
