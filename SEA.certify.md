@@ -19,7 +19,7 @@ SEA.certify(certificants, policies, authority, cb, opt)
   
   **Path is the string that stands after the graph owner's Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: 
 
-``` gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret') ``` 
+```gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')``` 
 
 . In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value is ```secret```.
   * **policies.read** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for **read** permissions, TO BE DEVELOPED.
