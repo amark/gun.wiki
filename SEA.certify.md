@@ -23,7 +23,7 @@ SEA.certify(certificants, policies, authority, cb, opt)
 gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')
 ``` 
 
-. In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value is ```secret```.
+In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value is ```secret```.
   * **policies.read** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for **read** permissions, TO BE DEVELOPED.
   * **policies.write** _**[LEX String || Array of LEXs || LEX Object]**_: Rules for **write** permissions. You can set **write** rules directly in **policies** if there is no **policies.read**. In case you have **policies.read**, you need to set **policies.write**.
   
