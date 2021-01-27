@@ -59,13 +59,13 @@ In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value i
     * **opt.blacklist.read [String || Object]**: path or a Gun ref object ```{'#': '~ManagerPub/blacklist'}``` to the READ blacklist.
     * **opt.blacklist OR opt.blacklist.write [String || Object]**: path or a Gun ref object ```{'#': '~ManagerPub/blacklist'}``` to the WRITE blacklist.
 
-* If it is a string and starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at
+    * If it is a string and starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at
 
 ```
 gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)
 ```
 
-* If it starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at 
+    * If it starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at 
 
 ```
 gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)
