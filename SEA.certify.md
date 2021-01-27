@@ -61,11 +61,15 @@ In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value i
 
     * If it is a string and starts WITH '~', _ie. '~AlicePub/blacklist'_, SEA will look for it at
 
-``` gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1) ```
+```
+gun.get('~AlicePub/blacklist').get(Bob.pub).once(value => value === true || value === 1)
+```
 
     * If it starts WITHOUT '~', _ie. 'blacklist'_, SEA will look for it at 
 
-```gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)```
+```
+gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true || value === 1)
+```
 
     * If SEA finds the **value** and it equals **true** or **1**, then Bob is blacklisted and SEA won't sync his writes.
 
