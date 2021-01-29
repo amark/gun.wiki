@@ -47,4 +47,36 @@ This would let you send notifications to Alice that she could read that others c
 
 Just remember, taking the hash is always the last operation. If you encrypt the message, you must take the hash of the encrypted message, not of the original message.
 
+## UPDATE: Immutable links to mutable user content
+You may want your users to create immutable links to their private mutable nodes. Once there will be a nice chainable method for that, but for now you can use this
+```
+// Logged in user writes a message in his signed graph. Notice, it should be an object in order to have a soul
+gun.user().get('messages').set({text:'hello'}).on(async data => {
+    let soul = Gun.node.soul(data)
+    let hash = await SEA.work(soul, null, null,{name:'SHA-256'})
+    gun.get('#messages').get(hash).put(soul)  // User puts a hashed soul of the message in a public content-addressed node
+})
+// Others can read the message later with the soul
+gun.get('#messages').map().on(data=> {
+    gun.get(data).once((d=>console.log(d))) // {text:'hello'} 
+})
+```
+
+If you want to link just the text node in a user graph, you may store just the UUID of the message in a RAD indexable content-addressed list. 
+
+```
+let message = 'hello world!'
+let userPub = gun.user().is.pub
+gun.user().get('messages').set(message).on(async (data,key)=> {
+  let hash = await SEA.work(key,null,null,{name:'SHA-256'})
+  gun.get('#messages').get(userPub+'#'+hash).put(key)
+})
+// then anyone can list messages of a particular userPub right from the private graph
+gun.get('#messages').get({'.':{'*':userPub}}).map().once(data => {
+ gun.user(userPub).get('messages').get(data).once(d=> {
+   console.log(d) // 'hello world!', true
+ })
+})
+```
+
 Need help? Discuss this further on [the chat](http://chat.gun.eco/) and/or please update this wiki with new insights!
