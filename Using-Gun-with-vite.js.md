@@ -4,9 +4,9 @@ Second  - the problem with vite including the 'text-encoding' node polyfill that
 
 With the help of @jojobyte in Gun discord channel we figured out a rather universal function to do the job. So here's the final `vite.config.js` that makes Gun working nice with vite:
  
-```
-const moduleExclude = (match) => {
-  const m = (id) => id.indexOf(match) > -1
+```js
+const moduleExclude = match => {
+  const m = id => id.indexOf(match) > -1
   return {
     name: `exclude-${match}`,
     resolveId(id) {
@@ -19,11 +19,6 @@ const moduleExclude = (match) => {
 }
 
 export default {
-  build: {
-    rollupOptions: {
-      external: ['text-encoding', '@peculiar/webcrypto'],
-    },
-  },
   optimizeDeps: {
     include: [
       'gun',
@@ -42,5 +37,4 @@ export default {
     moduleExclude('text-encoding'),
   ],
 }
-
 ```
