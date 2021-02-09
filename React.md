@@ -1,3 +1,7 @@
+## Guide
+
+[Build a React chat app in a few minutes](https://dabit3.hashnode.dev/how-to-build-a-decentralized-peer-to-peer-network-in-javascript-ckkwl6jnk00ysxps10o94gyzg) with O'Reilly author & AWS developer advocate [@dabit3](https://twitter.com/dabit3)!
+
 ## gun-react
 
 This is a React library for Gun which was adapted from https://gun.eco/
