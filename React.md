@@ -4,27 +4,17 @@
 
 <div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/Rc2sIPDrX_k" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
 
-## gun-react
+## Community
 
-This is a React library for Gun which was adapted from https://gun.eco/
+Here are some community contributed libraries for combining GUN and React:
 
-The library source code lives here; https://github.com/allindeveloper/gun-react
+This [React library](https://github.com/allindeveloper/gun-react) exposes all the Gun functionalities.
 
-
-## Intro
-
-This React library exposes all the Gun functionalities.
-
-### Note
-For more Information, please check out the Github page here https://github.com/amark/gun 
-
-### Install
 ```
 npm install --save gun-react
 ```
 
-
-### Sample Usage
+Sample Usage:
 
 ```javascript
 
@@ -101,17 +91,4 @@ const App = (props) => {
 //useGun accepts the normal Gun Configuration and a Component to Render and then returns gunService as a Property
 
 export default useGun(App, config);
-
-
 ```
-
-
-## Contributing to the Repo
-1. Create your feature branch: `git checkout -b feature-name`
-2. Commit your changes: `git commit -m 'Some commit message'`
-3. Push to the branch: `git push origin feature-name`
-4. Submit a pull request 
-
-## How can I thank you?
-
-Why not star the github repo? Share to Others too.
