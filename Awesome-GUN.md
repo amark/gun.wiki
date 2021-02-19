@@ -211,7 +211,7 @@ Simple todo-list using gun and react-gun
 - [OVGrid - Open Virtual Grid](https://ovgrid.com/)
   - WebXR Educational Virtual World - Real-time shared experiences
 
-- [dKanban](https://github.com/estebanrfp/dKanban) [dKanban.com](https://dkanban.com/)
+- [dKanban](https://github.com/estebanrfp/dKanban) [demo](https://dkanban.com/)
   - Distributed Real-time Kanban board that stores data in Gun.
 
 ## Deployment
