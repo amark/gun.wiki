@@ -61,6 +61,10 @@
   - Workflowy clone using gun ~ By [negue](https://github.com/negue)
 - [CHAIN](https://itsvetobaby.github.io/chain/)
   - Point of sale using gun w' no signup ~ By [VETO](https://github.com/itsvetobaby)
+- [OVGrid - Open Virtual Grid](https://ovgrid.com/)
+  - WebXR Educational Virtual World / Real-time shared experiences
+- [dKanban](https://github.com/estebanrfp/dKanban) [demo](https://dkanban.com/)
+  - Distributed Real-time Kanban board that stores data in Gun.
 
 ## Plugins / Helpers
 
@@ -207,12 +211,6 @@ Storing data in Gun DB by sending simple HTTP requests & custom URLs
 
 - [gundb-react-todolist](https://github.com/treinberger/gundb-react-todolist)
 Simple todo-list using gun and react-gun
-
-- [OVGrid - Open Virtual Grid](https://ovgrid.com/)
-  - WebXR Educational Virtual World - Real-time shared experiences
-
-- [dKanban](https://github.com/estebanrfp/dKanban) [demo](https://dkanban.com/)
-  - Distributed Real-time Kanban board that stores data in Gun.
 
 ## Deployment
 
