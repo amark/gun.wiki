@@ -13,7 +13,6 @@
 ---
 
 ## Apps
-
 - [readthis.space](https://github.com/thrownness/readthis.space) [demo](https://readthis.space/)
   - It's a decentralized, throwaway authoring platform.
 - [GUN Kanban](https://github.com/nmaro/gun-kanban/) [demo](https://gun-kanban.nmaro.now.sh/)
@@ -208,6 +207,12 @@ Storing data in Gun DB by sending simple HTTP requests & custom URLs
 
 - [gundb-react-todolist](https://github.com/treinberger/gundb-react-todolist)
 Simple todo-list using gun and react-gun
+
+- [OVGrid - Open Virtual Grid](https://ovgrid.com/)
+  - WebXR Educational Virtual World - Real-time shared experiences
+
+- [dKanban](https://github.com/estebanrfp/dKanban) [dKanban.com](https://dkanban.com/)
+  - Distributed Real-time Kanban board that stores data in Gun.
 
 ## Deployment
 
