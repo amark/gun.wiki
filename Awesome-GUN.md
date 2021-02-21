@@ -65,6 +65,8 @@
   - WebXR Educational Virtual World - Real-time shared experiences
 - [dKanban](https://github.com/estebanrfp/dKanban) [demo](https://dkanban.com/)
   - Distributed Real-time Kanban board that stores data in Gun. ~ By [estebanrfp](https://github.com/estebanrfp)
+- [TheSource.fm](https://gitlab.com/the-resistance/thesource.fm) [demo](https://thesource.fm/)
+  - The artificial intelligence that tuned the universe. ~ By [The Resistance Foundation](https://resistanceresearch.org/)
 
 ## Plugins / Helpers
 
