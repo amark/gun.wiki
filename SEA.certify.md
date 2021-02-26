@@ -1,26 +1,30 @@
 _**THIS IS AN EARLY EXPERIMENTAL COMMUNITY SUPPORTED METHOD THAT MAY CHANGE API BEHAVIOR WITHOUT WARNING IN ANY FUTURE VERSION.**_
 
-Do you want to allow someone to write to parts of your graph using their own key pair? Yes, this feature is for you. With SEA.certify, you can **create a Certificate and give it to the people that you allow to write to your own graph**. A Certificate is a plain text that describes **WHO** have the right to write to your graph, and **WHERE** they can write, and until **WHEN**. You don't need to encrypt the Certificate, because it must be in plain text and interpretable by everyone and every peer/machine so that everyone/every peer/every machine could sync the incoming writes (using _**gun.put(data, null, {opt: {cert: certificate}})**_).
+Do you want to allow others to write to parts of your own organization's graph without sharing your keypair with them? Then this feature is for you! With SEA.certify, you can **create a cryptographically signed Certificate that gives other people write permission**. A Certificate describes **WHO** has the right to write to your graph, **WHERE** they can write, and (pending security review) ~~until **WHEN**~~. The Certificate should not be encrypted because it must be plain text so that it is interpretable by any and every peer and machine in the network, so every peer enforces the same security rules, whether it is a browser, phone, IoT device, or relay.
 
-When you issue a Certificate, your pub won't be shown in the Certificate. No one knows who created a Certificate. When the Certificate is used in a gun.put function, it will be verified by SEA against the pub of the graph owner.
+All you have to do is pass the certificate into any save operation in GUN:
 
-# HOW TO USE SEA.CERTIFY
+`gun.put(data, function(ack){}, {opt: {cert: certificate}})`
+
+So, now how do you create a certificate?
+
+# HOW TO USE SEA.certify
 
 ```javascript
-SEA.certify(certificants, policies, authority, cb, opt)
+SEA.certify(who, policy, authority, cb, opt)
 ```
 
-* **certificants**: Certificants of the Certificate. These are the people you allow to write to your own graph. This could be:
-  * Everyone _**[string]**_: '*' <-- Star symbol means everyone/wildcard.
-  * A group of people _**[Array]**_: [Bob.pub, Dave.pub, Lili] <-- _Lili_ is an Object that contains _pub_ as a key, and SEA.certify will look for _Lili.pub_.
-  * A person _**[String || Object]**_: Pub of a person (ie. Bob.pub), or an Object that contains _pub_ as a key (ie. just Bob).
+* **Who** the certificate is for. These are the people you allow to write to your own graph. This could be:
+  * `'pub'` the public key text of the other user or an object that has a `pub` property on it.
+  * `[Bob.pub, Carl.pub]` a list of public keys, or a list of objects that have a `pub` property on them.
+  * "*" wildcard symbol for everyone/anyone.
 
-* **policies** _**[LEX String || Array of LEXs || LEX Object]**_: The rules of the Certificate. A string ('inbox'), or a LEX object {'*': 'inbox'}, or an Array of [LEX objects || strings]. These rules are used to check against Path and Key using Gun.text.match or String.match. These rules are used to check against **path**.
+* **policy** _**[LEX String || Array of LEXs || LEX Object]**_: The rules of the Certificate. A string ('inbox'), or a LEX object {'*': 'inbox'}, or an Array of [LEX objects || strings]. These rules are used to check against Path and Key using Gun.text.match or String.match. These rules are used to check against **path**.
   
   **Path is the string that stands after the graph owner's Pub** when someone tries to put data to your graph. For example, Bob is trying to run a gun.put like this: 
 
 ```
-gun.get('~'+YourPub).get('private').get('deep').get('deeper').put('secret')
+gun.user(yourPub).get('private').get('deep').get('deeper').put('secret')
 ``` 
 
 In this case, the Path is ```private/deep``` and Key is ```deeper``` and Value is ```secret```.
