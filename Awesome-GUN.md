@@ -70,6 +70,8 @@
 
 ## Plugins / Helpers
 
+- [gun-avatar](https://github.com/DeFUCC/gun-avatar)
+  - SEA public key visualizer - great for gun user avatars
 - [GunStreamer](https://github.com/QVDev/GunStreamer)
   - Streaming component for Gun db.
 - [gun-inspector](https://github.com/nmaro/gun-inspector) [demo](https://gun-inspector.nmaro.now.sh/)
