@@ -137,19 +137,25 @@ user.get('blacklist').get(Bob.pub).put(true)
 
 # SOME USE CASES
 
-## ROOMS
+## Personal path in a room
 
-With certify you can use a keypair as a place for storing structured app data. 
+With certify you can use a dedicated user space as a place for storing structured app data. 
 
-### Initialization
+### Initialization of the room
 
-  1. Generate pair `const roomPair = await SEA,pair()`
-  2. Auth pair `gun.user().auth(roomPair)`
-  3. Issue a certificate for everyone to personally write to a path `const certificate = await SEA.certify( '*', { '*':'path', '+': '*' }, roomPair, null, { blacklist: 'ban' } )`
-  4. Save the certificate to the room `gun.user().get('certs').get('path').put(certificate)`
+```javascript
+const room = await SEA.pair() // generate a new crypto pair
+const certificate = await SEA.certify( '*', { '*':'path', '+': '*' }, roomPair, null, { blacklist: 'ban' } ) // issue a certificate for all to write personal items to the 'path' directory
+gun.user().auth(roomPair, () => { // authenticate with the pair, and run the next after
+  gun.user().get('certs').get('path').put(certificate) // put the certificate right to the room for ease of later use
+})
+```
 
-### Adding data
+### Data editing
 
-  1. Now a user `userPub`, knowing the `roomPub` can get the certificate `const certificate = await gun.get('~'+roomPub).get('certs').get('path).then()`
-  2. And use it to write to his personal room path `gun.get('~'+roomPub).get('path').get(userPub).put( 'some text from the user', null, {opt: {cert: certificate }}`
-  3. And even delete (thombstone) it later `gun.get('~'+roomPub).get('path').get(userPub).put(null, null, {opt: {cert: certificate }}`
+```js
+const user = await SEA.pair() // generate a new user pair
+const certificate = await gun.get('~'+room.pub).get('certs').get('path').then() // load the room certificate
+gun.get('~'+room.pub).get('path').get(userPub).put('some user data', null, {opt: {cert: certificate }} // use the certificate to write to the personal root at the room
+gun.get('~'+roomPub).get('path').get(userPub).put(null, null, {opt: {cert: certificate }} // user can null his data later, if needed
+```
