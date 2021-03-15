@@ -144,28 +144,32 @@ With certify you can use a dedicated user space as a place for storing structure
 ### Room initialization
 
 ```javascript
+// generate a new crypto pair
+const room = await SEA.pair() 
 
-const room = await SEA.pair() // generate a new crypto pair
+// issue a certificate for all to write personal items to the 'path' directory
+const cert = await SEA.certify( '*', { '*':'path', '+': '*' }, room, null, { blacklist: 'ban' } ) 
 
-const cert = await SEA.certify( '*', { '*':'path', '+': '*' }, roomPair, null, { blacklist: 'ban' } ) // issue a certificate for all to write personal items to the 'path' directory
+// authenticate with the pair, and run the callback
+gun.user().auth(room, () => { 
 
-gun.user().auth(roomPair, () => { // authenticate with the pair, and run the callback
-
-  gun.user().get('certs').get('path').put(cert) // put the certificate right to the room for ease of later use
-
+  // put the certificate right to the room for ease of later use
+  gun.user().get('certs').get('path').put(cert) 
 })
 ```
 
 ### User editing personal data
 
 ```js
+// User gets a newly generated a crypto pair
+const user = await SEA.pair() 
 
-const user = await SEA.pair() // generate a new user pair
+// Loads the room certificate
+const certificate = await gun.get(`~${room.pub}`).get('certs').get('path').then() 
 
-const certificate = await gun.get('~'+room.pub).get('certs').get('path').then() // load the room certificate
+// Uses the certificate to write to his personal route at the room
+gun.get(`~${room.pub}`).get('path').get(user.pub).put('some user data', null, {opt: {cert: certificate }} 
 
-gun.get('~'+room.pub).get('path').get(user.pub).put('some user data', null, {opt: {cert: certificate }} // use the certificate to write to the personal root at the room
-
-gun.get('~'+room.pub).get('path').get(user.pub).put(null, null, {opt: {cert: certificate }} // user can null his data later, if needed
-
+// User can also null his data later, if needed
+gun.get(`~${room.pub}`).get('path').get(user.pub).put(null, null, {opt: {cert: certificate }} 
 ```
