@@ -141,21 +141,31 @@ user.get('blacklist').get(Bob.pub).put(true)
 
 With certify you can use a dedicated user space as a place for storing structured app data. 
 
-### Initialization of the room
+### Room initialization
 
 ```javascript
+
 const room = await SEA.pair() // generate a new crypto pair
+
 const certificate = await SEA.certify( '*', { '*':'path', '+': '*' }, roomPair, null, { blacklist: 'ban' } ) // issue a certificate for all to write personal items to the 'path' directory
-gun.user().auth(roomPair, () => { // authenticate with the pair, and run the next after
+
+gun.user().auth(roomPair, () => { // authenticate with the pair, and run the callback
+
   gun.user().get('certs').get('path').put(certificate) // put the certificate right to the room for ease of later use
+
 })
 ```
 
-### Data editing
+### User editing personal data
 
 ```js
+
 const user = await SEA.pair() // generate a new user pair
+
 const certificate = await gun.get('~'+room.pub).get('certs').get('path').then() // load the room certificate
+
 gun.get('~'+room.pub).get('path').get(userPub).put('some user data', null, {opt: {cert: certificate }} // use the certificate to write to the personal root at the room
+
 gun.get('~'+roomPub).get('path').get(userPub).put(null, null, {opt: {cert: certificate }} // user can null his data later, if needed
+
 ```
