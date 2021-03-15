@@ -202,8 +202,8 @@ You may want to create a list of items, filled only by some verified users. Let'
   // let's generate the users
   const Alice = await SEA.pair() // Alice will be the host of the room
   const Bob = await SEA.pair()
-  const Chuck = await SEA.pair()
-  const Dave = await SEA.pair()
+  const Chuck = await SEA.pair() // Chuck will show himself as a rude person later
+  const Dave = await SEA.pair() // Dave will be a little late
 
   // we start with a list of verified users' public keys
   const users = [Alice.pub, Bob.pub, Chuck.pub]
@@ -214,15 +214,15 @@ You may want to create a list of items, filled only by some verified users. Let'
   // we authenticate with the pair, and run the callback
   gun.user().auth(room, async () => { 
 
-    // Alice is the room host, so we may store the encrypted room pair here in the room for her later use (like to issue new certificates)
+    // Alice is the room host, so we may store the encrypted room pair here in the room for her later use (i.e. to issue new certificates)
     let enc = await SEA.encrypt(room, Alice)
     gun.user().get('host').get(Alice.pub).put(enc)
 
-    //Alice will manage the banlist with her personal host cert
+    // Alice will manage the banlist with her personal host ban cert
     let banCert = await SEA.certify(Alice.pub, { '*':'ban' }, room)
     gun.user().get('host').get('ban').put(banCert)
 
-    // iterate over the verified users list
+    // we iterate over the verified users list
     users.forEach(async pub => {
 
       // issue a certificate for each user to write personal items to the 'links' path
@@ -243,14 +243,14 @@ You may want to create a list of items, filled only by some verified users. Let'
   // loads the room 'path' certificate
   const certificate = await gun.get('~'+room.pub).get('certs').get(Bob.pub).then() 
 
-  // checks if she has the certificate to use
+  // checks if he has the certificate to use
   if(certificate) {
 
-    // uses the certificate to write to her personal profile in the room
+    // uses the certificate to write to his personal profile in the room
     gun
       .get('~'+room.pub)
       .get('links')
-      .get(`${Bob.pub}@${Gun.text.random()}`) // the link item will have a key of `user.pub @ random string`, something like(`7TbFCpq79fs_ZZlFEzwMmSBnn8xeoQTpDnq0xrB7sxE.1FsktZDUllWLi8wIOC9tiqpKA4Eiqgx3fIaYCn1I4c8@yZz4qjJNqEtiE7HxfcaiZ93b`)
+      .get(`${Bob.pub}@${Gun.text.random()}`) // the link item will have a key of `user.pub @ random string`, something like`7TbFCpq79fs_ZZlFEzwMmSBnn8xeoQTpDnq0xrB7sxE.1FsktZDUllWLi8wIOC9tiqpKA4Eiqgx3fIaYCn1I4c8@yZz4qjJNqEtiE7HxfcaiZ93b`
       .put({url: 'https://gun.eco'}, null, {opt: {cert: certificate }})
     
   }
@@ -273,11 +273,11 @@ You may want to create a list of items, filled only by some verified users. Let'
           .get('~'+room.pub)
           .get('ban')
           .get(Chuck.pub)
-          .put(true)
+          .put(true, null, {opt: { cert: banCert }})
         }
       })
 
-    // to add new user she gets the encoded room pair
+    // to add Dave as a new user she gets the encoded room pair
     let enc = await gun.get('~'+room.pub).get('host').get(Alice.pub).then()
     
     // decodes it with her pair 
@@ -286,8 +286,8 @@ You may want to create a list of items, filled only by some verified users. Let'
     //issues a certificate for Dave
     let daveCert = await SEA.certify(Dave.pub, { '*':'links', '+': '*' }, room, null, { blacklist: 'ban' })
     
-    //Alice adds the Dave's certificate to the room
-    // you may want to use a second gun instance to login into the room while authed with the user
+    //Alice adds Dave's certificate to the room
+    // NOTICE: you may want to use a second gun instance to login into the room while authed with the user
     gun2.user().auth(room, ()=> {
       gun2.user().get('certs').get(Dave.pub).put(daveCert)
     })
