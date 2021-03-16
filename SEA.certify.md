@@ -176,7 +176,7 @@ gun.user().auth(room, () => {
 })
 ```
 
-2. User editing personal data
+2. User editing personal profile
 
 ```js
 // Generate the user pair
