@@ -28,7 +28,7 @@ SEA.certify(who, policy, authority, cb, opt)
   * `[Bob, Carl]` or a list of objects that have a `pub` property on them.
   * `"*"` wildcard symbol for everyone/anyone.
 
-While it may be easy to set a list of pubs in one certificate, keep in mind that the certificate is added to any record made with it. So long lists of certificants may have a significant impact on the size of the database. The more precise are the certificates – the more secure is the system.
+While it may be easy to set a list of pubs in one certificate, keep in mind that the certificate is added to any record being put with it. So long lists of certificants may have a significant impact on the size of the database. The more precise are the certificates – the more secure is the system.
 
 ## Policy
 
@@ -111,7 +111,7 @@ gun.get('~YourPub').get('blacklist').get(Bob.pub).once(value => value === true |
 
 * If SEA finds the **value** and it equals **true** or **1**, then Bob is blacklisted and SEA won't sync his writes.
 
-# SOME EXAMPLES
+## SOME EXAMPLES
 
 ```javascript
 var Alice = await SEA.pair()
@@ -139,214 +139,255 @@ user.get('blacklist').get(Bob.pub).put(true)
 
 ## SOME USE CASES
 
-*consider these examples as pseudocode as you'll need to wrap all `awaits` in async functions and add more checks for data consistency*
+*consider these examples as pseudocode as you'll need to wrap all `awaits` in async functions and add more checks for data consistency. It's also a good practice to have expiration dates set for all certificates for better security*
 
 --------
 
 
-# Personal paths in a room
+### Custom personal profiles in a public room
 
-With `SEA.certify` you can use a dedicated keypair space as a place to store any structured app data. Let's assume we want our users to be able to participate in different rooms, like chat rooms or something. Even thought each user can have a main profile in the private user space, we may want to let any user to store some room specific profile info in the room graph itself. 
+With `SEA.certify` we can use a dedicated keypair space as a place to store any structured app data. Let's assume our app has rooms for users to participate. It may be an online game, a chatroom or any kind of public space. Even thought all users can have their main profile in their private user graph, we may want to store some room specific profile information right in the room graph. 
 
-  1. Room initialization
+Let's create 
 
-  ```javascript
-  // generate a new crypto pair
-  const room = await SEA.pair() 
+1. Room initialization
 
-  // issue a certificate for all to write personal items to the 'profile'
-  const cert = await SEA.certify( '*', { '*':'profile', '+': '*' }, room, null, { blacklist: 'ban' } ) 
+```javascript
+// Generate a new key pair
+const room = await SEA.pair() 
 
-  // authenticate with the pair, and run the callback
-  gun.user().auth(room, () => { 
+// Issue the wildcard certificate for all to write personal items to the 'profile'
+const cert = await SEA.certify( 
+  '*',  // everybody is allowed to write
+  { '*':'profile', '+': '*' }, // to the path that starts with 'profile' and along with the key has the user's pub in it
+  room, //authority
+  null, //no need for callback here
+  { blacklist: 'ban' } // list of banned users is at `~${room.pub}/ban` 
+) 
 
-    // put the certificate into the room graph for ease of later use
-    gun.user()
-      .get('certs')
-      .get('profile')
-      .put(cert) 
-  })
-  ```
+// Authenticate with the room pair
+gun.user().auth(room, () => { 
 
-  2. User editing personal data
-
-  ```js
-  // generate a fresh user pair
-  const user = await SEA.pair() 
-
-  // load the room 'profile' certificate
-  const certificate = await gun.get('~'+room.pub).get('certs').get('profile').then() 
-
-  // use the certificate to write to his personal route at the room profile
-  gun
-    .get('~'+room.pub)
+  // Put the certificate into the room graph for ease of later use
+  gun.user()
+    .get('certs')
     .get('profile')
-    .get(user.pub)
-    .put({name: 'New user'}, null, {opt: {cert: certificate }} )
+    .put(cert) 
+})
+```
 
-  // you can also null the data later, if needed
-  gun
-    .get('~'+room.pub)
-    .get('profile')
-    .get(user.pub)
-    .put(null, null, {opt: {cert: certificate }} 
-  ```
+2. User editing personal data
+
+```js
+// Generate the user pair
+const user = await SEA.pair() 
+
+// Load the 'profile' certificate from the room
+const certificate = await gun.get('~'+room.pub).get('certs').get('profile').then() 
+
+// Use the certificate to write to the personal route at the room profile
+gun
+  .get('~'+room.pub)
+  .get('profile')
+  .get(user.pub)
+  .put({name: 'Awesome Alice'}, null, {opt: { cert: certificate }} )
+
+// This profile may be easily deleted (tombstoned) by the user later
+gun
+  .get('~'+room.pub)
+  .get('profile')
+  .get(user.pub)
+  .put(null, null, {opt: {cert: certificate }} 
+```
 
 
 --------
 
 
-# Personalised content-addressed items list
+### Personal content-addressed items list
 
-You may want to create a list of items, filled only by some verified users. We use [content-addressing](https://gun.eco/docs/Content-Addressing) as a way to make urls immutable and to show some more complex use of SEA primitives. If you want your items to be mutable, just omit the SEA.work part and use `Gun.text.random()` instead of the hash. 
+We may want to create a list of interestion links, filled only by a group of verified users. 
+
+**Notice:** We use [content-addressing](./Content-Addressing) here so the stored urls are immutable. It is to show an example of a more complex use of SEA primitives. If you want your items to be mutable by the authors, just omit the `SEA.work` part and use `Gun.text.random()` instead of the hash. We call the list container a `room` because users can post there only in person. 😊
 
 Now let's help Alice and Bob collaboratively create a collection of useful URLs. 
 
-  1. Room initialization
+1. Room initialization
 
-  ```javascript
-  // let's generate the users
-  const Alice = await SEA.pair() // Alice will be the host of the room
-  const Bob = await SEA.pair()
-  const Chuck = await SEA.pair() // Chuck will show himself as a rude person later
-  const Dave = await SEA.pair() // Dave will be a little late
+```javascript
+// Generate keys for the participants
+const Alice = await SEA.pair() // Alice, she decides to host this collection of links
+const Bob = await SEA.pair()  // Bob joins her initiative
+const Chuck = await SEA.pair() // Chuck is a nice guy, but once his keys will be compomised
+const Dave = await SEA.pair() // Dave is a little late
 
-  // we start with a list of verified users' public keys
-  const users = [Alice.pub, Bob.pub, Chuck.pub]
+// Begin with a list of verified users' public keys
+const users = [Alice.pub, Bob.pub, Chuck.pub]
 
-  // we generate a new crypto pair for the room
-  const room = await SEA.pair() 
+// Generate a new key pair for the room
+const room = await SEA.pair() 
 
-  // we authenticate with the room pair to set everything up
-  gun.user().auth(room, async () => { 
+// Authenticate with the room key pair to set it up
+gun.user().auth(room, async () => { 
 
-    // Alice is the room host, so we may store the encrypted room pair here in the room for her later use (i.e. to issue new certificates)
-    let enc = await SEA.encrypt(room, Alice)
-    gun.user().get('host').get(Alice.pub).put(enc)
+ // Alice is the room host. She stores the encrypted room key pair here in the room itself to be able to manage it later at any time (i.e. to issue new certificates)
+ let enc = await SEA.encrypt(room, Alice)
+ gun.user()
+  .get('host')
+  .get(Alice.pub)
+  .put(enc)
 
-    // Alice will be able manage the banlist with her personal ban certificate
-    let banCert = await SEA.certify(Alice.pub, { '*':'ban' }, room)
-    gun.user().get('certs').get('ban').get(Alice.pub).put(banCert)
+// If you want to let Alice save her room keys in her private graph, you'll have to give her a second instance of Gun (connected to the same peers). She will log in with her own key and store the encrypted room keys there
 
-    // we iterate over the verified users list. 
-    users.forEach(async pub => {
+ // Alice wants to manage the banlist with her personal ban certificate
+ let banCert = await SEA.certify(Alice.pub, { '*':'ban' }, room)
+ gun.user()
+  .get('certs')
+  .get('ban')
+  .get(Alice.pub)
+  .put(banCert)
 
-      // issue a certificate for each user to write personal items to the '#links' path. The hash symbol enforces content-addressing for any item put in it
-      const cert = await SEA.certify( pub, { '*':'#links', '+': '*' }, room, null, { blacklist: 'ban' } ) 
+ // Iterate over the list of verified users public keys and...
+ users.forEach(async pub => {
 
-      // put the user certificate to a 'certs/links' path for ease of later use (make sure not to use `#` hash symbol as it will impose content-addressing and the put will fail)
-      gun.user().get('certs').get('links').get(pub).put(cert) 
-    })
-  })
-  ```
+   // Issue a certificate for each user to write personal items to the '#links' path. The hash symbol enforces content-addressing for any item put in it
+   const cert = await SEA.certify( pub, { '*':'#links', '+': '*' }, room, null, { blacklist: 'ban' } ) 
 
-  2. Users add personal data to the public list
+   // put the user certificate to a 'certs/links' path for ease of later use (make sure not to use `#` hash symbol here as it will impose content-addressing and putting not hashed item will fail)
+   gun.user()
+    .get('certs')
+    .get('links')
+    .get(pub)
+    .put(cert) 
+ })
+})
+```
 
-  ```js
-  // Bob logs in
-  gun.user().auth(Bob)
+2. Users add personal data to the public list
 
-  // loads his certificate
-  const certificate = await gun.get('~'+room.pub).get('certs').get('links').get(Bob.pub).then() 
+```js
+// Bob logs in
+gun.user().auth(Bob)
 
-  // checks if he has the certificate to use
-  if(certificate) {
+// Loads his certificate
+const certificate = await gun.get('~'+room.pub).get('certs').get('links').get(Bob.pub).then() 
 
-    //Bob add creates a new url object to be added to the list
-    let url = {url: 'https://gun.eco'}
+// Creates a new url record to be added to the list
+let url = { url: 'https://gun.eco' }
 
-    // He stringifies the object and uses SEA.work to generate a proper hash for it
-    let text = JSON.stringify(url)
-    let hash = await sea.work(text, null, null, { name: 'SHA-256' })
+// Stringifies the object and uses SEA.work to generate a base64 hash for it
+let text = JSON.stringify(url)
+let hash = await SEA.work(text, null, null, { name: 'SHA-256' })
 
-    // uses the certificate to write to his personal profile in the room
-    gun
-      .get('~'+room.pub)
-      .get('#links')
-      .get(`${Bob.pub}@${hash}`) 
-      .put(text, null, {opt: {cert: certificate }})
+// Uses the certificate to add the link to the room
+gun
+  .get('~'+room.pub)
+  .get('#links')
+  .get(`${Bob.pub}@${hash}`) 
+  .put(text, null, {opt: {cert: certificate }})
 
-    // the link item will have a key of `user.pub @ hash`, something like`7TbFCpq79fs_ZZlFEzwMmSBnn8xeoQTpDnq0xrB7sxE.1FsktZDUllWLi8wIOC9tiqpKA4Eiqgx3fIaYCn1I4c8@RkbhM2E/Co5l2z8mr6WuWVy1HWi+XCOFwoO1ulzc1Ag=`
-  }
-  ```
+// the link item will have a key of `user.pub @ hash`, something like `7TbFCpq79fs_ZZlFEzwMmSBnn8xeoQTpDnq0xrB7sxE.1FsktZDUllWLi8wIOC9tiqpKA4Eiqgx3fIaYCn1I4c8@RkbhM2E/Co5l2z8mr6WuWVy1HWi+XCOFwoO1ulzc1Ag=`
 
-  3. Alice manages the room
+```
 
-  ```js
-    // Alice logs in and wants to ban Chuck and add Dave
-    gun.user().auth(Alice)
+3. Alice manages the room
+   
+Some time after Alice knows that Chuck's keys are compromised.
 
-    // she gets her banlist certificate
+```js
+ // Alice logs in
+ gun.user().auth(Alice, () => {
+
+    // She gets her banlist certificate
     gun
       .get('~'+room.pub)
       .get('certs')
       .get('ban')
       .get(Alice.pub)
       .once(banCert=> {
-        if( banCert ) { //if it's in place
-          // Alice puts Chuck into the banlist. From now Chuck will be unable to add his links to the list
-          gun
-          .get('~'+room.pub)
-          .get('ban')
-          .get(Chuck.pub)
-          .put(true, null, {opt: { cert: banCert }})
-        }
-      })
 
-    // to add Dave as a new user she gets the encoded room pair
-    let enc = await gun.get('~'+room.pub).get('host').get(Alice.pub).then()
-    
-    // decodes it with her pair 
-    let room = await SEA.decrypt(enc, Alice)
+       // And puts Chuck into the banlist. So no one will be able to add links to the list with his leaked keys. And real Chuck can generate some new keys to use.
+       gun
+       .get('~'+room.pub)
+       .get('ban')
+       .get(Chuck.pub)
+       .put(true, null, {opt: { cert: banCert }})
+     
+   })
+ })
+```
 
-    //issues a certificate for Dave
-    let daveCert = await SEA.certify(Dave.pub, { '*':'#links', '+': '*' }, room, null, { blacklist: 'ban' })
-    
-    //Alice adds Dave's certificate to the room
-    // NOTICE: you may want to use a second gun instance to login into the room while authed with the user
-    gun2.user().auth(room, ()=> {
-      gun2.user().get('certs').get(Dave.pub).put(daveCert)
-    })
-  ```
-
-  4. We render the list of links with verified authorship
+Another time Dave shows up and is willing to add his links to the list too
 
 ```js
-    const links = {}
-    gun
-      .get('~'+room.pub)
-      .get('#links')
-      .map()
-      .on((data,key)=> {
 
-        // extract author pub from the key
-        let author = key.slice(0,87) 
+ // She gets the encoded room pair
+ let enc = await gun.get('~'+room.pub).get('host').get(Alice.pub).then()
+ 
+ // Decodes it with her private pair 
+ let room = await SEA.decrypt(enc, Alice)
 
-        // and the unique hash of the data
-        let hash = key.slice(-44) 
+ // Issues a certificate for Dave
+ let daveCert = await SEA.certify(Dave.pub, { '*':'#links', '+': '*' }, room, null, { blacklist: 'ban' })
+ 
+ // Adds Dave's certificate to the room
+ // NOTICE: you may want to use a second gun instance to login into the room while authed with the user
+ gun2.user().auth(room, ()=> {
+   gun2.user().get('certs').get(Dave.pub).put(daveCert)
+ })
+```
 
-        // recover object from the stored string
-        let url = JSON.parse(data) 
+4. We render the list of links with verified authorship
 
-        // construct the final record
-        links[hash]= {
-          ...url,
-          author
-        }
-      })
+```js
+// We create an object to fill up
+ const links = {}
 
-    //we still can get links of the particular user
-    const bobLinks = {}
+// List all the personal hashed links
+ gun
+   .get('~'+room.pub)
+   .get('#links')
+   .map()
+   .on((data,key)=> {
 
-    // you may use a LEX query to get all links for a particular user
-    gun.get('~'+room.pub).get('#links').get({'.': {'*': Bob.pub}}).map().once((d,k)=> {
-      bobList[k]= JSON.parse(d)
-    })
+     // Extract author pub from the key
+     let author = key.slice(0,87) 
 
-    //or just filter the incoming data by key
-    gun.get('~'+room.pub).get('#links').map().once((d,k)=> {
-      if (!k.includes(Bob.pub)) return
-      bobList[k.slice(-44)] = JSON.parse(d)
-    })
+     // and the unique hash of the data
+     let hash = key.slice(-44) 
+
+     // Recover object from the stored string
+     let url = JSON.parse(data) 
+
+     // Construct the final record
+     links[hash]= {
+       ...url,
+       author
+     }
+
+   })
+
+ // We can easily get links of the particular user
+ const bobLinks = {}
+
+ // 1. We may use a LEX query to get all links for a particular user
+ gun
+  .get('~'+room.pub)
+  .get('#links')
+  .get({'.': {'*': Bob.pub}})
+  .map()
+  .once((d,k)=> {
+   bobList[k]= JSON.parse(d)
+ })
+
+ // 2. Or just filter the incoming data by key
+ gun
+  .get('~'+room.pub)
+  .get('#links')
+  .map()
+  .once((d,k)=> {
+   if (!k.includes(Bob.pub)) return
+   bobList[k.slice(-44)] = JSON.parse(d)
+ })
 ```
 
