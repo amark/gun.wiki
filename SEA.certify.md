@@ -319,6 +319,8 @@ Some time after Alice knows that Chuck's keys are compromised.
 
 Another time Dave shows up and is willing to add his links to the list too
 
+
+
 ```js
 
  // She gets the encoded room pair
@@ -337,7 +339,9 @@ Another time Dave shows up and is willing to add his links to the list too
  })
 ```
 
-4. We render the list of links with verified authorship
+
+
+4. We render the full list of links with verified authorship
 
 ```js
 // We create an object to fill up
@@ -367,7 +371,13 @@ Another time Dave shows up and is willing to add his links to the list too
 
    })
 
- // We can easily get links of the particular user
+```
+
+
+5. There are ways to get list of links added by a particular user
+
+``` js
+
  const bobLinks = {}
 
  // 1. We may use a LEX query to get all links for a particular user
