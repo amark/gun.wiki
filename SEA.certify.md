@@ -397,7 +397,7 @@ Another time Dave shows up and is willing to add his links to the list too
    bobList[k]= JSON.parse(d)
  })
 
- // 2. Or just filter the incoming data by key
+ // 2. Or just filter the incoming data by it's key, it should be fast even on large sets
  gun
   .get('~'+room.pub)
   .get('#links')
