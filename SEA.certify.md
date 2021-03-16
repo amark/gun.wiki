@@ -333,7 +333,7 @@ Another time Dave shows up and is willing to add his links to the list too
  let daveCert = await SEA.certify(Dave.pub, { '*':'#links', '+': '*' }, room, null, { blacklist: 'ban' })
  
  // Adds Dave's certificate to the room
- // NOTICE: you may want to use a second gun instance to login into the room while authed with the user
+ // NOTICE: you may want to use a second gun instance to log into the room while authed with the user
  gun2.user().auth(room, ()=> {
    gun2.user().get('certs').get(Dave.pub).put(daveCert)
  })
