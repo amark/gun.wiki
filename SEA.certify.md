@@ -311,7 +311,7 @@ Now let's help Alice and Bob collaboratively create a collection of useful URLs.
 
   4. We render the list of links with verified authorship
 
-    ```js
+```js
     const links = {}
     gun
       .get('~'+room.pub)
@@ -348,5 +348,5 @@ Now let's help Alice and Bob collaboratively create a collection of useful URLs.
       if (!k.includes(Bob.pub)) return
       bobList[k.slice(-44)] = JSON.parse(d)
     })
-  ```
+```
 
