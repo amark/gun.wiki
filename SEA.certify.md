@@ -182,22 +182,29 @@ gun.user().auth(room, () => {
 // Generate the user pair
 const user = await SEA.pair() 
 
-// Load the 'profile' certificate from the room
-const certificate = await gun.get('~'+room.pub).get('certs').get('profile').then() 
+//Log in with the user keypair
+gun.user().auth(user, () => {
 
-// Use the certificate to write to the personal route at the room profile
-gun
-  .get('~'+room.pub)
-  .get('profile')
-  .get(user.pub)
-  .put({name: 'Awesome Alice'}, null, {opt: { cert: certificate }} )
+  // Load the 'profile' certificate from the room
+  const certificate = await gun.get('~'+room.pub).get('certs').get('profile').then() 
 
-// This profile may be easily deleted (tombstoned) by the user later
-gun
-  .get('~'+room.pub)
-  .get('profile')
-  .get(user.pub)
-  .put(null, null, {opt: {cert: certificate }} 
+  // Use the certificate to write to the personal route at the room profile
+  gun
+    .get('~'+room.pub)
+    .get('profile')
+    .get(user.pub)
+    .put({name: 'Awesome Alice'}, null, {opt: { cert: certificate }} )
+
+  // This profile may be easily deleted (tombstoned) by the user later
+  gun
+    .get('~'+room.pub)
+    .get('profile')
+    .get(user.pub)
+    .put(null, null, {opt: {cert: certificate }} )
+
+})
+
+
 ```
 
 
