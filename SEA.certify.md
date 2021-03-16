@@ -28,6 +28,8 @@ SEA.certify(who, policy, authority, cb, opt)
   * `[Bob, Carl]` or a list of objects that have a `pub` property on them.
   * `"*"` wildcard symbol for everyone/anyone.
 
+While it may be easy to set a list of pubs in one certificate, keep in mind that the certificate is added to any record made with it. So long lists of certificants may have a significant impact on the size of the database. The more precise are the certificates – the more secure is the system.
+
 ## Policy
 
 **policy** - The rules of the Certificate. Policy may be set in a couple of ways:
@@ -136,13 +138,13 @@ user.get('blacklist').get(Bob.pub).put(true)
 
 
 ## SOME USE CASES
-
+*consider these examples as pseudocode as you'll need to wrap all `awaits` in async functions and add more checks for data consistency*
 --------
 
 
 # Personal paths in a room
 
-With `SEA.certify` you can use a dedicated keypair space as a place to store any structured app data. Let's assume we want our users to be able to participate in different rooms, like chat rooms or something. Even thought each user can have his main profile in his private user space, we may want to let any user to store some room specific profile info in the room graph itself. 
+With `SEA.certify` you can use a dedicated keypair space as a place to store any structured app data. Let's assume we want our users to be able to participate in different rooms, like chat rooms or something. Even thought each user can have a main profile in the private user space, we may want to let any user to store some room specific profile info in the room graph itself. 
 
   1. Room initialization
 
@@ -192,9 +194,11 @@ With `SEA.certify` you can use a dedicated keypair space as a place to store any
 --------
 
 
-# Personalised items list
+# Personalised content-addressed items list
 
-You may want to create a list of items, filled only by some verified users. Let's help Alice and Bob collaboratively create a collection of useful URLs. 
+You may want to create a list of items, filled only by some verified users. We use [content-addressing](https://gun.eco/docs/Content-Addressing) as a way to make urls immutable and to show some more complex use of SEA primitives. If you want your items to be mutable, just omit the SEA.work part and use `Gun.text.random()` instead of the hash. 
+
+Now let's help Alice and Bob collaboratively create a collection of useful URLs. 
 
   1. Room initialization
 
@@ -211,25 +215,25 @@ You may want to create a list of items, filled only by some verified users. Let'
   // we generate a new crypto pair for the room
   const room = await SEA.pair() 
 
-  // we authenticate with the pair, and run the callback
+  // we authenticate with the room pair to set everything up
   gun.user().auth(room, async () => { 
 
     // Alice is the room host, so we may store the encrypted room pair here in the room for her later use (i.e. to issue new certificates)
     let enc = await SEA.encrypt(room, Alice)
     gun.user().get('host').get(Alice.pub).put(enc)
 
-    // Alice will manage the banlist with her personal host ban cert
+    // Alice will be able manage the banlist with her personal ban certificate
     let banCert = await SEA.certify(Alice.pub, { '*':'ban' }, room)
-    gun.user().get('host').get('ban').put(banCert)
+    gun.user().get('certs').get('ban').get(Alice.pub).put(banCert)
 
-    // we iterate over the verified users list
+    // we iterate over the verified users list. 
     users.forEach(async pub => {
 
-      // issue a certificate for each user to write personal items to the 'links' path
-      const cert = await SEA.certify( pub, { '*':'links', '+': '*' }, room, null, { blacklist: 'ban' } ) 
+      // issue a certificate for each user to write personal items to the '#links' path. The hash symbol enforces content-addressing for any item put in it
+      const cert = await SEA.certify( pub, { '*':'#links', '+': '*' }, room, null, { blacklist: 'ban' } ) 
 
-      // put the user certificate to a 'certs' path for ease of later use
-      gun.user().get('certs').get(pub).put(cert) 
+      // put the user certificate to a 'certs/links' path for ease of later use (make sure not to use `#` hash symbol as it will impose content-addressing and the put will fail)
+      gun.user().get('certs').get('links').get(pub).put(cert) 
     })
   })
   ```
@@ -240,19 +244,27 @@ You may want to create a list of items, filled only by some verified users. Let'
   // Bob logs in
   gun.user().auth(Bob)
 
-  // loads the room 'path' certificate
-  const certificate = await gun.get('~'+room.pub).get('certs').get(Bob.pub).then() 
+  // loads his certificate
+  const certificate = await gun.get('~'+room.pub).get('certs').get('links').get(Bob.pub).then() 
 
   // checks if he has the certificate to use
   if(certificate) {
 
+    //Bob add creates a new url object to be added to the list
+    let url = {url: 'https://gun.eco'}
+
+    // He stringifies the object and uses SEA.work to generate a proper hash for it
+    let text = JSON.stringify(url)
+    let hash = await sea.work(text, null, null, { name: 'SHA-256' })
+
     // uses the certificate to write to his personal profile in the room
     gun
       .get('~'+room.pub)
-      .get('links')
-      .get(`${Bob.pub}@${Gun.text.random()}`) // the link item will have a key of `user.pub @ random string`, something like`7TbFCpq79fs_ZZlFEzwMmSBnn8xeoQTpDnq0xrB7sxE.1FsktZDUllWLi8wIOC9tiqpKA4Eiqgx3fIaYCn1I4c8@yZz4qjJNqEtiE7HxfcaiZ93b`
-      .put({url: 'https://gun.eco'}, null, {opt: {cert: certificate }})
-    
+      .get('#links')
+      .get(`${Bob.pub}@${hash}`) 
+      .put(text, null, {opt: {cert: certificate }})
+
+    // the link item will have a key of `user.pub @ hash`, something like`7TbFCpq79fs_ZZlFEzwMmSBnn8xeoQTpDnq0xrB7sxE.1FsktZDUllWLi8wIOC9tiqpKA4Eiqgx3fIaYCn1I4c8@RkbhM2E/Co5l2z8mr6WuWVy1HWi+XCOFwoO1ulzc1Ag=`
   }
   ```
 
@@ -265,8 +277,10 @@ You may want to create a list of items, filled only by some verified users. Let'
     // she gets her banlist certificate
     gun
       .get('~'+room.pub)
-      .get('host')
-      .get('ban').once(banCert=> {
+      .get('certs')
+      .get('ban')
+      .get(Alice.pub)
+      .once(banCert=> {
         if( banCert ) { //if it's in place
           // Alice puts Chuck into the banlist. From now Chuck will be unable to add his links to the list
           gun
@@ -284,7 +298,7 @@ You may want to create a list of items, filled only by some verified users. Let'
     let room = await SEA.decrypt(enc, Alice)
 
     //issues a certificate for Dave
-    let daveCert = await SEA.certify(Dave.pub, { '*':'links', '+': '*' }, room, null, { blacklist: 'ban' })
+    let daveCert = await SEA.certify(Dave.pub, { '*':'#links', '+': '*' }, room, null, { blacklist: 'ban' })
     
     //Alice adds Dave's certificate to the room
     // NOTICE: you may want to use a second gun instance to login into the room while authed with the user
@@ -299,13 +313,22 @@ You may want to create a list of items, filled only by some verified users. Let'
     const links = {}
     gun
       .get('~'+room.pub)
-      .get('links')
+      .get('#links')
       .map()
       .on((data,key)=> {
-        let author = key.slice(0,87) //extract author pub from the key
-        let id = key.slice(-24) // unique the random id
-        links[id]= {
-          ...data,
+
+        // extract author pub from the key
+        let author = key.slice(0,87) 
+
+        // and the unique hash of the data
+        let hash = key.slice(-44) 
+
+        // recover object from the stored string
+        let url = JSON.parse(data) 
+
+        // construct the final record
+        links[hash]= {
+          ...url,
           author
         }
       })
@@ -314,14 +337,14 @@ You may want to create a list of items, filled only by some verified users. Let'
     const bobLinks = {}
 
     // you may use a LEX query to get all links for a particular user
-    gun.get('~'+room.pub).get('links').get({'.': {'*': Bob.pub}}).map().once((d,k)=> {
-      bobList[k]=d
+    gun.get('~'+room.pub).get('#links').get({'.': {'*': Bob.pub}}).map().once((d,k)=> {
+      bobList[k]= JSON.parse(d)
     })
 
     //or just filter the incoming data by key
-    gun.get('~'+room.pub).get('links').map().once((d,k)=> {
+    gun.get('~'+room.pub).get('#links').map().once((d,k)=> {
       if (!k.includes(Bob.pub)) return
-      bobList[k.slice(-24)] = d
+      bobList[k.slice(-44)] = JSON.parse(d)
     })
   ```
 
