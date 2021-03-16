@@ -138,7 +138,9 @@ user.get('blacklist').get(Bob.pub).put(true)
 
 
 ## SOME USE CASES
+
 *consider these examples as pseudocode as you'll need to wrap all `awaits` in async functions and add more checks for data consistency*
+
 --------
 
 
