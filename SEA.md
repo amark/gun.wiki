@@ -129,7 +129,7 @@ else returns undefined
 Object
 {
 name: 'SHA-256' || 'PBKDF2' (default);
-encode: 'base64' (default) || 'base32' || 'base16';
+encode: 'base64' (default) || 'utf8' || 'hex';
 iterations: (iterations to use on subtle.deriveBits); [optional]
 salt: (salt to use); [optional]
 hash: (hash to use); [optional]
