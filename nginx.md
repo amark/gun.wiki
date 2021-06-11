@@ -16,12 +16,9 @@ server {
           proxy_set_header X-Real-IP $remote_addr;
           proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
           proxy_set_header Host $host;
-          proxy_set_header X-Rewrite-To $PROJECT;
           proxy_set_header X-NginX-Proxy true;
-          proxy_pass_header  Set-Cookie;
-          proxy_pass_header  P3P;
-          proxy_pass_header X-Boxer-Signature;
-          proxy_pass_header boxerignature;
+          proxy_pass_header Set-Cookie;
+          proxy_pass_header P3P;
           proxy_http_version 1.1;
           proxy_set_header Upgrade $http_upgrade;
           proxy_set_header Connection "Upgrade";
