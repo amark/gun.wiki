@@ -1,16 +1,16 @@
 ```
 server {
   listen 80;
-  include /etc/nginx/conf/le-combiworks.conf;
-  server_name dletta.rig.airfaas.com;
-  return 301 https://dletta.rig.airfaas.com$request_uri$args;
+  include /etc/nginx/conf/le-passthru.conf;
+  server_name example.domain.com;
+  return 301 https://example.domain.com$request_uri$args; # redirect to https
 }
 server {
    listen 443 ssl http2;
-   include /etc/nginx/conf/le-airfaas.conf; # certificate configs
-   include /etc/nginx/conf/le-combiworks.conf; # certificate renewal passthrus
-   server_name dletta.rig.airfaas.com;
-   root /jail/home/dletta/test/node_modules/gun/examples/;
+   include /etc/nginx/conf/le-example.domain.com.conf; # certificate configuration file
+   include /etc/nginx/conf/le-passthru.conf; # certificate renewal passthru configs ( location path for letsencrypt acme validation with http-root)
+   server_name example.domain.com;
+   root /<path/to/user>/gun/examples/;
         location /gun {
           rewrite /gun/(.*) /$1 break;
           proxy_set_header X-Real-IP $remote_addr;
@@ -23,7 +23,7 @@ server {
           proxy_set_header Upgrade $http_upgrade;
           proxy_set_header Connection "Upgrade";
           proxy_redirect off;
-          proxy_pass http://localhost:8765;
+          proxy_pass http://localhost:8765; # final proxy pass to your localhost gun instance
         }
 
 }
