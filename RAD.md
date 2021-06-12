@@ -66,18 +66,20 @@ gun.get('friends').get({'.': {'>': 'dave', '<': 'fred'}, '%': 50000}).once().map
 
 You can pass `{'<': 'zach', '-': 1}` to have the byte limit go in reverse lexical direction.
 
-Lexical gets are matched based in order of cascading specificness:
+Lexical matches **are inclusive** based on order of cascading specificness:
 
  1. `=` exact match. If `{'=': 'key'}` is specified, (1 >) will not match.
  2. `*` prefix match or (2 <) match. If `{'*': 'key'}` is specified, (2 >) will not match.
  3. `>` and `<` match or (3 <) match. If `{'>': 'start', '<': 'end'}` is specified, (3 >) not matched.
  4. `>` or `<` match or (4 <) match. As `{'>': 'start'}` or `{'<': 'end'}`.
 
-A `>` match will already include everything a `*` matches, this is true and obvious if you think about it in detail. What may not be obvious though is:
+A `>` match will already include everything a `*` matches, this is true and obvious if you think about it in detail. What may not be obvious though is that `>` or `<` are **inclusive**:
 
  > Note: `>` will also match for an `=` exact match even if `=` is not listed (if it is, it will overrule `>`). So `{'>': 'alice'}` will match `'alice'` also, same for `<`. So think of it as a hierarchy `> || (> && <) || * || =` or `< || (< && >) || * || =`.
 
-There is no guarantee a peer will comply with lexical constraints. Just like in real life, if you ask somebody a question, they might answer with additional information. Every peer should enforce the constraint.
+Why? The inclusive results often need to be used for the next lookup range, and it works uniformly in either direction. Filtering out the extra "bookend" data is easy, but lacking that data may make it hard or impossible to do the next step or would make the query format much more complicated with compound rules. In distributed systems, it is always safer to have "at least once" mechanisms to reduce potential failure rather than "at most once" requirements - it is the same reason restaurants have huge meal sizes, a customer walking away with leftovers is likely more happier than a customer who paid (even if less) and is still hungry.
+
+There is no guarantee a peer will comply with lexical constraints. Just like in real life, if you ask somebody a question, they might answer with additional information. Every peer should enforce their own constraint internally.
 
  ## Without
 
