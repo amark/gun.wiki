@@ -208,6 +208,8 @@ There may be variations to this approach that are more secure.
 
 **Or** upon account creation show something like a QR code, containing the password, on the screen and have the user store it in a safe place (vulnerable because user might take a picture, etc).
 
+Here is a link to some code examples on how to implement account recovery, as discussed in the [chatroom](https://discord.com/channels/612645357850984470/612645357850984473/854843844674846740).
+
 <a href='FAQ#top'>Back to Top</a>
 ***
 #### Can I use GUN timestamps for ordering lists of nodes in UI? <a name="timestamps"></a>
