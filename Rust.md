@@ -4,13 +4,13 @@ While Mark is porting his database to Rust, all he wanted to know was how to do 
 
 ```javascript
 var Groceries = {
-  add_milk: function(obj){
-    obj.milk = "1gallon whole";
+  add_milk: function(obj, value){
+    obj.milk = value;
   }
 }
 
 var obj = {};
-Groceries.add_milk(obj);
+Groceries.add_milk(obj, "1gallon whole");
 console.log(obj.milk);
 ```
 
@@ -19,26 +19,26 @@ Here's how: (try it on the [online Rust playground](https://play.rust-lang.org/)
 ```rust
 use std::collections::HashMap;
 
-type Object<'a> = HashMap<&'a str, Value<'a>>;
+type Object = HashMap<String, Value>;
 #[derive(Debug)]
-enum Value<'a>{
+enum Value {
     Null(Option<bool>),
     Bit(bool),
     Number(f32),
-    Text(&'a str),
-    Link(Object<'a>)
+    Text(String),
+    Link(Object)
 }
 
 struct Groceries;
 impl Groceries {
-    fn add_milk(obj: &mut Object) {
-        obj.insert("milk", Value::Text("1gallon whole"));
+    fn add_milk(obj: &mut Object, value: Value) {
+        obj.insert("milk".to_string(), value);
     }
 }
 
 fn main() {
     let mut obj = Object::new();
-    Groceries::add_milk(&mut obj);
+    Groceries::add_milk(&mut obj, Value::Text("1gallon whole".to_string()));
     println!("{:?}", obj.get("milk"));
 }
 ```
