@@ -12,6 +12,14 @@ var Groceries = {
 var obj = {};
 Groceries.add_milk(obj, "1gallon whole");
 console.log(obj.milk);
+
+if(undefined !== obj.milk){
+  console.log("here!", obj.milk);
+}
+
+Object.keys(obj).forEach(function(key){
+  console.log(key, obj[key]);
+});
 ```
 
 Here's how: (try it on the [online Rust playground](https://play.rust-lang.org/))
@@ -40,5 +48,13 @@ fn main() {
     let mut obj = Object::new();
     Groceries::add_milk(&mut obj, Value::Text("1gallon whole".to_string()));
     println!("{:?}", obj.get("milk"));
+
+    if let Some(value) = obj.get("milk") {
+        println!("here! {:?}", value);
+    }
+    
+    for key in obj.keys() {
+        println!("{}: {:?}", key, obj.get(key));
+    }
 }
 ```
