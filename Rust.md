@@ -89,8 +89,65 @@ This "guide" is meant for pragmatists who don't care about language commitment, 
  - No build systems
  - No "new" JS language features
  - No classes, just utility functions
- - "Just give me objects (hashmaps), function calls, if statements and loops!"
+ - "Just give me objects (hashmaps), function calls, if statements and loops!" Turing Completeness
 
 It will be updated as I make progress porting GUN to Rust - which is extremely low priority task right now. It will contain my generic learnings and "patterns" as I go along my way.
 
 If you're interested in seeing this sooner, [join the community](http://chat.gun.eco) and schedule a "let's port GUN to Rust!" pair programming call that we livestream!
+
+ # Objects in Objects
+
+Okay, so in JS we can have sub-objects. A lot of code might involve looping over Arrays or Objects, collections of "stuff", and deciding what to do with them, based on what type of thing they are:
+
+```javascript
+var obj = {
+  neat: "beans",
+  wow: {
+    yo: "awesome!"
+  }
+};
+
+Object.keys(obj).forEach(function(key){
+  var value = obj[key];
+  if("string" == typeof value){
+    console.log("here!", value);
+  } else
+  if(value instanceof Object){ // careful, JS thinks a lot of things are Objects.
+    console.log("link!", value.yo);
+  }
+});
+```
+
+now let's make sure we can do something like that in Rust:
+
+```rust
+/* To get this code to run in the playground,
+only copy & replace the main function: */
+
+fn main() {
+    let mut sub = Object::new();
+    sub.insert("yo".to_string(), Value::Text("awesome!".to_string()));
+    
+    let mut obj = Object::new();
+    obj.insert("neat".to_string(), Value::Text("beans".to_string()));
+    obj.insert("wow".to_string(), Value::Link(sub));
+    
+    for key in obj.keys() {
+        match obj.get(key) {
+            Some(Value::Text(value)) => {
+                println!("here! {:?}", value);
+            },
+            Some(Value::Link(value)) => {
+                println!("link! {:?}", value.get("yo"));
+            },
+            Some(_) => {
+            },
+            None => {
+                
+            }
+        }
+    }
+}
+```
+
+ > Note: To actually "use" the Rust sub-object value, we might have to wrap it in something similar to the 1st grocery example of `if let Some(value) = obj.get("milk") { ...`.
