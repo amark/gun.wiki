@@ -81,7 +81,7 @@ user.auth(pair, cb, opt)
 
 `cb`(userReference) (function) - Callback that is to be called upon authentication of the user.
 
-`opt` (object) - Option Object containing options for authentiaction. (In gun options are added at end of syntax. `opt` is rarely used, hence is added at the end.)
+`opt` (object) - Option Object containing options for authentication. (In gun options are added at end of syntax. `opt` is rarely used, hence is added at the end.)
 
 `opt = {change:'newPassword'}` can be used to change user's password to `'newPassword'`
 
