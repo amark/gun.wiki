@@ -97,48 +97,73 @@ If you're interested in seeing this sooner, [join the community](http://chat.gun
 
  # Objects in Objects
 
-Okay, so in JS we can have sub-objects. A lot of code might involve looping over Arrays or Objects, collections of "stuff", and deciding what to do with them, based on what type of thing they are:
+In JS, this is totally OK:
 
 ```javascript
-var obj = {
-  neat: "beans",
-  wow: {
-    yo: "awesome!"
-  }
-};
+var child = {hello: "world"};
+var mom = {name: "Alice", kid: child};
+var dad = {name: "Bob", son: child};
+```
 
+But rust does not like that `child` is in 2 places:
+
+```rust
+fn main() {
+    let mut child = Object::new();
+    child.insert("hello".to_string(), Value::Text("world".to_string()));
+    
+    let mut mom = Object::new();
+    mom.insert("name".to_string(), Value::Text("Alice".to_string()));
+    mom.insert("kid".to_string(), Value::Link(child));
+    
+    let mut dad = Object::new();
+    dad.insert("name".to_string(), Value::Text("Bob".to_string()));
+    dad.insert("son".to_string(), Value::Link(child)); // RUST ERROR!!!
+}
+```
+
+One way to fix this is by increasing the number of [reference counts](https://doc.rust-lang.org/std/rc/index.html) `child` has. This is probably the correct approach and what you should do. However, we're then not allowed to delete the child object unless we remove it from all the parents first. This is wrong for what I want to do in building a graph database, because even if I evict `child` from memory, I still want `mom` and `dad` to have properties that exist.
+
+So what I'm going to do instead is have an `all` object that stores all my objects, each with a unique id. Then I'll have `mom` and `dad` store the id of `child`, where I can then grab it from the `all` object.
+
+To put this to practice, let's try filtering an object
+
+```javascript
+var obj = {a: 1, b: "hello world", c: {x: "yo"}}, filter = {};
 Object.keys(obj).forEach(function(key){
   var value = obj[key];
   if("string" == typeof value){
     console.log("here!", value);
   } else
   if(value instanceof Object){ // careful, JS thinks a lot of things are Objects.
-    console.log("link!", value.yo);
+    console.log("link!", value.x);
+    filter[key] = value;
   }
 });
+console.log(filter);
 ```
 
 now let's make sure we can do something like that in Rust:
 
 ```rust
-/* To get this code to run in the playground,
-only copy & replace the main function: */
-
-fn main() {
+fn main() { // To get this code to run in the playground, only copy & replace the main function!
     let mut sub = Object::new();
-    sub.insert("yo".to_string(), Value::Text("awesome!".to_string()));
+    sub.insert("x".to_string(), Value::Text("yo".to_string()));
     
     let mut obj = Object::new();
-    obj.insert("neat".to_string(), Value::Text("beans".to_string()));
-    obj.insert("wow".to_string(), Value::Link(sub));
+    obj.insert("a".to_string(), Value::Number(1.0));
+    obj.insert("b".to_string(), Value::Text("hello world".to_string()));
+    obj.insert("c".to_string(), Value::Link(sub));
     
+    let mut filter = Object::new();
     for key in obj.keys() {
         match obj.get(key) {
             Some(Value::Text(value)) => {
                 println!("here! {:?}", value);
+                filter.insert(key.to_string(), Value::Text(value.to_string()));
             },
             Some(Value::Link(value)) => {
-                println!("link! {:?}", value.get("yo"));
+                println!("link! {:?}", value.get("x"));
             },
             Some(_) => {
             },
@@ -147,7 +172,6 @@ fn main() {
             }
         }
     }
+    println!("filtered: {:?}", filter);
 }
 ```
-
- > Note: To actually "use" the Rust sub-object value, we might have to wrap it in something similar to the 1st grocery example of `if let Some(value) = obj.get("milk") { ...`.
