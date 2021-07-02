@@ -122,7 +122,7 @@ fn main() {
 }
 ```
 
-One way to fix this is by increasing the number of [reference counts](https://doc.rust-lang.org/std/rc/index.html) `child` has. This is probably the correct approach and what you should do. However, we're then not allowed to delete the child object unless we remove it from all the parents first. This is wrong for what I want to do in building a graph database, because even if I evict `child` from memory, I still want `mom` and `dad` to have properties that exist.
+One way to fix this is by increasing the number of [reference counts](https://doc.rust-lang.org/std/rc/index.html) `child` has. This is probably the ]correct approach](https://play.rust-lang.org/?version=stable&mode=debug&edition=2018&gist=547578043e984348351e31dff9ea3350) and what you should do. However, we're then not allowed to delete the child object unless we remove it from all the parents first. This is wrong for what I want to do in building a graph database, because even if I evict `child` from memory, I still want `mom` and `dad` to have properties that exist.
 
 So what I'm going to do instead is have an `all` object that stores all my objects, each with a unique id. Then I'll have `mom` and `dad` store the id of `child`, where I can then grab it from the `all` object.
 
