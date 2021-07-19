@@ -1,0 +1,1 @@
+For anyone who uses TypeScript, please type your TypeScript Type learnings here!
