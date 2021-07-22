@@ -67,6 +67,8 @@
   - Distributed Real-time Kanban board that stores data in Gun. ~ By [estebanrfp](https://github.com/estebanrfp)
 - [TheSource.fm](https://gitlab.com/the-resistance/thesource.fm) [demo](https://thesource.fm/)
   - The artificial intelligence that tuned the universe. ~ By [The Resistance Foundation](https://resistanceresearch.org/)
+- [Ixnay](https://github.com/ixnay-main/ixnay) [demo](https://www.ixnayrepos.com/)
+  - Distributed manufacture and blueprint sharing. ~ By [Antony Perillo](https://github.com/ixnay-main)
 
 ## Plugins / Helpers
 
