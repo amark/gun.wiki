@@ -6,9 +6,9 @@ Have webpages access a cached version of Gun data from the CDN the site is deplo
 ### Possible solution
 Assuming JAM Stack app has a build step we could have Gun added to the project eg a Gatsbyjs site we 
 
-1 - `npm install gun`
-2 - in a postBuild step have `gun.get('yourdata').get('for first paint).once()` 
-3 - then move the node_modules/gun/radata folder to the public folder created by gatsby build.
+1.  `npm install gun`
+1.  in a postBuild step have `gun.get('yourdata').get('for first paint).once()` 
+1.  then move the node_modules/gun/radata folder to the public folder created by gatsby build.
 
 The pages that require gun data would then pull in the precached version of the data in gun. Note this data is frozen once deployed to the CDN. Here is some sample code that tells RAD to get from the CDN instead of eg browser localStorage:
 
@@ -26,7 +26,7 @@ var rad = Rad(opt);
 rad('KMAC', function(err, data){ console.log(data) }) // get rad tree see RAD API docs
 ```
 
-(1) ideally we have RAD data already loaded before RAD code runs, which should be faster than
-(2) this which loads RAD async upon 1st query, which should be faster than
-(3) loading data by first connecting into the network and then getting updates. (this will happen even if 1 or 2 occur)
+* (1) ideally we have RAD data already loaded before RAD code runs, which should be faster than
+* (2) this which loads RAD async upon 1st query, which should be faster than
+* (3) loading data by first connecting into the network and then getting updates. (this will happen even if 1 or 2 occur)
 
