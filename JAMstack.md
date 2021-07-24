@@ -27,7 +27,7 @@ var rad = Rad(opt);
 rad('KMAC', function(err, data){ console.log(data) }) // get rad tree. see [RAD docs] (https://gun.eco/docs/RAD)
 ```
 
-* (1) ideally we have RAD data already loaded before RAD code runs, which should be faster than
-* (2) this which loads RAD async upon 1st query, which should be faster than
-* (3) loading data by first connecting into the network and then getting updates. (this will happen even if 1 or 2 occur)
+1. ideally we have RAD data already loaded before RAD code runs, which should be faster than
+2. this which loads RAD async upon 1st query, which should be faster than
+3. loading data by first connecting into the network and then getting updates. (this will happen even if 1 or 2 occur)
 
