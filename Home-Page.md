@@ -17,6 +17,9 @@ html {
     background-color: transparent !important;
     color: #fff;
 }
+iframe {
+   position: absolute;
+}
 </style>
 <iframe id="gunhp"
     title="Inline Frame Example"
