@@ -1,3 +1,5 @@
+<link rel="stylesheet" type="text/css" href="https://gun.eco/main/styles.d07201cd4effc9ed526a.css">
+
 This wiki is where all the GUN website documentation comes from.
 
 You can read it here or on the website, but the website has some special features like rendering some markdown extensions to create interactive coding tutorials.
