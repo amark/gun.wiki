@@ -12,9 +12,9 @@ html {
     padding: 0;
 }
 
-body.theme-light .panel.panel-red>.tile {
+.tile {
     background-color: transparent;
-    /* color: #fff; */
+    color: #fff;
 }
 </style>
 <iframe id="gunhp"
