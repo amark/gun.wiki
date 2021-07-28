@@ -13,7 +13,7 @@ html {
 }
 
 .tile {
-    background-color: transparent;
+    background-color: transparent !important;
     color: #fff;
 }
 </style>
