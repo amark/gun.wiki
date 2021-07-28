@@ -1,6 +1,14 @@
+<style>
+.Layout iframe {
+    border: 0;
+    width: 100%;
+    height: 100%!important;
+    padding: 0;
+}
+</style>
 <iframe id="gunhp"
     title="Inline Frame Example"
     width="100%"
-    height="100vh"
+    height="100%"
     src="https://gun.eco/home/">
 </iframe>
