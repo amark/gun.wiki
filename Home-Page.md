@@ -1,6 +1,7 @@
 <style>
 
 html {
+    top: -20px;
     background-color: transparent;
 }
 
