@@ -11,6 +11,11 @@ html {
     height: 100%!important;
     padding: 0;
 }
+
+body.theme-light .panel.panel-red>.tile {
+    background-color: transparent;
+    /* color: #fff; */
+}
 </style>
 <iframe id="gunhp"
     title="Inline Frame Example"
