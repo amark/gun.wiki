@@ -21,5 +21,5 @@ html {
     title="Inline Frame Example"
     width="100%"
     height="100%"
-    src="https://gun.eco/home/">
+    src="https://cloudflare-gun-site.pages.dev/">
 </iframe>
