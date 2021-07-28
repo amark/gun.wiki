@@ -1,4 +1,9 @@
 <style>
+
+html {
+    background-color: transparent;
+}
+
 .Layout iframe {
     top: 22px;
     border: 0;
