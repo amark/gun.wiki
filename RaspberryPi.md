@@ -1,5 +1,3 @@
-# Raspberry Pi
-
 Host a GunDB Relay Peer on your Raspberry Pi! Even from home!
 
 This guide assumes the use of a Raspberry Pi running Raspbian, but should be adaptable to any Linux system.
