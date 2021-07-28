@@ -13,7 +13,7 @@
                     stroke="none" fill="inherit" fill-rule="evenodd"></path>
                 </svg></a>
               <div class="flex-grow">&nbsp;</div><a class="p-1 sm:p-2 mx-1 sm:mx-3"
-                href="https://gun.eco/docs/">Docs</a><a href="http://chat.gun.eco/" class="p-1 sm:p-2 mx-1 sm:mx-3"
+                href="/docs/">Docs</a><a href="http://chat.gun.eco/" class="p-1 sm:p-2 mx-1 sm:mx-3"
                 target="_blank" rel="noopener noreferrer">Community</a><a href="https://twitter.com/marknadal"
                 class="p-1 sm:p-2 mx-1 sm:mx-2 h-8 w-8 sm:h-10 sm:w-10" target="_blank" rel="noopener noreferrer"><svg
                   version="1.1" id="svg3626" viewBox="0 0 300.00006 244.18703" class="fill-current inline-icon">
@@ -256,12 +256,12 @@
           <div class="w-full md:w-8/12 lg:w-1/2">
             <h2>Powerful and flexible</h2>
             <p>GUN is a data&shy;base en&shy;gine that runs every&shy;where JavaScript does — <a
-                href="https://gun.eco/docs/Installation#browser" target="_blank" rel="noopener noreferrer">browsers</a>,
-              <a href="https://gun.eco/docs/React-Native" target="_blank" rel="noopener noreferrer">mo&shy;bile
-                de&shy;vices</a> and <a href="https://gun.eco/docs/Installation#server" target="_blank"
+                href="/docs/Installation#browser" target="_blank" rel="noopener noreferrer">browsers</a>,
+              <a href="/docs/React-Native" target="_blank" rel="noopener noreferrer">mo&shy;bile
+                de&shy;vices</a> and <a href="/docs/Installation#server" target="_blank"
                 rel="noopener noreferrer">servers</a>,
               al&shy;low&shy;ing you to build ex&shy;act&shy;ly the data sys&shy;tem you want.</p>
-            <div class="links"><a href="https://gun.eco/docs/Awesome-GUN#framework-integrations" target="_blank"
+            <div class="links"><a href="/docs/Awesome-GUN#framework-integrations" target="_blank"
                 rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" data-prefix="fas"
                   data-icon="arrow-right" class="svg-inline--fa fa-arrow-right fa-w-14 " role="img"
                   xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
@@ -410,11 +410,11 @@
         <div class="flex flex-col lg:flex-row my-air md:items-center lg:items-start">
           <div class="order-3 lg:order-1 w-full md:w-8/12 lg:w-1/2">
             <h2>Decentralized auth built-in</h2>
-            <p>GUN's <a href="https://gun.eco/docs/SEA" target="_blank"
+            <p>GUN's <a href="/docs/SEA" target="_blank"
                 rel="noopener noreferrer">se&shy;cu&shy;ri&shy;ty mod&shy;ule</a> is built on strong
               en&shy;cryp&shy;tion stan&shy;dards and works com&shy;plete&shy;ly de&shy;cen&shy;tral&shy;ized. In
               oth&shy;er words — real pri&shy;va&shy;cy with no sin&shy;gle point of fail&shy;ure.</p>
-            <div class="links"><a href="https://gun.eco/docs/User" target="_blank" rel="noopener noreferrer"><svg
+            <div class="links"><a href="/docs/User" target="_blank" rel="noopener noreferrer"><svg
                   aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-right"
                   class="svg-inline--fa fa-arrow-right fa-w-14 " role="img" xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 448 512">
@@ -431,7 +431,7 @@
                 </svg>Build a multi-user chat with e2e encryption</a></div>
           </div>
           <div class="order-2 h-12 lg:h-auto flex-grow-0 lg:flex-grow"></div>
-          <div class="order-1 lg:order-3 w-full md:w-8/12 lg:w-smallcol"><a href="https://gun.eco/docs/SEA"
+          <div class="order-1 lg:order-3 w-full md:w-8/12 lg:w-smallcol"><a href="/docs/SEA"
               target="_blank" rel="noopener noreferrer" class="panel panel-small panel-pink">
               <div class="tile code"><svg class="dots" height="7" viewBox="0 0 45 11">
                   <circle cx="5.5" cy="5.5" r="5.5" fill="#0019FF"></circle>
@@ -464,7 +464,7 @@ Me.get('secret-birthday-wish').grant(Barry)
             </a></div>
         </div>
         <div class="flex flex-col lg:flex-row mb-air md:items-center lg:items-start">
-          <div class="w-full md:w-8/12 lg:w-smallcol"><a href="https://gun.eco/docs/Graph-Guide" target="_blank"
+          <div class="w-full md:w-8/12 lg:w-smallcol"><a href="/docs/Graph-Guide" target="_blank"
               rel="noopener noreferrer" class="panel panel-yellow panel-small">
               <div class="tile code"><svg class="dots" height="7" viewBox="0 0 45 11">
                   <circle cx="5.5" cy="5.5" r="5.5" fill="#8800FF"></circle>
@@ -498,11 +498,11 @@ console.log(name) // -&gt; Larry
           <div class="h-12 lg:h-auto flex-grow-0 lg:flex-grow"></div>
           <div class="w-full md:w-8/12 lg:w-1/2">
             <h2>Graph data for the win</h2>
-            <p>GUN's <a href="https://gun.eco/docs/Graph-Guide" target="_blank" rel="noopener noreferrer">graph data
+            <p>GUN's <a href="/docs/Graph-Guide" target="_blank" rel="noopener noreferrer">graph data
                 mod&shy;el</a> al&shy;lows you to use in&shy;tu&shy;itive data struc&shy;tures and queries, while
-              still be&shy;ing ca&shy;pa&shy;ble of do&shy;ing <a href="https://gun.eco/docs/Performance"
+              still be&shy;ing ca&shy;pa&shy;ble of do&shy;ing <a href="/docs/Performance"
                 target="_blank" rel="noopener noreferrer">20M+ API ops/sec</a> in just ~9KB gzipped size.</p>
-            <div class="links"><a href="https://gun.eco/docs/Simple-introduction-to-graph-data-structures"
+            <div class="links"><a href="/docs/Simple-introduction-to-graph-data-structures"
                 target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" data-prefix="fas"
                   data-icon="arrow-right" class="svg-inline--fa fa-arrow-right fa-w-14 " role="img"
                   xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
@@ -525,7 +525,7 @@ console.log(name) // -&gt; Larry
             <p>Any re&shy;mote up&shy;dates to the data you sub&shy;scribe to will be
               au&shy;to&shy;mat&shy;i&shy;cal&shy;ly prop&shy;a&shy;gat&shy;ed through the net&shy;work, so you can
               re&shy;act to changes as they hap&shy;pen.</p>
-            <div class="links"><a href="https://gun.eco/docs/Service-Discovery" target="_blank"
+            <div class="links"><a href="/docs/Service-Discovery" target="_blank"
                 rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" data-prefix="fas"
                   data-icon="arrow-right" class="svg-inline--fa fa-arrow-right fa-w-14 " role="img"
                   xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
@@ -586,11 +586,11 @@ gun.get('coords').on(coords =&gt; {
               <ol>
                 <li>
                   <p><strong>Add the GUN library. </strong>GUN runs in <a
-                      href="https://gun.eco/docs/Installation#browser" target="_blank"
-                      rel="noopener noreferrer">browsers</a>, in <a href="https://gun.eco/docs/Installation#node"
-                      target="_blank" rel="noopener noreferrer">Node.js</a>, <a href="https://gun.eco/docs/Installation"
+                      href="/docs/Installation#browser" target="_blank"
+                      rel="noopener noreferrer">browsers</a>, in <a href="/docs/Installation#node"
+                      target="_blank" rel="noopener noreferrer">Node.js</a>, <a href="/docs/Installation"
                       target="_blank" rel="noopener noreferrer">Elec&shy;tron</a>, and even <a
-                      href="https://gun.eco/docs/React-Native" target="_blank" rel="noopener noreferrer">Re&shy;act
+                      href="/docs/React-Native" target="_blank" rel="noopener noreferrer">Re&shy;act
                       Na&shy;tive</a>. In&shy;stall it from <a href="https://www.npmjs.com/package/gun" target="_blank"
                       rel="noopener noreferrer">npm</a>, use a <a href="https://www.jsdelivr.com/package/npm/gun"
                       target="_blank" rel="noopener noreferrer">CDN</a>, or <a
@@ -612,10 +612,10 @@ gun.get('coords').on(coords =&gt; {
                   </div>
                 </li>
                 <li>
-                  <p><strong>Play around with your data. </strong>GUN's <a href="https://gun.eco/docs/API"
+                  <p><strong>Play around with your data. </strong>GUN's <a href="/docs/API"
                       target="_blank" rel="noopener noreferrer">core API</a> is de&shy;lib&shy;er&shy;ate&shy;ly small
                     but pow&shy;er&shy;ful. For more, check out GUN's many <a
-                      href="https://gun.eco/docs/API#-extended-api-" target="_blank"
+                      href="/docs/API#-extended-api-" target="_blank"
                       rel="noopener noreferrer">use&shy;ful ex&shy;ten&shy;sions</a> or ex&shy;plore its <a
                       href="https://github.com/amark/gun/wiki/Awesome-GUN" target="_blank"
                       rel="noopener noreferrer">wider ecosys&shy;tem</a></p>
@@ -675,7 +675,7 @@ console.log(`Bob's heartbeat traveled ${diff} ms`)
                     to <a href="https://heroku.com/deploy?template=https://github.com/amark/gun" target="_blank"
                       rel="noopener noreferrer">heroku</a>, spin it up in <a href="https://hub.docker.com/r/gundb/gun"
                       target="_blank" rel="noopener noreferrer">dock&shy;er</a>, use the <a
-                      href="https://gun.eco/docs/Installation#server" target="_blank" rel="noopener noreferrer">node.js
+                      href="/docs/Installation#server" target="_blank" rel="noopener noreferrer">node.js
                       API di&shy;rect&shy;ly</a>, or start one with <a href="https://github.com/skiqh/gun-cli"
                       target="_blank" rel="noopener noreferrer">GUN's cli</a>
                     like this:</p>
@@ -698,14 +698,14 @@ npx gun-cli --host 127.0.0.1</pre>
               <h2>Nice, right?</h2>
               <p>But we've bare&shy;ly scratched the sur&shy;face. Start the tu&shy;to&shy;r&shy;i&shy;al or check out
                 the doc&shy;u&shy;men&shy;ta&shy;tion to see what else you can do with GUN!</p>
-              <div class="links"><a href="https://gun.eco/docs/" target="_blank" rel="noopener noreferrer"><svg
+              <div class="links"><a href="/docs/" target="_blank" rel="noopener noreferrer"><svg
                     aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-right"
                     class="svg-inline--fa fa-arrow-right fa-w-14 " role="img" xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 448 512">
                     <path fill="currentColor"
                       d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z">
                     </path>
-                  </svg>Jump straight to GUN's Documentation</a><a href="https://gun.eco/docs/Todo-Dapp" target="_blank"
+                  </svg>Jump straight to GUN's Documentation</a><a href="/docs/Todo-Dapp" target="_blank"
                   rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" data-prefix="fas"
                     data-icon="arrow-right" class="svg-inline--fa fa-arrow-right fa-w-14 " role="img"
                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
@@ -749,19 +749,19 @@ npx gun-cli --host 127.0.0.1</pre>
             <div class="item mb-6 md:mb-0">
               <h2 class="mb-1 md:mb-4 text-sm md:text-lg lg:text-xl">Concepts</h2>
               <ul class="font-mono text-dark md:text-xs lg:text-sm">
-                <li><a href="https://gun.eco/docs/Hypothetical-Amnesia-Machine" target="_blank"
+                <li><a href="/docs/Hypothetical-Amnesia-Machine" target="_blank"
                     rel="noopener noreferrer">HAM — Conflict resolution</a></li>
-                <li><a href="https://gun.eco/docs/SEA" target="_blank" rel="noopener noreferrer">SEA — Security &amp;
+                <li><a href="/docs/SEA" target="_blank" rel="noopener noreferrer">SEA — Security &amp;
                     encryption</a></li>
-                <li><a href="https://gun.eco/docs/RAD" target="_blank" rel="noopener noreferrer">RAD — Storage data
+                <li><a href="/docs/RAD" target="_blank" rel="noopener noreferrer">RAD — Storage data
                     structure</a></li>
-                <li><a href="https://gun.eco/docs/DAM" target="_blank" rel="noopener noreferrer">DAM — Mesh
+                <li><a href="/docs/DAM" target="_blank" rel="noopener noreferrer">DAM — Mesh
                     netwoking</a></li>
-                <li><a href="https://gun.eco/docs/AXE" target="_blank" rel="noopener noreferrer">AXE — Incentivised
+                <li><a href="/docs/AXE" target="_blank" rel="noopener noreferrer">AXE — Incentivised
                     transfer</a></li>
-                <li><a href="https://gun.eco/docs/DHT" target="_blank" rel="noopener noreferrer">DHT — Finding
+                <li><a href="/docs/DHT" target="_blank" rel="noopener noreferrer">DHT — Finding
                     content</a></li>
-                <li><a href="https://gun.eco/docs/CAP-Theorem" target="_blank" rel="noopener noreferrer">CAP —
+                <li><a href="/docs/CAP-Theorem" target="_blank" rel="noopener noreferrer">CAP —
                     Database tradeoffs</a></li>
                 <li><a href="https://github.com/amark/gun/wiki/DAP-Theorem" target="_blank"
                     rel="noopener noreferrer">DAP — Distributed system limits</a></li>
@@ -770,7 +770,7 @@ npx gun-cli --host 127.0.0.1</pre>
             <div class="item mb-6 md:mb-0">
               <h2 class="mb-1 md:mb-4 text-sm md:text-lg lg:text-xl">Links</h2>
               <ul class="font-mono text-dark md:text-xs lg:text-sm">
-                <li><a href="https://gun.eco/docs/FAQ" target="_blank" rel="noopener noreferrer">FAQ</a></li>
+                <li><a href="/docs/FAQ" target="_blank" rel="noopener noreferrer">FAQ</a></li>
                 <li><a href="https://gun.eco/docs" target="_blank" rel="noopener noreferrer">Docs</a></li>
                 <li><a href="https://github.com/amark/gun" target="_blank" rel="noopener noreferrer">Github</a></li>
                 <li><a href="https://github.com/amark/gun/issues" target="_blank" rel="noopener noreferrer">Issues</a>
