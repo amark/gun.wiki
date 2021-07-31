@@ -42,4 +42,4 @@ This site replicates gun.eco settings and environment for testing purposes.
 
 - +Other language sources
 
-Made with love for Gun community by @estebanrfp
+Made with love for Gun community by [@estebanrfp](https://github.com/estebanrfp)
