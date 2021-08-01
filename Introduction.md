@@ -11,6 +11,9 @@ GUN is a small, easy, and fast data sync and storage system that runs everywhere
 [![](https://gun.eco/see/p2p.gif "P2P dApps")](https://github.com/amark/gun/wiki/Auth)
 [![](https://gun.eco/see/iot.gif "IoT sync")](https://github.com/Stefdv/gun-ui-lcd#okay-what-about-gundb-)
 
+Even whole [metaverse](https://ovgrid.com/) worlds!
+<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://cdn.lbryplayer.xyz/api/v4/streams/free/OVGrid-development-progress-compressed/ff90960b051206694ca0c6f1c65908c1433f6af2/d2b926" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
+
 ## Offline-First
 
 When a browser peer asks for data, it'll merge the reply with its own data using a [CRDT](https://github.com/amark/gun/wiki/Conflict-Resolution-with-Guns), then cache the result. This means that:
