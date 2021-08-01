@@ -63,7 +63,7 @@
   - Point of sale using gun w' no signup ~ By [VETO](https://github.com/itsvetobaby)
 - [OVGrid - Open Virtual Grid](https://ovgrid.com/)
   - WebXR Educational Virtual World - Real-time shared experiences. ~ By [estebanrfp](https://github.com/estebanrfp)
-  - project progress videos - [@ovgrid](https://odysee.com/@ovgrid:d)
+  - Project progress videos - [@ovgrid](https://odysee.com/@ovgrid:d)
 - [dKanban](https://github.com/estebanrfp/dKanban) [demo](https://dkanban.com/)
   - Distributed Real-time Kanban board that stores data in Gun. ~ By [estebanrfp](https://github.com/estebanrfp)
 - [TheSource.fm](https://gitlab.com/the-resistance/thesource.fm) [demo](https://thesource.fm/)
