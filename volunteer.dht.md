@@ -1,7 +1,7 @@
 * https://gun-manhattan.herokuapp.com/gun
 * https://us-west.xerberus.net/gun
 * http://gun-matrix.herokuapp.com/gun
-* https://gun-manhattan.maddiex.wtf/gun
+* https://gun-manhattan.maddiex.wtf:443/gun
 * https://dletta.rig.airfaas.com/gun
 * https://mg-gun-manhattan.herokuapp.com/gun
 * https://gun-west.borderline.network:443/gun
