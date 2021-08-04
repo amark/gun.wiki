@@ -10,7 +10,7 @@ Yes, we're notorious for our comic strip explainers for everything - our [confli
 
 And yes, this is **mandatory reading** before you read the actual whitepaper. Check it out here:
 
-[Trusting Strangers with Axes](Trusting-Strangers).
+[Trusting Strangers with Axes](Trusting-Strangers-with-Axes).
 
 ## Lightning Talk
 
