@@ -14,6 +14,8 @@
 
 - Theme color & Switch font-size options
 
+- Scroll line and scroll top module
+
 - Based on "Keep it simple" concept
 
 ## Dynamic language loading from gists files
