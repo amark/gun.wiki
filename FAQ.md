@@ -204,7 +204,7 @@ Because of the p2p design of GUN, there is no server storing the password, so a 
 **Or** 3-Friend-Factor Authentication. The user may choose 3 friends. Given the public keys of the friends generate 3 different AES keys with SEA.secret. Encrypt a recovery key with PBKDF2 extended lexically concatenated 3 keys.
 Then using ECDH share each AES key with a friend. When you want to recover the account generate a throw-away ECDH key and ask 3 friends to visit a recovery page. (Out of Band, increase of security)
 They approve, ECDH encrypt their original AES piece, which gets sent back to the user. Using their information you decrypt your recovery key via PBKDF2 / lexical concatenate.
-There may be variations to this approach that are more secure.
+There may be variations to this approach that are more secure. Shamir secret sharing would probably be a better UX, scroll through the [chat here](https://discord.com/channels/612645357850984470/621396651004788746/873389998626471956) for examples.
 
 **Or** upon account creation show something like a QR code, containing the password, on the screen and have the user store it in a safe place (vulnerable because user might take a picture, etc).
 
