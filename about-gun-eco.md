@@ -38,6 +38,10 @@ https://raw.githubusercontent.com/gundb/gun-site/master/langs/menu-json-de.json
 
 This site replicates gun.eco settings and environment for testing purposes.
 
+## Progress
+
+Initially we used Netlify resources, but now we have migrated to cloudflare pages. we have integrated the homepage to the platform. previously they were different projects and they were deployed in different folders and we accessed through a redirect. With the new changes we will be solving possible problems more quickly.
+
 ## Future
 
 - Decentralised & P2P by GUN
