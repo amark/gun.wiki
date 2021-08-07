@@ -34,7 +34,7 @@ https://raw.githubusercontent.com/gundb/gun-site/master/langs/menu-json-de.json
 
 ### Staging site for testing new features
 
-- https://gun-site-staging.netlify.app/docs/
+- https://gun-docs.netlify.app/
 
 This site replicates gun.eco settings and environment for testing purposes.
 
