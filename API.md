@@ -86,7 +86,7 @@ Gun('http://yourdomain.com/gun')
 
 Sync with many peers
 ```javascript
-Gun(['http://server1.com/gun', 'http://server2.com/gun'])
+Gun({peers: ['http://server1.com/gun', 'http://server2.com/gun']})
 ```
 
 Working with modules
