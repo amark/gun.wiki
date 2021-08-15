@@ -92,7 +92,7 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/explainers/dat
 The first thing we want to do is initialize GUN and connect to other peers in a network. To start, let's connect to 2 peers, one in your local network (which we will show you how to setup later), and one in a public network. Add this line to the app, replacing the comment:
 
 ```javascript
-    var gun = Gun(['http://localhost:8765/gun', 'https://mvp-gun.herokuapp.com/gun', 'https://e2eec.herokuapp.com/gun']);
+    var gun = Gun({ peers: ['http://localhost:8765/gun', 'https://mvp-gun.herokuapp.com/gun', 'https://e2eec.herokuapp.com/gun'] });
 ```
 
 ### Aren't those servers? I thought GUN was P2P!
@@ -116,7 +116,7 @@ $`npm install gun && cd node_modules/gun && npm start`
 Or here is a **crazy 1-liner** for running a node peer: (We don't recommend you do this though, check the [HTTP example for a better documentation reference](https://github.com/amark/gun/blob/master/examples/http.js).)
 
 ```javascript
-gun = (Gun = require('gun'))({web: require('http').createServer(Gun.serve(__dirname)).listen(8765) })
+gun = (Gun = require('gun'))({ web: require('http').createServer(Gun.serve(__dirname)).listen(8765) })
 ```
 
 ### Where does data get stored?
