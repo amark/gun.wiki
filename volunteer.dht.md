@@ -4,7 +4,6 @@
 * https://gun-manhattan.maddiex.wtf:443/gun
 * https://dletta.rig.airfaas.com/gun
 * https://mg-gun-manhattan.herokuapp.com/gun
-* https://gun-west.borderline.network:443/gun
 * https://gunmeetingserver.herokuapp.com/gun
 * https://e2eec.herokuapp.com/gun
 * https://gun-us.herokuapp.com/gun
