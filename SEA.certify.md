@@ -146,7 +146,7 @@ user.get('blacklist').get(Bob.pub).put(true)
 
 ### Custom personal profiles in a public room
 
-With `SEA.certify` we can use a dedicated keypair space as a place to store any structured app data. Let's assume our app has rooms for users to participate. It may be an online game, a chatroom or any kind of public space. Even thought all users can have their main profile in their private user graph, we may want to store some room specific profile information right in the room graph. 
+With `SEA.certify` we can use a dedicated keypair space as a place to store any structured app data. Let's assume our app has rooms for users to participate. It may be an online game, a chatroom or any kind of public space. Even though all users can have their main profile in their private user graph, we may want to store some room specific profile information right in the room graph. 
 
 Let's create 
 
