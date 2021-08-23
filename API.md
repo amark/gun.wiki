@@ -34,12 +34,11 @@ Think these docs could be improved? Contribute to the wiki! Or [comment](https:/
  - [gun.bye](/docs/API#-a-name-bye-a-gun-bye-)
  - [gun.later](/docs/API#-a-name-later-a-gun-later-cb-seconds-)
  - [gun.unset](/docs/API#-a-name-unset-a-gun-unset-node-)
+ - [lib/hub.js](/docs/hub.js)
 
 **Utils**
  - [Gun.node](/docs/API#-a-name-utilities-a-gun-utils-)
 
-**Tools**
-- [lib/hub.js](/docs/hub.js)
 ----
 
 
