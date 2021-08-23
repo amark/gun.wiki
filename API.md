@@ -38,7 +38,8 @@ Think these docs could be improved? Contribute to the wiki! Or [comment](https:/
 **Utils**
  - [Gun.node](/docs/API#-a-name-utilities-a-gun-utils-)
 
-
+**Tools**
+- [lib/hub.js](/docs/hub.js)
 ----
 
 
