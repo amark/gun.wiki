@@ -59,7 +59,7 @@ What about `require` and minified bundles? Yupe, you can do that too! Just follo
 
 ### What is RTC, SEA, etc.?
 
-GUN is a graph database. SEA is a [cryptographic](https://gun.eco/explainers/data/security.html) security library for GUN, and WebRTC enables P2P connections to other browsers. GUN is designed to be modular and has many layers. For a high level view of the ecosystem, check out the main [readme](https://github.com/amark/gun). But we'll learn more about these things in the next steps.
+GUN is a graph database. SEA is a [cryptographic](https://gun.eco/docs/Cartoon-Cryptography) security library for GUN, and WebRTC enables P2P connections to other browsers. GUN is designed to be modular and has many layers. For a high level view of the ecosystem, check out the main [readme](https://github.com/amark/gun). But we'll learn more about these things in the next steps.
 
 ::: {nextstepcompare: 'start'} :::
 ```
@@ -92,7 +92,7 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/explainers/dat
 The first thing we want to do is initialize GUN and connect to other peers in a network. To start, let's connect to 2 peers, one in your local network (which we will show you how to setup later), and one in a public network. Add this line to the app, replacing the comment:
 
 ```javascript
-    var gun = Gun({ peers: ['http://localhost:8765/gun', 'https://mvp-gun.herokuapp.com/gun', 'https://e2eec.herokuapp.com/gun'] });
+    var gun = Gun({ peers: ['http://localhost:8765/gun', 'https://gun-manhattan.herokuapp.com/gun'] });
 ```
 
 ### Aren't those servers? I thought GUN was P2P!
@@ -131,7 +131,7 @@ In node, RAD will by default dump to disk with `fs`, but plugins for AWS S3 and 
 ```
 ::: {startblock: '5'} :::
 ::: {insertblock: '3'} :::
-    var gun = Gun(['http://localhost:8765/gun', 'https://mvp-gun.herokuapp.com/gun', 'https://e2eec.herokuapp.com/gun']);
+    var gun = Gun(['http://localhost:8765/gun', 'https://gun-manhattan.herokuapp.com/gun']);
 ::: {endblock: '5'} :::
 ::: {insertblock: '4'} :::
 ```
@@ -172,15 +172,15 @@ As appropriately named, we instantiate a `user` [chain](./Functional-Reactive-Pr
 
 ### But usernames and passwords aren't unique or secure!
 
-Correct. So be warned, **usernames are not unique** in SEA (yet logins will still work), and SEA does **not** generate keys based on passwords. To learn more about how this works, check out the 1 minute animated [Cartoon Cryptography](https://gun.eco/explainers/data/security.html) explainers series.
+Correct. So be warned, **usernames are not unique** in SEA (yet logins will still work), and SEA does **not** generate keys based on passwords. To learn more about how this works, check out the 1 minute animated [Cartoon Cryptography](https://gun.eco/docs/Cartoon-Cryptography) explainers series.
 
 ### What happens if a user forgets their password?
 
-Passwords [can be reset](./FAQ#how-can-i-change-a-user-password) (without a server), but need a UI/UX around it - before adding that, yes, if your user forgets their password, their account won't be able to be recovered. So **be warned**, and prepare for this early! An optimal solution for social (not banking), would be to do a 3-factor "friend" recovery.
+Passwords [can be reset](./FAQ#how-can-i-change-a-user-password) (without a server), and [recovered with 3FA](https://twitter.com/marknadal/status/1427715775838572545) (3-Friend Account recovery) - tho don't use this for banking apps. If you do not have a UI/UX set up for this, or the user never added their friends (or alternative backups), then they can get locked out of their account.
 
 ### Isn't it dangerous for passwords and keys to be in JS?
 
-Yes, if you aren't careful, your user's password (or worse, their private keys) could be stolen by XSS or other attacks. So **be warned**, and encourage users to use [MetaMask](https://metamask.io/) with the SEA plugins! This will keep passwords and keys in the browser, not in the app.
+Yes, if you aren't careful, your user's password (or worse, their private keys) could be stolen by XSS or other attacks. So **be warned**, and encourage users to use a browser extension like [Party](http://party.lol/) with SEA support! This will keep passwords and keys in the browser, not in the app. To learn more about how we're working with browsers to improve beyond this, check out this article on [Secure Render](https://hackernoon.com/secure-rendering-a-new-browser-standard-for-user-privacy-dv783b9h).
 
 ::: {nextstepcompare: 'start'} :::
 ```
@@ -299,15 +299,15 @@ For sake of simplicity, let's "deploy" it by copying it to CodePen using the "Ed
 
 Then, try logging into both *this* preview and the CodePen preview with `testing` as a username and `testing123` as the password. **Leave a review of this tutorial as an item in the todo list**! And you should see both dApps load and sync people's comments!
 
-If something is no longer working, it means somebody probably trashed the account (please do not do that) and it may be impossible to log into it (check for errors in the console). If you notice this happening, **please [tell us on the chatroom](https://gitter.im/amark/gun)** so we can fix it.
+If something is no longer working, it means somebody probably trashed the account (please do not do that) and it may be impossible to log into it (check for errors in the console). If you notice this happening, **please [tell us on the chatroom](http://chat.gun.eco)** so we can fix it.
 
-Now **you** can use this as a template to build the dApp of your dreams! Or check out [D.Tube](http://D.Tube) and [notabug.io](http://notabug.io), P2P alternatives to YouTube and Reddit, both built with GUN. Definitely say hi on the chatroom and let us know about what you are building!
+Now **you** can use this as a template to build the dApp of your dreams! Or check out [Iris](http://iris.to) and [notabug.io](http://notabug.io), P2P alternatives to Instagram and Reddit (beware what you click!), both built with GUN. Definitely say hi on the chatroom and let us know about what you are building!
 
  ~ The End!
 
 ### But wait, what if I want items private, have permissions, or have an ACL?
 
-Yupe, that is possible too! We'll be adding a [`user`](./User) method for it, but for now you'll need to use [SEA](./SEA) directly. Here is a [video demo](https://youtu.be/ZiELAFqNSLQ) of it working in action, 1:1 or even in [groups](https://gun.eco/explainers/data/private.html)!
+Yupe, that is possible too! We'll be adding a [`user`](./User) method for it, but for now you'll need to use [SEA](./SEA) directly. Here is a [video demo](https://youtu.be/ZiELAFqNSLQ) of it working in action, 1:1 or even in [groups](https://gun.eco/docs/Cartoon-Cryptography#privacy)!
 
 ### How can I search for other users or find things?
 
