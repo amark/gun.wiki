@@ -8,6 +8,6 @@ First, you must install [**`Chokidar`**](https://www.npmjs.com/package/chokidar)
 const hub = require('gun/lib/hub'); // Classic 
 // or
 import hub from ‘gun/lib/hub’; // ES6’s way
-
+// then
 hub.watch(/* The path you want to watch. */)
 ```
