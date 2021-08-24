@@ -11,3 +11,13 @@ import hub from ‘gun/lib/hub’; // ES6’s way
 // then
 hub.watch(/* The path you want to watch. */)
 ```
+
+## Options
+`what` ([String](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/String)) - Which directory `hub` should watch. \
+`options` ([Object](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object)) - Change the behavior of hub.
+```js
+// Available options
+{
+   msg: true // or false | disable or enable update messages
+}
+```
