@@ -26,9 +26,7 @@ Let's start with some basic HTML, to create a multi-user public todo app:
 
     <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
     <script>
-      $('#up').on('click', e=> e.preventDefault());
-      $('#sign').on('submit', e => e.preventDefault());
-      $('#said').on('submit', e => e.preventDefault());
+      $('input').each(e => e.preventDefault());
     </script>
 
 ::: {endblock: '1'} :::
