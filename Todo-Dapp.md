@@ -99,7 +99,7 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/docs/Cartoon-C
 The first thing we want to do is initialize GUN and connect to other peers in a network. To start, let's connect to 2 peers, one in your local network (which we will show you how to setup later), and one in a public network. Add this line to the app, replacing the comment:
 
 ```javascript
-    var gun = Gun({ peers: ['http://localhost:8765/gun', 'https://gun-manhattan.herokuapp.com/gun'] });
+    var gun = Gun({ peers: ['https://gun-manhattan.herokuapp.com/gun'] });
 ```
 
 ### Aren't those servers? I thought GUN was P2P!
