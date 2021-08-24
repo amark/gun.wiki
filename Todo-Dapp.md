@@ -138,7 +138,7 @@ In node, RAD will by default dump to disk with `fs`, but plugins for AWS S3 and 
 ```
 ::: {startblock: '5'} :::
 ::: {insertblock: '3'} :::
-    var gun = Gun(['http://localhost:8765/gun', 'https://gun-manhattan.herokuapp.com/gun']);
+    var gun = Gun({peers:['https://gun-manhattan.herokuapp.com/gun']});
 ::: {endblock: '5'} :::
 ::: {insertblock: '4'} :::
 ```
