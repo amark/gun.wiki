@@ -11,7 +11,7 @@ Let's create a simple Hello World app in 1 small file that will contain both our
     <form><input><button>Submit</button></form>
 
     <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
     <script>
       var gun = Gun()
 
@@ -37,7 +37,7 @@ Now refresh the whole page. After the refresh your name will still be there as G
 
 ### What's going on?
 
-First we load GUN with `<script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>` and initialize it with `var gun = Gun()`.
+First we load GUN with `<script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>` and initialize it with `var gun = Gun()`.
 
 Then each time the user submits a new name `$('form').on` we update the GUN node with an object `{ name: input.val() }` that we `put` on the key `'hello'` with `gun.get('hello').put(...)`.
 
