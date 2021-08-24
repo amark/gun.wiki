@@ -21,3 +21,23 @@ hub.watch(/* The path you want to watch. */)
    msg: true // or false | disable or enable update messages
 }
 ```
+
+## Example
+Given this directory : 
+```
+.
+└── directory/
+    ├── index.html
+    └── folder/
+        └── whatever.css
+```
+```js
+// Basic usage.
+const hub = require(‘gun/lib/hub’); // OR import hub from ‘gun/lib/hub’;
+
+hub.watch(‘./directory’);
+gun.get(‘hub’).on(data => {
+    console.log(data[‘/directory/index.html’]) // Get the content of index.html
+    console.log(data[‘/directory/folder/whatever.css’]) // Get the content of whatever.css
+})
+```
