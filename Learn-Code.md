@@ -73,7 +73,7 @@ Insert the following as new lines between `<ul></ul>` and `</body>` in the edito
 
 ```html
     <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
     <script>
       $("h1").text("Good job! You'll replace this line in the next step!");
     </script>
@@ -97,7 +97,7 @@ This is why we call it code! We use a bunch of strange symbols to tell the compu
 ::: {startblock: '5'} :::
 ::: {insertblock: '4'} :::
     <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
     <script>
 ::: {endblock: '5'} :::
 ::: {startblock: '6'} :::
