@@ -44,8 +44,8 @@ First, we need to include [GUN](https://gun.eco/), [SEA](https://gun.eco/docs/SE
 
 ```html
     <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/sea.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/sea.js"></script>
     <!-- script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script -->
     <script>
     // dApp code will go here!
@@ -73,8 +73,8 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/docs/Cartoon-C
 ::: {startblock: '3'} :::
 ::: {insertblock: '1'} :::
     <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun/sea.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/sea.js"></script>
     <!-- script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script -->
     <script>
 ::: {endblock: '3'} :::
