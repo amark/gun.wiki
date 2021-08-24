@@ -24,6 +24,21 @@ Let's start with some basic HTML, to create a multi-user public todo app:
         <input id="speak" type="submit" value="speak">
     </form>
 
+    <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
+    <script>
+      $('#up').on('click', function(e){
+        e.preventDefault();
+      });
+
+      $('#sign').on('submit', function(e){
+        e.preventDefault();
+      });
+
+      $('#said').on('submit', function(e){
+        e.preventDefault();
+      });
+    </script>
+
 ::: {endblock: '1'} :::
 ::: {startblock: '2'} :::
   </body>
