@@ -24,13 +24,6 @@ Let's start with some basic HTML, to create a multi-user public todo app:
         <input id="speak" type="submit" value="speak">
     </form>
 
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/examples/jquery.js"></script>
-    <script>
-       $('#up').on('click', e => e.preventDefault());
-       $('#sign').on('submit', e => e.preventDefault());
-       $('#said').on('submit', e => e.preventDefault());
-    </script>
-
 ::: {endblock: '1'} :::
 ::: {startblock: '2'} :::
   </body>
@@ -43,9 +36,9 @@ Let's start with some basic HTML, to create a multi-user public todo app:
 First, we need to include [GUN](https://gun.eco/), [SEA](https://gun.eco/docs/SEA), and the WebRTC adapter (disabled due to a bug) right above the closing `</body>` tag! (Plus some jQuery, but you could use React/Vue/etc.)
 
 ```html
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/examples/jquery.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/sea.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun/sea.js"></script>
     <!-- script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script -->
     <script>
     // dApp code will go here!
@@ -72,9 +65,9 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/docs/Cartoon-C
 ```
 ::: {startblock: '3'} :::
 ::: {insertblock: '1'} :::
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/examples/jquery.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/sea.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun/sea.js"></script>
     <!-- script src="https://cdn.jsdelivr.net/npm/gun/lib/webrtc.js"></script -->
     <script>
 ::: {endblock: '3'} :::
@@ -99,7 +92,7 @@ GUN is a graph database. SEA is a [cryptographic](https://gun.eco/docs/Cartoon-C
 The first thing we want to do is initialize GUN and connect to other peers in a network. To start, let's connect to 2 peers, one in your local network (which we will show you how to setup later), and one in a public network. Add this line to the app, replacing the comment:
 
 ```javascript
-    var gun = Gun({ peers: ['https://gun-manhattan.herokuapp.com/gun'] });
+    var gun = Gun(['http://localhost:8765/gun', 'https://gun-manhattan.herokuapp.com/gun']);
 ```
 
 ### Aren't those servers? I thought GUN was P2P!
@@ -138,7 +131,7 @@ In node, RAD will by default dump to disk with `fs`, but plugins for AWS S3 and 
 ```
 ::: {startblock: '5'} :::
 ::: {insertblock: '3'} :::
-    var gun = Gun({peers:['https://gun-manhattan.herokuapp.com/gun']});
+    var gun = Gun(['http://localhost:8765/gun', 'https://gun-manhattan.herokuapp.com/gun']);
 ::: {endblock: '5'} :::
 ::: {insertblock: '4'} :::
 ```
