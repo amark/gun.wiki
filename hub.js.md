@@ -18,8 +18,24 @@ hub.watch(/* The path you want to watch. */)
 ```js
 // Available options
 {
-   msg: true // or false | disable or enable update messages
+   msg: true // or false | disable or enable update messages,
+   hubignore: false // or true | Activate the .hubignore feature
 }
+```
+
+## The **`.hubignore`** file
+### *It'd be really dangerous if you upload all your files on the DB !*
+The purpose of the `.hubignore` is to give you the possibility to choose what files are watched by hub & sent to Gun ! It works exactly as the `.gitignore` file. It must be in the **root of the folder** you're watching.
+```
+# Very important API KEY !
+/whatever/api-key.txt 
+```
+```
+.
+├── index.html
+├── .hubignore
+└── whatever/
+    └── api-key.txt
 ```
 
 ## Example
