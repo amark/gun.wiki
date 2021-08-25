@@ -44,8 +44,10 @@ Given this directory :
 .
 └── directory/
     ├── index.html
-    └── folder/
-        └── whatever.css
+    ├── .hubignore
+    └── whatever/
+        ├── style.css
+        └── api-key.txt
 ```
 ```js
 // Basic usage.
@@ -56,4 +58,8 @@ gun.get(‘hub’).on(data => {
     console.log(data[‘/directory/index.html’]) // Get the content of index.html
     console.log(data[‘/directory/folder/whatever.css’]) // Get the content of whatever.css
 })
+```
+```
+# .hubignore
+/whatever/api-key.txt # Won't be uploaded !
 ```
