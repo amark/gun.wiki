@@ -61,7 +61,7 @@ var gun = Gun(options)
 
  - passing a URL `string` creates the above local datastore that also tries to sync with the URL.
 
-   - or you can pass in an `array` of URLs to sync with multiple peers within the options object. For example: {peers: ['http://localhost:8765/gun', 'http://gun-manhattan.herokuapp.com/gun']}. An array alone is not valid.
+   - or you can pass in an `array` of URLs to sync with multiple peers within the options object. For example: `{peers: ['http://localhost:8765/gun', 'http://gun-manhattan.herokuapp.com/gun']}`. An array alone is not valid.
 
  - the previous options are actually aggregated into an `object`, which you can pass in yourself.
 
