@@ -66,6 +66,8 @@
   - Project progress videos - [@ovgrid](https://odysee.com/@ovgrid:d)
 - [dKanban](https://github.com/estebanrfp/dKanban) [demo](https://dkanban.com/)
   - Distributed Real-time Kanban board that stores data in Gun. ~ By [estebanrfp](https://github.com/estebanrfp)
+- [gun-voting](https://github.com/estebanrfp/gun-voting) [demo](https://gun-voting.netlify.app/)
+  - Real-time distributed voting system embeddable in an iframe using Gun, Now chronological method, test it and share a voting link!. ~ By [estebanrfp](https://github.com/estebanrfp)
 - [TheSource.fm](https://gitlab.com/the-resistance/thesource.fm) [demo](https://thesource.fm/)
   - The artificial intelligence that tuned the universe. ~ By [The Resistance Foundation](https://resistanceresearch.org/)
 - [Ixnay](https://github.com/ixnay-main/ixnay) [demo](https://www.ixnayrepos.com/)
