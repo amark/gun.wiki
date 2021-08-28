@@ -1,0 +1,1 @@
+<iframe width="100%" height="100%" src="https://gun-voting.netlify.app/" title="Voting" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
