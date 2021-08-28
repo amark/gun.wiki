@@ -1,1 +1,3 @@
+Real-time distributed voting system embeddable in an iframe using Gun, Now chronological method, test it and share a voting link https://gun-voting.netlify.app/
+
 <iframe width="100%" height="100%" src="https://gun-voting.netlify.app/?id=ptlt2sri8" title="Voting" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
