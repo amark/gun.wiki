@@ -1,6 +1,11 @@
-# Want to use GUN with Svelte?
+# Guide
 
-Here is a quick example of how gorgeous a GUN + Svelte integration can be:
+[Build a Svelte chat app in a few minutes] with popular YouTube developer evangelist [@fireship_dev](https://twitter.com/fireship_dev)!
+
+# Community
+Here are some community contributed libraries for combining GUN and Svelte:
+
+This [Svelte example](https://svelte.dev/repl/3c87b6cae4da4382b02d85c961490719?version=3.22.3) shows how gorgeous the 2 can be integrated.
 
 ```html
 <script>
