@@ -4,12 +4,12 @@ This guide assumes the use of a Raspberry Pi running Raspbian, but should be ada
 
 ## Setup
 
-As the `pi` user, here is a simple manual example installation of the **Manhattan** branch:
+As the `pi` user, here is a simple manual example installation:
 
 ```
 mkdir -vp ~pi/gun-peer
 cd ~pi/gun-peer
-npm install "https://github.com/amark/gun.git#manhattan" --save
+npm install "https://github.com/amark/gun.git" --save
 cd node_modules/gun
 npm start
 ```
