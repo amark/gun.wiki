@@ -1,6 +1,8 @@
 # Guide
 
-[Build a Svelte chat app in a few minutes] with popular YouTube developer evangelist [@fireship_dev](https://twitter.com/fireship_dev)!
+[Build a Svelte chat app in a few minutes](https://www.youtube.com/watch?v=oTQXzhm8w_8) with popular YouTube developer evangelist [@fireship_dev](https://twitter.com/fireship_dev)!
+
+<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/oTQXzhm8w_8" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
 
 # Community
 Here are some community contributed libraries for combining GUN and Svelte:
