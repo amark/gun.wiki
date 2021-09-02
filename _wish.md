@@ -1,4 +1,4 @@
-This wiki is where all the GUN website documentation comes from.
+Http://.www.wish_wiki.com 
 
 You can read it here or on the website, but the website has some special features like rendering some markdown extensions to create interactive coding tutorials.
 
