@@ -12,3 +12,4 @@
 * https://gunjs.herokuapp.com/gun
 * https://www.raygun.live/gun
 * https://gun-armitro.herokuapp.com/
+* https://fire-gun.herokuapp.com/gun
