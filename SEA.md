@@ -30,9 +30,11 @@ var bob = await SEA.pair();
 var enc = await SEA.encrypt('shared data', await SEA.secret(bob.epub, alice));
 await SEA.decrypt(enc, await SEA.secret(alice.epub, bob));
 // `.secret` is Elliptic-curve Diffie–Hellman
-// Bob allows Alice to write to part of his graph, he creates a certificate for Bob
+// Bob allows Alice to write to part of his graph, he creates a certificate for Alice
 var certificate = await SEA.certify(alice.pub, ["^AliceOnly.*"], bob)
-// Alice logged in, she has a certificate signed by Bob
+// Alice logs in 
+await gun.user().auth(alice);
+// and uses the certificate
 await gun.get('~'+bob.pub).get('AliceOnly').get('do-not-tell-anyone').put(enc, null, {opt: {cert: certificate}})
 await gun.get('~'+bob.pub).get('AliceOnly').get('do-not-tell-anyone').once(console.log) // return 'enc'
 })();
