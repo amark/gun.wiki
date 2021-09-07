@@ -33,6 +33,7 @@ await SEA.decrypt(enc, await SEA.secret(alice.epub, bob));
 // Bob allows Alice to write to part of his graph, he creates a certificate for Alice
 var certificate = await SEA.certify(alice.pub, ["^AliceOnly.*"], bob)
 // Alice logs in 
+const gun = Gun();
 await gun.user().auth(alice);
 // and uses the certificate
 await gun.get('~'+bob.pub).get('AliceOnly').get('do-not-tell-anyone').put(enc, null, {opt: {cert: certificate}})
