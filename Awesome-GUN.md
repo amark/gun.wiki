@@ -218,11 +218,21 @@ Example of how to get started with Next.js and GUN!
  - [GunStore.io](https://github.com/lmangani/gunstore.io) 
 Storing data in Gun DB by sending simple HTTP requests & custom URLs
 
+- [postMessage](https://github.com/MayGame/maygame.github.io/blob/mistress/gun_kata.html)
+postMessage API integration for iframes. [inner](https://github.com/MayGame/maygame.github.io/blob/mistress/frames/kata_inner.html)
+
+## React
+
 - [gundb-react-todolist](https://github.com/treinberger/gundb-react-todolist)
 Simple todo-list using gun and react-gun
 
-- [postMessage](https://github.com/MayGame/maygame.github.io/blob/mistress/gun_kata.html)
-postMessage API integration for iframes. [inner](https://github.com/MayGame/maygame.github.io/blob/mistress/frames/kata_inner.html)
+- [react minimalist example with hooks](https://codesandbox.io/s/react-playground-forked-dceh9)
+Minimalist example on how use gun with basic React hooks such as `useState` and `useEffect` and functional components:
+    * subscribe to stream after mounting with `useEffect` hook
+    * unsubscribe from stream when unmounting component
+    * create an item in a node
+    * list all items from that node
+    * delete item from node
 
 ## Deployment
 
