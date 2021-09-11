@@ -221,6 +221,9 @@ Storing data in Gun DB by sending simple HTTP requests & custom URLs
 - [postMessage](https://github.com/MayGame/maygame.github.io/blob/mistress/gun_kata.html)
 postMessage API integration for iframes. [inner](https://github.com/MayGame/maygame.github.io/blob/mistress/frames/kata_inner.html)
 
+- [Gun Voice Recording](https://gist.github.com/connor-davis/21bca918ac09488e5599f1446d4caefc)
+Simple audio recording using MediaRecorder with Gun.
+
 ## React
 
 - [gundb-react-todolist](https://github.com/treinberger/gundb-react-todolist)
