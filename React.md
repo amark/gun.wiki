@@ -11,14 +11,6 @@ Check out the [Sample React App](https://github.com/Manuel-777/react-gun-example
 <details>
   <summary>Old gun-react example</summary>
 
-<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/Rc2sIPDrX_k" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
-
-## Community
-
-Here are some community contributed libraries for combining GUN and React:
-
-This [React library](https://github.com/allindeveloper/gun-react) exposes all the Gun functionalities.
-
 ```
 npm install --save gun-react
 ```
