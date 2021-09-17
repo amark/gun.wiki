@@ -135,7 +135,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
     3. [GunUser](https://github.com/diatche/gun-util#GunUser): Promises and safety checks for authentication.
 - [griffin](https://github.com/GiraffeKey/griffin)
   - A decentralized document-oriented database. Built with Gun and implements an API and query language similar to MongoDB.
-- [Lone Wolf Protocol](https://github.com/connor-davis/lonewolf-protocol) A decentralized messaging protocol built with Gun.
+- [Lone Wolf Protocol](https://github.com/connor-davis/lonewolf-protocol)
+ - A decentralized messaging protocol built with Gun.
 
 
 ## Framework Integrations
