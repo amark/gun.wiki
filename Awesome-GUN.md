@@ -136,7 +136,7 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
 - [griffin](https://github.com/GiraffeKey/griffin)
   - A decentralized document-oriented database. Built with Gun and implements an API and query language similar to MongoDB.
 - [Lone Wolf Protocol](https://github.com/connor-davis/lonewolf-protocol)
- - A decentralized messaging protocol built with Gun.
+  - A decentralized messaging protocol built with Gun.
 
 
 ## Framework Integrations
