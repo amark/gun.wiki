@@ -11,5 +11,6 @@
 * https://gun-eu.herokuapp.com/gun
 * https://gunjs.herokuapp.com/gun
 * https://www.raygun.live/gun
+*  https://myriad-gundb-relay-peer.herokuapp.com/gun
 * https://gun-armitro.herokuapp.com/
 * https://fire-gun.herokuapp.com/gun
