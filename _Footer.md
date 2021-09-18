@@ -1,1 +1,0 @@
-Just a note: I am not the best at Solid-JS nor React, but this code works for me, you may have better ways of handling the data but this is the best I have in my experience right now, feel free to fix things etc.
