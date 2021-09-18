@@ -1,0 +1,3 @@
+Please move the [Conflict Resolution with Guns](./Conflict-Resolution-with-Guns) page here and redirect that old page to here.
+
+"CRDT" is an industry/academic jargon for "Conflict-free Replicated Data Types" or "Commutative Replicated Data Types". They are generally how you mix and merge data without a centralized server. CRDTs work by using a set of mathematical rules that guarantee deterministic output. GUN uses a very unique CRDT called "HAM".
