@@ -6,11 +6,11 @@ The best way to think about GUN is synchronizing [video game state](https://twit
 
 <div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/1ASrmQ-CwX4" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
 
-But it is also important to note that the data will stay there on refresh, even if you're offline! Lastly, remember that `.put({x: 0.09})` *[merges](./CRDT)* with the existing data. **This is the basics of GUN**. [Jump to](./Hello-World) a complete Hello World example in 9 lines - tho we recommend you read the rest of this page first.
+But it is also important to note that the data will stay there on refresh, even if you're offline! Lastly, remember that `.put({x: 0.09})` *[merges](./CRDT)* with the existing data. **This is the basics of GUN**. [Jump to](./Hello-World) a complete Hello World example in 9 lines or (we recommend) you read the rest of this page first.
 
 ## Data
 
-GUN supports more than just key/value pairs though, it is a graph database that can store [SQL-like tables, JSON-like documents](./Graphs), files and livestreaming video, plus relational and hypergraph data!
+GUN supports more than just key/value pairs, it is a graph database that can store [SQL-like tables, JSON-like documents](./Graphs), files and livestreaming video, plus relational and hypergraph data!
 
 Beware! Anyone can edit the data by default - to fix this, we have to use the [User](./User) system. GUN is a universal graph which has 3 logical "spaces" protected by [SEA](./SEA):
 
@@ -24,7 +24,7 @@ Beware! Anyone can edit the data by default - to fix this, we have to use the [U
 Data can be in graphs that link across different spaces. So don't assume data is only in one space! For instance, user data can point to public data which can be edited by anyone, just not the link itself. Likewise, public data could link to frozen or user data, but anyone could edit the link itself. One very **powerful combination** is frozen links to user data, nobody can edit the link but the data itself can be updated by the owner.
 
 ```javascript
-gun.get('#users').map().get('country').on(data => console.log(country))
+gun.get('#users').map().get('country').on(data => console.log(data))
 ```
 
 Pretend that `#users` is a frozen list where each item links to a user profile. Rather than a user saving `{name: "Alice", country: "USA"}` to their profile, they could instead link to the public wiki about their country. Now our query will get the the country data of each user, like `{name: "United States of America", code: "USA", population: 300,000,000}` as it is updated in realtime.
