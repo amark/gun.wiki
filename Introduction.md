@@ -8,6 +8,8 @@ The best way to think about GUN is synchronizing [video game state](https://twit
 
 But it is also important to note that the data will stay there on refresh, even if you're offline! Lastly, remember that `.put({x: 0.09})` *[merges](./CRDT)* with the existing data. **This is the basics of GUN**. [Jump to](./Hello-World) a complete Hello World example in 9 lines - tho we recommend you read the rest of this page first.
 
+## Data
+
 GUN supports more than just key/value pairs though, it is a graph database that can store [SQL-like tables, JSON-like documents](./Graphs), files and livestreaming video, plus relational and hypergraph data!
 
 Beware! Anyone can edit the data by default - to fix this, we have to use the [User](./User) system. GUN is a universal graph which has 3 logical "spaces" protected by [SEA](./SEA):
@@ -28,6 +30,8 @@ gun.get('#users').map().get('country').on(data => console.log(country))
 Pretend that `#users` is a frozen list where each item links to a user profile. Rather than a user saving `{name: "Alice", country: "USA"}` to their profile, they could instead link to the public wiki about their country. Now our query will get the the country data of each user, like `{name: "United States of America", code: "USA", population: 300,000,000}` as it is updated in realtime.
 
 Before going further, it is important you understand how GUN uses cryptography to secure data, *not* backend servers. Check out our [1min animated cartoon explainers](./Cartoon-Cryptography) to help you build apps with better security. Next let's cover the "no backend" idea:
+
+## Peers
 
 <div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/oTQXzhm8w_8" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
 
