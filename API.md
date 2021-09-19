@@ -920,7 +920,7 @@ A gun chain is **not** already a promise, you must call `then()` to make it a pr
 
 ## <a name="bye"></a> gun.bye()
 
-> Warning: Not included by default! You must include it yourself via `require('gun/lib/bye.js')` or `<script src="https://cdn.jsdelivr.net/npm/gun/lib/bye.js"></script>`!
+> Warning: **Consider this deprecated, or at least no longer supported**! You must include it yourself via `require('gun/lib/bye.js')` or `<script src="https://cdn.jsdelivr.net/npm/gun/lib/bye.js"></script>`!
 
 `bye` lets you change data after that browser peer disconnects. This is useful for games and status messages, that if a player leaves you can remove them from the game or set a user's status to "away".
 
