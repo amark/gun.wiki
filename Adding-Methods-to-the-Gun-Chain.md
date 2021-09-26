@@ -18,7 +18,7 @@ new Gun().get('data').yourExtension()...
 
 Returning `this` at the end of your function ensures that other methods can be chained after your extension.
 
-You can access gun data from inside of your extension buy harnessing the `this` value. It is a reference to your gun context, as well as all of it's core (or extended) functionality. You can read, write and change gun using `this`. Here's what that looks like in practice:
+You can access gun data from inside of your extension by harnessing the `this` value. It is a reference to your gun context, as well as all of it's core (or extended) functionality. You can read, write and change gun using `this`. Here's what that looks like in practice:
 
 ```javascript
 Gun.chain.log = function () {
