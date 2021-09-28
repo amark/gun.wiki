@@ -1,6 +1,6 @@
 * http://gun-matrix.herokuapp.com/gun
-* https://gun-ams1.maddiex.wtf:443/gun
-* https://gun-sjc1.maddiex.wtf:443/gun
+* https://gun-ams1.maddiex.wtf:443/gun | `0.2020.1235`
+* https://gun-sjc1.maddiex.wtf:443/gun | `0.2020.1235`
 * https://shockblox-gun-server.herokuapp.com/gun
 * https://mg-gun-manhattan.herokuapp.com/gun
 * https://gunmeetingserver.herokuapp.com/gun
