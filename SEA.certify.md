@@ -30,6 +30,8 @@ SEA.certify(who, policy, authority, cb, opt)
 
 While it may be easy to set a list of pubs in one certificate, keep in mind that the certificate is added to any record being put with it. So long lists of certificants may have a significant impact on the size of the database. The more precise are the certificates – the more secure is the system.
 
+Certificates work **only** for authenticated users, which means each time you see 'everyone/anyone' in that section it means 'who' was previously gun.user().auth(...)
+
 ## Policy
 
 **policy** - The rules of the Certificate. Policy may be set in a couple of ways:
