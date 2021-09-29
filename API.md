@@ -290,8 +290,8 @@ gun.get(key, function(ack){
 
 Retrieving a key
 ```javascript
-// retrieve all available users
-gun.get('users').map().on(ui.show.users)
+// retrieve all available documents
+gun.get('documents').map().on(ui.show.documents)
 ```
 
 Using the callback
