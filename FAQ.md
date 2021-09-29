@@ -170,6 +170,7 @@ If you want an example of how to implement ACL, check out this short demo video:
 [https://youtu.be/ZiELAFqNSLQ](https://youtu.be/ZiELAFqNSLQ)
 And peek at this ~150 lines of HTML/CSS/JS that implements it:
 [https://gist.github.com/amark/44b8110a3c848917d6c738f9c3a36e24](https://gist.github.com/amark/44b8110a3c848917d6c738f9c3a36e24)
+That code may contain deprecated methods like user.pair() or user.grant(). Check your gun's version before copy&paste code from the example to your project.
 
 To restrict a group of data: (decentralized method)
 
