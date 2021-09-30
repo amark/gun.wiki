@@ -276,7 +276,7 @@ console.log(await SEA.decrypt(msg, pair)); // true
 ## decrypt
 
 ```javascript
-data = await SEA.encrypt(message, pair)
+data = await SEA.decrypt(message, pair)
 ```
 
 Read the secret data, if and only if you are allowed to.
