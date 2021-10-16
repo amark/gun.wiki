@@ -1,52 +1,40 @@
-Let's create a simple Hello World app in 1 small file that will contain both our HTML and JS code:
+Let's create a simple Hello World app in 9 lines of HTML and JS code:
 
-> This editor has a live preview. You can change the code and see the result right away.
+> If you do not know how to code JS/HTML yet, check out the [beginner's guide](./Learn-Code).
+
+> This editor has a live preview. Changes you make will update instantly.
 
 ```html
 ::: {codepen: 'link', tab1: 'codemirror'} :::
-<html>
-  <body>
-    <h1>Hello</h1>
-    <p>What is your name?</p>
-    <form><input><button>Submit</button></form>
-
-    <script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>
-    <script>
-      var gun = Gun()
-
-      $('form').on('submit', function (event) {
-        event.preventDefault()
-        var input = $('form').find('input')
-        gun.get('hello').put({ name: input.val() });
-        input.val('')
-      })
-
-      gun.get('hello').on(function(data, key) {
-        var h1 = $('h1')
-        h1.text('Hello ' + data.name)
-      })
-    </script>
-  </body>
-</html>
+<!DOCTYPE html>
+<style>html, body, textarea { width: 100%; height: 100%; padding: 0; margin: 0; }</style>
+<textarea id="paste" placeholder="paste here!"></textarea>
+<script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script><script>
+  gun = Gun(['http://localhost:8765/gun', 'https://gun-manhattan.herokuapp.com/gun']);
+  copy = gun.get('test').get('paste');
+  paste.oninput = () => { copy.put(paste.value) };
+  copy.on((data) => { paste.value = data });
+</script>
 ```
 
-Try it out by entering your name above. The hello message will show your name.
+Try typing in your name, or saying "Hello World!". This app will copy&paste any text between computers. For reals! Try opening this page up in another tab or refreshing the page. In 9 lines of code we just built a global copy&paste app! How cool is that?
 
-Now refresh the whole page. After the refresh your name will still be there as GUN will load it for you.
+### How?
 
-### What's going on?
+First we setup a small amount of HTML to make a full size text area for users to type into. Then we load GUN and connect to our local relay or some other peers. All peers, even your browser, help other peers find data and each other. This keeps things decentralized.
 
-First we load GUN with `<script src="https://cdn.jsdelivr.net/npm/gun@0.2020.1233/gun.js"></script>` and initialize it with `var gun = Gun()`.
+Next we ask `gun` to [`get`](./API#get) some data. This could be anything, like "Mark's age", or the `paste` record on the `test` table. We can keep [chaining](./Chain) these queries together to traverse any graph of data.
 
-Then each time the user submits a new name `$('form').on` we update the GUN node with an object `{ name: input.val() }` that we `put` on the key `'hello'` with `gun.get('hello').put(...)`.
+ > `copy` is a chain *reference* to the data, it is not the value of the data yet.
 
-Finally, by using `gun.get('hello').on(...)` we get realtime updates each time the `'hello'` node changes, so we can display it in the `h1`.
+Before we can read any data, we first must write to it on the reference. So we add an `oninput` callback listener to the HTML `paste` id. This fires with events any time the user inputs or changes a value. Now all we have to do is call [`put`](./API#put) to save data on that chain reference. GUN will now synchronize it to other peers online.
 
-Notice that when we refresh the page `gun.get('hello').on(...)` is called automatically because GUN knows there is data already existing on the `'hello'` node.
+Finally, we want to listen to realtime updates [`on`](./API#on) the chain reference. Just like how we added a listener to the HTML, we can also add a listener to GUN. It gets called with `data` which is the raw actual value we want, and we then update the `paste` textarea with that value.
+
+Whenever we refresh the page, `.on(` will also get and merge the latest cached data.
 
 ### Next up?
 
- - Figure out how to best use this documentation system in [the next step](Next-Steps).
- - Watch the 2 minute [Crash Course](Crash-Course)?.
+ - Figure out how to quickly find answers to your questions in [the next step](Next-Steps).
+ - Watch the 2 minute [Crash Course](Crash-Course)?
  - Hands-on learn answers to all your questions in [THE INTERACTIVE TUTORIAL](Todo-Dapp)!
