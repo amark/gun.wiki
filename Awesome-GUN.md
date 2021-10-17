@@ -240,6 +240,9 @@ Minimalist example on how use gun with basic React hooks such as `useState` and 
     * list all items from that node
     * delete item from node
 
+- [react text search by indexed text](https://codesandbox.io/s/react-playground-forked-631nt)
+Example on how to save a list of items in Gun, index them by name (or whatever prop you need) and perform a very efficient search.
+
 ## Deployment
 
  - [arsenal-dock](https://github.com/sjones6/arsenal-dock)
