@@ -35,7 +35,62 @@ Before we show you the [magic](#magic), let's go over a more verbose integration
 
 Svelte has an [approach to reactivity](https://svelte.dev/blog/svelte-3-rethinking-reactivity) that couples very well with GUN, since you are able to use gun directly as a store within Svelte components. As a result, you can easily bind GUN data to Svelte in a way that feels like vanilla JavaScript, and is similar to the vanilla examples used in most of GUNs documentation.
 
-Check out the examples below or try your hand in at a simple [todos example with the Svelte REPL](https://svelte.dev/repl/634ff063c3424bb9a203bd38cbaa2d73?version=3.16.4):
+Check out the examples below or try your hand in at a simple [todos example with the Svelte REPL](https://svelte.dev/repl/634ff063c3424bb9a203bd38cbaa2d73?version=3.16.4).
+
+## A note on SvelteKit
+
+While the examples and snippets listed here work for a Svelte setup, you will find some errors when trying them out on SvelteKit, such as this one:
+```
+window is not defined
+ReferenceError: window is not defined
+```
+
+This is because of the [SSR](https://kit.svelte.dev/docs#appendix-ssr) provided by SvelteKit, where the CLI will try to initialize Gun server-side instead of client-side. To disable it, you will have to force Gun scripts to render client-side, which is super easy to do!
+
+For that, you have two options, in no particular order:
+
+### Method A
+
+Instead of doing:
+```html
+// App.svelte
+<script>
+    import Gun from "gun/gun"
+    const gun = Gun()
+    ...
+</script>
+```
+
+You can do:
+```html
+<script>
+    import { onMount } from 'svelte'
+    import Gun from "gun/gun"
+
+    onMount(() => {
+        const gun = Gun()
+    })
+    ...
+</script>
+```
+
+This works because [onMount() runs only when mounting the component client-side](https://svelte.dev/docs#onMount), effectively bypassing SSR.
+
+### Method B
+
+Another approach, which is actually [suggested in the SvelteKit docs](https://kit.svelte.dev/docs#ssr-and-javascript-ssr), is to disable SSR for the current component. Just by exporting `ssr = false` you are good:
+```html
+// App.svelte
+<script context="module">
+    export const ssr = false;
+
+    import Gun from "gun/gun"
+    const gun = Gun()  // all good!
+    ...
+</script>
+```
+
+
 
 ## Using SEA
 
@@ -88,7 +143,7 @@ $: cats = Object.entries(store)
 {/each}
 ```
 
-Svelte will watch for updates to the `store` variable, and since we use the label `$` with the `cats` variable it will update the UI when both variables changes.
+Svelte will watch for updates to the `store` variable,### ### ## # ### ## #  and since we use the label `$` with the `cats` variable it will update the UI when both variables changes.
 
 This approach only works in compiled `.svelte` files, since Svelte wraps the variables with the `invalidate()` function which will tell the components to update once the variables change.
 
