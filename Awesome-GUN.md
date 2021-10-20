@@ -138,7 +138,7 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
 - [Lone Wolf Protocol](https://github.com/connor-davis/lonewolf-protocol)
   - A decentralized messaging protocol built with Gun.
 - [gun-fetch](https://github.com/resession/gun-fetch)
-  - Use Gun with fetch and a uri scheme. ~ By [resession]
+  - Use Gun with fetch and a uri scheme. ~ By [resession](https://github.com/resession)
 
 
 ## Framework Integrations
