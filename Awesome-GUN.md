@@ -245,6 +245,13 @@ Minimalist example on how use gun with basic React hooks such as `useState` and 
 - [react text search by indexed text](https://codesandbox.io/s/react-playground-forked-631nt)
 Example on how to save a list of items in Gun, index them by name (or whatever prop you need) and perform a very efficient search.
 
+- [gunDB + React + Express user auth](https://github.com/SuaYoo/gundb-react-express-auth-example) example with:
+    * sign up/sign in/change password
+    * update user's "public" profile
+    * multi-tab session syncing
+    * access control--only allow logged in users to update the app through an "app user"
+
+
 ## Deployment
 
  - [arsenal-dock](https://github.com/sjones6/arsenal-dock)
