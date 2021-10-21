@@ -249,7 +249,7 @@ Example on how to save a list of items in Gun, index them by name (or whatever p
     * sign up/sign in/change password
     * update user's "public" profile
     * multi-tab session syncing
-    * access control--only allow logged in users to update the app through an "app user"
+    * access control using JWT access tokens and SEA certificates
 
 
 ## Deployment
