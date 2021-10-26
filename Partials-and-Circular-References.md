@@ -35,15 +35,13 @@ Similarly, you might be familiar with doing something like:
 
 ```javascript
 var mark = {
-  name: "Mark Nadal",
-  gender: "male"
+  name: "Mark Nadal"
 };
-var amber = {
-  name: "Amber Nadal",
-  gender: "female",
-  husband: mark
+var cat = {
+  name: "Timber",
+  human: mark
 };
-mark.wife = amber;
+mark.pet = cat;
 ```
 
 And then somewhere down the road you attempt to `JSON.stringify(mark)` and you get some nasty circular reference error. This is also silly, if the algorithm is smart enough to catch infinite recursions then it is trivial to serialize it properly. GUN does this for you, using the power of graphs. It is nothing fancy, it is the same thing that the web does - two webpages can link to each other.
@@ -54,31 +52,27 @@ GUN makes this easy:
 
 ```javascript
 // create mark
-var mark = gun.get('user/marknadal')
-.put({
-  name: "Mark Nadal",
-  gender: "male"
+var mark = gun.get('marknadal').put({
+  name: "Mark Nadal"
 })
 
-// create amber
-var amber = gun.get('user/ambernadal')
-.put({
-  name: "Amber Nadal",
-  gender: "female",
+// create the cat
+var cat = gun.get('timber').put({
+  name: "Timber"
 })
 
-// link mark to amber
-amber.get('husband').put( mark )
+// link mark to the cat
+cat.get('human').put( mark )
 
 // link amber to mark
-mark.get('wife').put( amber )
+mark.get('pet').put( cat )
 ```
 
 This lets us do some crazy fun inception things like:
 
 ```javascript
-gun.get('user/marknadal').get('wife').get('husband').get('name').once( 
-  (name) => console.log( 'Marks wife husbands name is '+name)
+gun.get('marknadal').get('pet').get('human').get('name').once( 
+  (name) => console.log( "Mark's pet's human's name is "+name)
 )
 ```
 
