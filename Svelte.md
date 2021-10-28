@@ -302,8 +302,8 @@ $: todos = Object.entries(store).sort((a, b) => a[1].done)
 ```html
 <script>
 // ...
-const update = (key, value) => gun.get(key).get("done").put(value)
-const remove = key => gun.get(key).put(null)
+const update = (key, value) => gun.get("todos").get(key).get("done").put(value)
+const remove = key => gun.get("todos").get(key).put(null)
 </script>
 
 {#each todos as [key, todo]}
