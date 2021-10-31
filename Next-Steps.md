@@ -14,7 +14,7 @@ For people wanting to just get stuff done, you will want to start with:
 You may want to learn about GUN's engineering and decide whether it is a good fit for your company. We recommend you:
 
 1. Get a sense for our [CAP Theorem tradeoffs](CAP-Theorem).
-2. Review the [performance benchmarks](100000-ops-sec-in-IE6-on-2GB-Atom-CPU).
+2. Review the [performance benchmarks](Performance).
 3. See how the [graphs are structured](GUN%E2%80%99s-Data-Format-%28JSON%29).
 4. Understand how the [conflict resolution algorithm works](Conflict-Resolution-with-Guns).
 5. [Recreate GUN from scratch](Porting-GUN).
