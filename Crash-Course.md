@@ -1,6 +1,6 @@
 The 2 minute Crash Course!
 
-<iframe allowfullscreen="true" src="https://scrimba.com/cast/cW2Vsa.embed" style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe>
+<iframe allowfullscreen="true" src="https://scrimba.com/cast/cW2Vsa.embed" style="border: 0px; width: 100%; height: 100%;"></iframe>
 
 ### Next up?
 
