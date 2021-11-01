@@ -55,8 +55,8 @@ services:
     deploy:
       labels:
         traefik.enable: 'true'
-        traefik.http.routers.finwo-nl.entrypoints: websecure
-        traefik.http.routers.finwo-nl.rule: Host(`**DOMAIN**`,`**ANOTHER DOMAIN**`)
-        traefik.http.routers.finwo-nl.tls.certresolver: letsencryptresolver
-        traefik.http.services.finwo-nl.loadbalancer.server.port: '**CONTAINER LISTENING PORT**'
+        traefik.http.routers.example-com.entrypoints: websecure
+        traefik.http.routers.example-com.rule: Host(`**DOMAIN**`,`**ANOTHER DOMAIN**`)
+        traefik.http.routers.example-com.tls.certresolver: letsencryptresolver
+        traefik.http.services.example-com.loadbalancer.server.port: '**CONTAINER LISTENING PORT**'
 ```
