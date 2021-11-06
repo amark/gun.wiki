@@ -1,3 +1,11 @@
+Upcoming 2020 -> 2021 -> 2022 changes, notes to self:
+
+ - `gun.user()` to support multiple users
+ - `ack.ok = {shard}`
+ - RAD needs to truncate file names (they got too long with the pubkeys), this might break all storage (and I don't want to write yet another auto-migrator)
+ - Immutable links be auto de-stringified and chainable (I'm sad that this already doesn't work)
+ - `gun.js` include an AXE a/b test (regardless of whether you've included axe or not) unless you opt out `GUN.testAXE = false`
+
  # RAD
 
 Radisk is suppose to be the default storage adapter for GUN.
