@@ -28,6 +28,7 @@ const decryptedData = await SEA.decrypt(encryptedData, secret);
 # Multiple people encryption
 This example shows how to encrypt data that can be decrypted by multiple people, each of them having their own secret.
 
+```javascript
 /////////////////////////////////////////////////////////////////
   // Instead of logging in with actual users, we are 
   // going to generate SEA pairs which is basically the same thing
@@ -72,3 +73,4 @@ This example shows how to encrypt data that can be decrypted by multiple people,
   const decryptedMessageUser4 = await SEA.decrypt(encryptedMessage, decryptedEncryptionKeyUser4);
   
 })();
+```
