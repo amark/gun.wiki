@@ -1,6 +1,11 @@
 # Simple encryption - 1 to 1
 This an example of how you can share encrypted data between two people.
-
+Summary:
+* user1 generates a secret based on his private key and user2's pub key
+* user1 encrypts a plain text message using the secret
+* user2 generates the equivalent of the same secret using user2 private key and user1 pub key
+* user2 decrypts the encrypted message using the secret
+ 
 ```javascript
 ///////////////////////////////////
 // On my side - logged in as myself
