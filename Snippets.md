@@ -33,6 +33,14 @@ const decryptedData = await SEA.decrypt(encryptedData, secret);
 # Multiple people encryption
 This example shows how to encrypt data that can be decrypted by multiple people, each of them having their own secret.
 
+Summary:
+* user1 comes up with a plain text encryption key (it can be any text string)
+* user1 encrypts some sensitive data using the plain text encryption key
+* user1 wants to allow user2 to decrypt the data so he is generating a secret based on user1 private key and user2 pub key
+* user1 uses this secret to encrypt the encryption key and shares this secret with user2
+* user2 generates a secret with user2 private key and user1 pub key
+* user2 uses the secret to decrypt the encryption key which was shared with him by user1
+* user2 uses this decrypted encryption key to decrypt the sensitive data that he wanted
 ```javascript
 (async () => {
   
