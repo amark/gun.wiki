@@ -74,4 +74,5 @@ This example shows how to encrypt data that can be decrypted by multiple people,
   const decryptedMessageUser3 = await SEA.decrypt(encryptedMessage, decryptedEncryptionKeyUser3);
   const decryptedMessageUser4 = await SEA.decrypt(encryptedMessage, decryptedEncryptionKeyUser4);
   
-})();```
+})();
+```
