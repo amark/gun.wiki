@@ -1,5 +1,3 @@
-<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/kcRG8dw3VYY" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
-
 If you're trying to use GUN with [vite](https://vitejs.dev/) build tool, you can bump into a couple of issues. 
 
 First is the fact that vite pre-bundles the dependencies, so you can't import something from inside of them. That's exactly what we do when we `import SEA from 'gun/sea'` and all the `gun/lib`s too. So you need to add a list of included optimized dependencies to `vite.config.js` for vite to know that you'll need their insides.
@@ -59,3 +57,5 @@ export const gun = Gun({peers: ['https://your.gun.peer'], localStorage:false})
 ```
 
 And you're good to go! You can clone a [vite-gun-starter](https://github.com/davay42/vite-gun-starter) template to have an easy start. It also includes some very useful vite plugins pre-configured. If you manage to improve the setup - please send a PR to the repo.
+
+<div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/kcRG8dw3VYY" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
