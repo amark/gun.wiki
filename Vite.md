@@ -45,7 +45,7 @@ export default {
 
 Then you'll need to import gun and all the libs in your app.
 
-```
+```js
 import Gun from 'gun/gun'
 import SEA from 'gun/sea.js'
 import 'gun/lib/radix'
