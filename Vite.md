@@ -56,6 +56,6 @@ import 'gun/nts'
 export const gun = Gun({peers: ['https://your.gun.peer'], localStorage:false})
 ```
 
-And you're good to go! You can clone a [vite-gun-starter](https://github.com/davay42/vite-gun-starter) template to have an easy start. It also includes some very useful vite plugins pre-configured. If you manage to improve the setup - please send a PR to the repo.
+And you're good to go! You can clone a [@gun-vue/demo](https://defucc.github.io/gun-vue/) template to have an easy start. It also includes some very useful vite plugins pre-configured. If you manage to improve the setup - please send a PR to the repo.
 
 <div style="position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/HC4MfirOPq0" frameborder="0" allowfullscreen style="border: 0px; position: absolute; width: 100%; height: 100%;"></iframe></div>
