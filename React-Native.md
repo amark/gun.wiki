@@ -1,4 +1,4 @@
-GUN works out of the box with React Native.
+GUN works out of the box with React Native. SEA & RAD do not, instructions below.
 
  > Looking for just React docs? [Click here](./React).
 
@@ -13,18 +13,18 @@ react-native link
 
  > Make sure to check out [WebviewCrypto](https://github.com/webview-crypto/react-native-webview-crypto) instructions!
 
-If you **need any help**, contact @sirpy on [the chat](http://chat.gun.eco)!
+If you **need any help**, contact @sirpy or @aethiop on [the chat](http://chat.gun.eco)!
 
 Now in your app initiate GUN like so:
 
 ```
-// Only works in GUN v0.2020.520+
-import AsyncStorage from "@react-native-community/async-storage";
-import Gun from 'gun/gun'
+import "gun/lib/mobile.js" // most important!
+import GUN from 'gun/gun'
 import SEA from 'gun/sea'
 import 'gun/lib/radix.js'
 import 'gun/lib/radisk.js'
 import 'gun/lib/store.js'
+import AsyncStorage from "@react-native-community/async-storage"
 import asyncStore from 'gun/lib/ras.js'
 
 // Warning: Android AsyncStorage has 6mb limit by default!
