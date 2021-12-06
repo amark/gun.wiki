@@ -73,7 +73,7 @@
 - [Ixnay](https://github.com/ixnay-main/ixnay) [demo](https://www.ixnayrepos.com/)
   - Distributed manufacture and blueprint sharing. ~ By [Antony Perillo](https://github.com/ixnay-main)
 - [Agregore](https://github.com/AgregoreWeb/agregore-browser)
- - a p2p web browser that uses gundb along with other p2p protocols. ~ By [RangerMauve](https://github.com/RangerMauve)
+  - a p2p web browser that uses gundb along with other p2p protocols. ~ By [RangerMauve](https://github.com/RangerMauve)
 
 ## Plugins / Helpers
 
