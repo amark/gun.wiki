@@ -1,4 +1,4 @@
-## Send a TXT DNS query for `gun.peer.ooo` to receive all of these results
+#### Submit a TXT DNS query for `gun.peer.ooo` to receive all of these results (https://github.com/draeder/gun-relays)
 * https://relay.peer.ooo/gun
 * https://replicant.adamantium.online/gun
 * http://gun-matrix.herokuapp.com/gun
