@@ -9,6 +9,7 @@
  - [@go1dfish's JS](https://github.com/notabugio/gun-receiver)
  - @mmalmi's [Rust](https://github.com/mmalmi/gun-rs) and [Rust/WASM](https://github.com/mmalmi/gun-rs-wasm)
  - @masterex1000 's (?)
+ - [@kappasquare 's dart](https://github.com/kappasquare/dartgun)
 
 We'll walk you through creating a reduced GUN server in your language of choice. It will not be useful as a library to other developers, but it will help you understand what is going on and communicate with GUN peers. You should be able to then expand upon it, adding a nice language specific API so it is usable by other developers.
 
