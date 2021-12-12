@@ -1,4 +1,3 @@
-#### Submit a DNS TXT query for `gun.peer.ooo` to receive all of these results (see: https://github.com/draeder/gun-relays)
 * https://relay.peer.ooo/gun
 * https://replicant.adamantium.online/gun
 * http://gun-matrix.herokuapp.com/gun
@@ -19,3 +18,5 @@
 * ~~https://e2eec.herokuapp.com/gun~~
 * ~~https://gun-us.herokuapp.com/gun~~
 * ~~https://www.raygun.live/gun~~
+
+#### The gun-relays repo can used in your application to return these results: https://github.com/draeder/gun-relays
