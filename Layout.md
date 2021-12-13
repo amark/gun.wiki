@@ -2,9 +2,9 @@
 
 How can we apply Information Theory to layout and design? Making sure it looks good on larger displays as well as on handhelds. Here we propose 6 general rules to follow that encapsulates a lot of what CSS tries to "get at" by reducing design concepts down to a line:
 
- 1. Flow & Wrap. Information is 1 dimensional, it flows in an infinite line. Humans are lazy and don't want to turn their head or follow a line, so it is good UX to "wrap" that line so information fits within a single view without scrolling, and that the text is a comfortable size for people to read (preferably they have chosen it, not you, since every person is different).
+ 1. Drip & Flow. Information is 1 dimensional, it flows in an infinite line. Humans are lazy and don't want to turn their head or follow a line, so it is good UX for a line to wrap its information to fit within a single view without scrolling. Flow determines the direction, such as English's left-to-right (`>`) and top-to-bottom (`v`), while drip describes whether it the information comes from the center (`0`) of the line, opposite the flow (`-1`), or flows with it (`1`). Text should be a comfortable size (`~`) for people to read (preferably they have chosen it, not you, since every person is different).
 
- 2. Max & Min. On very wide devices, consider wrapping at 48 letters of width so that way it is still easy for eyes to find the next line. For text, don't let anything become smaller than 12 letters of width.
+ 2. Min & Max Size. On very wide devices, consider wrapping at 48 letters long so that way it is still easy for eyes to find the next line. For text, don't let anything become smaller than 12 letters long.
 
  3. Focus & Divide. So now you need to decide, for each "view", whether you want a central focus or if you want to divide that into multiple points. Even if you do divide it, on hand helds there won't be enough room to fit all the columns, so each one should be able to have focus on its own and still make sense. Alternating between graphics and informational text keeps attention, and looks good in both orientations.
 
