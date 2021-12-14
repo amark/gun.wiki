@@ -231,6 +231,10 @@ postMessage API integration for iframes. [inner](https://github.com/MayGame/mayg
 - [Gun Voice Recording](https://gist.github.com/connor-davis/21bca918ac09488e5599f1446d4caefc)
 Simple audio recording using MediaRecorder with Gun.
 
+- [Gun custom index](https://github.com/rococtz/gun_examples/tree/master/index_by_gender)
+An example of how you can index a list of items based on object property (in this case, index a list of people by gender and retrieve only the people
+of a certain gender in an efficient way)
+
 ## React
 
 - [gundb-react-todolist](https://github.com/treinberger/gundb-react-todolist)
