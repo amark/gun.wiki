@@ -95,6 +95,10 @@ In this case, the **Path** is `private/deep` and **Key** is `deeper` and **Value
 
 ### Blacklist 
 
+**THIS FEATURE WILL BE DEPRECATED!**
+
+**Note:** The way this feature works might consume network traffic and cause other problems. We (@mimiza & @amark) have a discussion recently and decided that this feature should be deprecated. Sorry @jabis, I know this was your idea. This feature should be implemented somewhere above gun and lower than SEA.
+
   * **opt.blacklist** **[String || Object]**: A blacklist, in case you want to revoke _ie. Bob_ after giving him the Certificate.
     * **opt.blacklist.read [String || Object]**: path or a Gun ref object `{'#': '~ManagerPub/blacklist'}` to the READ blacklist.
     * **opt.blacklist OR opt.blacklist.write [String || Object]**: path or a Gun ref object `{'#': '~ManagerPub/blacklist'}` to the WRITE blacklist.
@@ -128,6 +132,7 @@ var certificate = await SEA.certify([Bob.pub, Dave.pub], [{"*": "inbox", "+": "*
 // Now on Bob/Dave's side, they can write to Alice's graph using gun.put:
 gun.get('~'+Alice.pub).get('inbox').get('deeper'+Bob.pub).put('hello world', null, {opt: {cert: certificate}}) // {opt: {cert: certificate}} is how you use Certificate in gun.put
 
+// NOTE: The examples below about blacklist/ban/block won't work in the future, because it will be deprecated.
 // Now Alice wants to revoke access of Bob. She has TWO OPTIONS. OPTION 1 is to manage the blacklist by herself.
 user.get('blacklist').get(Bob.pub).put(true) // OPTION 1: She directly manages her blacklist, in her graph.
 
