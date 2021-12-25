@@ -237,6 +237,8 @@ Simple audio recording using MediaRecorder with Gun.
 An example of how you can index a list of items based on object property (in this case, index a list of people by gender and retrieve only the people
 of a certain gender in an efficient way)
 
+- [User catalogue](https://github.com/rococtz/gun_examples/tree/master/users_catalogue) An example of how you can list all the users in your app based on registering users against a content addressed catalogue
+
 ## React
 
 - [gundb-react-todolist](https://github.com/treinberger/gundb-react-todolist)
