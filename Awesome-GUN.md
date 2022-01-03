@@ -21,7 +21,7 @@
   - Polls
 - [gun-calendar](https://github.com/nmaro/gun-calendar/) [demo](https://gun-calendar.nmaro.now.sh/)
   - A calendar / scheduling app
-- [gun-editor](https://github.com/nmaro/gun-editor/) [demo](https://gun-editor.nmaro.now.sh/)
+- [gun-editor](https://github.com/zilveer/gun-editor)
   - An experimental collaborative editor (partial implementation)
 - [NotABug](https://github.com/notabugio/notabug)
   - A decentralized link aggregator with reddit’s classic, open source UI
@@ -83,7 +83,7 @@
   - A collection of Vue 3 composable functions, detached components and tech demos of using Gun with Vue reactivity system. 
 - [GunStreamer](https://github.com/QVDev/GunStreamer)
   - Streaming component for Gun db.
-- [gun-inspector](https://github.com/nmaro/gun-inspector) [demo](https://gun-inspector.nmaro.now.sh/)
+- [gun-inspector](https://github.com/anoxxy/gun-inspector)
   - Gun Node visualizer and editor
 - [visualGraph](https://github.com/dletta/visualGraph)
   - Gun Utility to Traverse Graph and use d3.js to visualize
