@@ -19,4 +19,4 @@
 * ~~https://gun-us.herokuapp.com/gun~~
 * ~~https://www.raygun.live/gun~~
 
-#### The gun-relays repo can used in your application to return these results: https://github.com/draeder/gun-relays
+#### The gun-relays repo may be used in your application to return & use these results: https://github.com/draeder/gun-relays
