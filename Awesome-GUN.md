@@ -79,8 +79,8 @@
 
 - [gun-avatar](https://github.com/davay42/gun-avatar)
   - SEA public key visualizer - great for gun user avatars
-- [@gun-vue](https://github.com/davay42/gun-vue)
-  - A collection of Vue 3 composable functions, detached components and tech demos of using Gun with Vue reactivity system. 
+- [@gun-vue](https://gun-vue.js.org)
+  - A collection of Vue 3 composable functions, pluggable components and tech demos of using Gun with Vue reactivity system. 
 - [GunStreamer](https://github.com/QVDev/GunStreamer)
   - Streaming component for Gun db.
 - [gun-inspector](https://github.com/anoxxy/gun-inspector)
