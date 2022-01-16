@@ -79,8 +79,6 @@
 
 - [gun-avatar](https://github.com/davay42/gun-avatar)
   - SEA public key visualizer - great for gun user avatars
-- [@gun-vue](https://gun-vue.js.org)
-  - A collection of Vue 3 composable functions, pluggable components and tech demos of using Gun with Vue reactivity system. 
 - [GunStreamer](https://github.com/QVDev/GunStreamer)
   - Streaming component for Gun db.
 - [gun-inspector](https://github.com/anoxxy/gun-inspector)
@@ -146,6 +144,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
 
 
 ## Framework Integrations
+- [@gun-vue](https://gun-vue.js.org)
+  - A collection of Vue 3 composable functions, pluggable components and tech demos of using Gun with Vue reactivity system. 
 - [Gun Phaser Multiplayer Boilerplate](https://github.com/mimiza/webpack-gun-phaser-multiplayer-boilerplate)
   - A boilerplate for starting a multiplayer web game project with Phaser + Gun by [mimiza](https://github.com/mimiza)
 - [Google Cloud Function](https://github.com/mimiza/google-cloud-function-gun)
