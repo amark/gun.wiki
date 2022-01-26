@@ -258,19 +258,35 @@ The default cryptographic primitive verifies a SHA256 fingerprint of the data.
 ## encrypt
 
 ```javascript
-message = await SEA.encrypt(data, pair)
+message = await SEA.encrypt(data, pair) // pair.epriv will be used as a passphrase
 ```
 
 Takes some data that you want to keep secret and encrypts it so nobody else can read it.
 
  - `data` is the content that you want to encrypt.
- - `pair` from [`.pair`](/docs/SEA#pair) or a passphrase you want to use as a cypher to encrypt with.
+ - `pair` from [`.pair`](/docs/SEA#pair) or a passphrase you want to use as a cipher to encrypt with.
 
 ### Example
 
 ```javascript
 var msg = await SEA.encrypt("Please do not tell this to anybody", pair);
 console.log(await SEA.decrypt(msg, pair)); // true
+```
+
+### Example - public key
+Assume that user1 wants to exchange a secret message with user2.
+
+```javascript
+let user1 = await SEA.pair()
+let user2 = await SEA.pair()
+
+// user1 prepares a message
+let passphrase = await SEA.secret(user2.epub, user1)
+let msg = await SEA.encrypt("Please do not tell this to anybody", passphrase);
+
+// user2 received the message and wants to decrypt it
+let pass = await SEA.secret(user1.epub, user2)
+console.log(await SEA.decrypt(msg, pass)); // true
 ```
 
 ## decrypt
