@@ -196,7 +196,7 @@ const Alice = await SEA.pair() // Alice, she decides to host this collection of 
 const Bob = await SEA.pair()  // Bob joins her initiative
 
 // Begin with a list of verified users' public keys
-const users = [Alice.pub, Bob.pub, Chuck.pub]
+const users = [Alice.pub, Bob.pub]
 
 // Generate a new key pair for the room
 const room = await SEA.pair() 
