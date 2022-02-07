@@ -97,7 +97,6 @@ In this case, the **Path** is `private/deep` and **Key** is `deeper` and **Value
 
 ```javascript
 var Alice = await SEA.pair()
-var AliceHusband = await SEA.pair()
 var Bob = await SEA.pair()
 var Dave = await SEA.pair()
 
