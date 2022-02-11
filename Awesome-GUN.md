@@ -77,8 +77,8 @@
 
 ## Plugins / Helpers
 
-- [gun-avatar](https://github.com/davay42/gun-avatar)
-  - SEA public key visualizer - great for gun user avatars
+- [gun-avatar](https://gun-avatar.js.org)
+  - SEA public key visualizer - great for gun user avatars and room backgrounds
 - [GunStreamer](https://github.com/QVDev/GunStreamer)
   - Streaming component for Gun db.
 - [gun-inspector](https://github.com/anoxxy/gun-inspector)
