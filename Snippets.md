@@ -86,6 +86,68 @@ Summary:
   const decryptedMessageUser2 = await SEA.decrypt(encryptedMessage, decryptedEncryptionKeyUser2);
   const decryptedMessageUser3 = await SEA.decrypt(encryptedMessage, decryptedEncryptionKeyUser3);
   const decryptedMessageUser4 = await SEA.decrypt(encryptedMessage, decryptedEncryptionKeyUser4);
-  
-})();
+});
+```
+
+# Saving Arrays in Gun
+Gun does not allow saving arrays directly. Because of this, we have to turn arrays into indexed objects. Technically, they become objects but practically we can still use it as collections of items.
+
+In order to do achieve this, we need to functions. The function `getIndexedObjectFromArray` converts Arrays into something that Gun likes. The second one, `getArrayFromIndexedObject` turns them back into plain Arrays.
+```javascript
+const getIndexedObjectFromArray = (arr) => {
+  return arr.reduce((acc, item) => {
+    return {
+      ...acc,
+      [item.id]: item,
+    }
+  }, {});
+};
+
+const getArrayFromIndexedObject = (indexedObj) => {
+  return Object.values(indexedObj);
+};
+```
+
+If you have this array which you want to save in Gun:
+```javascript
+const animals = [{ id: '1', name: 'Dog'}, { id: '2', name: 'Cat'}];
+
+const indexedAnimals = getIndexedObjectFromArray(animals);
+/*
+{
+    "1": {
+        "id": "1",
+        "name": "Dog"
+    },
+    "2": {
+        "id": "2",
+        "name": "Cat"
+    }
+};
+*/
+
+// save to gun
+gun.get('animals').put(indexedAnimals);
+
+
+// retrieve from gun individual animals
+gun.get('animals').get('1').on(/* do something */);
+
+// retrieve from gun the entire collection as a whole
+gun.get('animals').load((data) => {
+  delete data._;
+  const normalAnimals = getArrayFromIndexedObject(data);
+  /*
+  [
+    {
+        "id": "1",
+        "name": "Dog"
+    },
+    {
+        "id": "2",
+        "name": "Cat"
+    }
+  ]
+  */
+});
 ```
