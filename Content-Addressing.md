@@ -49,7 +49,7 @@ Just remember, taking the hash is always the last operation. If you encrypt the 
 
 ## UPDATE: Immutable links to mutable user content
 You may want your users to create immutable links to their private mutable nodes. Once there will be a nice chainable method for that, but for now you can use this
-```
+```javascript
 // Logged in user writes a message in his signed graph. Notice, it should be an object in order to have a soul
 gun.user().get('messages').set({text:'hello'}).on(async data => {
     let soul = Gun.node.soul(data)
@@ -64,7 +64,7 @@ gun.get('#messages').map().on(data=> {
 
 If you want to link just the text node in a user graph, you may store just the UUID of the message in a RAD indexable content-addressed list. 
 
-```
+```javascript
 let message = 'hello world!'
 let userPub = gun.user().is.pub
 gun.user().get('messages').set(message).on(async (data,key)=> {
