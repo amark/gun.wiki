@@ -47,7 +47,7 @@ https://github.com/PsychoLlama/gun-level
 
 https://github.com/d3x0r/gun-file
 https://npmjs.org/packages/gun-file
-reqires: https://npmjs.org/packages/json-6  https://github.com/d3x0r/json6
+requires: https://npmjs.org/packages/json-6  https://github.com/d3x0r/json6
 
 Streams graph to file; works with a single node at a time to prevent string overflows and memory bloat by assembling the whole graph as a single object.
 
@@ -59,7 +59,7 @@ The currently community-agreed upon custom storage engine is @d3x0r 's.
 
 https://github.com/d3x0r/gun-db
 https://npmjs.org/packages/gun-db
-reqires: https://npmjs.org/packages/sack.vfs  (https://github.com/d3x0r/sack.vfs)
+requires: https://npmjs.org/packages/sack.vfs  (https://github.com/d3x0r/sack.vfs)
 
 Defaults to a Sqlite db file.  Items are written as they are posted for change to the Gun database.  This means the Sqlite database is kept as up to date as possible.  Unknown values, when requested are requested one node at a time; as opposed to a file solution which requires loading the whole graph at startup.
 
