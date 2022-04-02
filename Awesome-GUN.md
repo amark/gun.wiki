@@ -13,6 +13,8 @@
 ---
 
 ## Apps
+- [splitio](https://github.com/cryptoboid/splitio) [demo](https://splitio.vercel.app/)
+  - A decentralized, p2p, e2ee, splitwise clone (bill splitting / expense-sharing webapp)
 - [readthis.space](https://github.com/thrownness/readthis.space) [demo](https://readthis.space/)
   - It's a decentralized, throwaway authoring platform.
 - [GUN Kanban](https://github.com/nmaro/gun-kanban/) [demo](https://gun-kanban.nmaro.now.sh/)
