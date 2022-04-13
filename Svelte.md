@@ -78,20 +78,18 @@ This works because [onMount() runs only when mounting the component client-side]
 
 ### Method B
 
-Another approach, which is actually [suggested in the SvelteKit docs](https://kit.svelte.dev/docs#ssr-and-javascript-ssr), is to disable SSR for the current component. Just by exporting `ssr = false` you are good:
+Another approach is to disable SSR as specified in Sveltekit's documentation: https://kit.svelte.dev/docs/hooks#handle.
 ```html
-// App.svelte
-<script context="module">
-    export const ssr = false;
-
-    import Gun from "gun/gun"
-    const gun = Gun()  // all good!
-    ...
-</script>
+// hooks.js
+** @type {import('@sveltejs/kit').Handle} */
+export async function handle({ event, resolve }) {
+    const response = await resolve(event, {
+      ssr: !event.url.pathname.startsWith('/'),
+    })
+   
+    return response;
+}
 ```
-
-
-
 ## Using SEA
 
 if you try to use SEA with the default rollup config you will get an error about buffer not being defined. modify your rollup.config.js so that you ensure `preferBuiltins: false` is set
@@ -265,7 +263,7 @@ const create = () => gun.get("todos").get(input).put({ title: input, done: false
 </script>
 
 <input placeholder="Add todo" bind:value={input} />
-<button on:click={e => create() && (e.target.value = "")}>Add</button>
+<button on:click={() => create() && (input = "")}>Add</button>
 ```
 
 ### Step 3 - List Todos from GUN
