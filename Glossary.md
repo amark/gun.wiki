@@ -1,4 +1,18 @@
-Gun borrows some terms from graph theory and mesh networking, then defines some of its own. Here you can find a summary of what they mean.
+Warning, many of these entries added by a new user whilst attempting to get to grips with GUN:
+
+#### `#`
+1. Symbol used to denote a node's soul in a node's metadata object.
+2. Symbol used to enter frozen space, roughly "the following is a hash, data got from this context should match it"
+3. Symbol used to denote a gun reference when acting as a key in a node's object
+
+#### `>`
+Symbol used to denote a node's metadata in the node's object.
+
+#### `~`
+Symbol used to say "the following represents an public key"
+
+#### `@`
+Symbol used to say that "the following text is an alias to a public key"
 
 #### Graph
 An object that contains unique nodes.
