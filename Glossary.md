@@ -2,10 +2,12 @@ Warning, many of these entries added by a new user whilst attempting to get to g
 
 #### `_`
 A reserved field in a gun node object acting as a key for the node's metadata. E.g.
-``` {    
+``` 
+    {    
         "_" : { ... }, // meta data object
         ...
-    } //node object```
+    } //node object
+```
 
 
 #### `#`
