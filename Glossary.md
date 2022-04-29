@@ -8,12 +8,12 @@ A collaborative network where each peer is responsible for forwarding others' me
 
 #### Node
 An object within a graph. It can contain primitive values, but not other objects (only pointers to other nodes). Also known as a [vertex](https://en.wikipedia.org/wiki/Vertex_(graph_theory)) in graph theory.
-#### Peer
-A single device on a mesh network. Usually takes both roles of client and server.
-
 
 #### Partition
 When one group of peers can't communicate another, such as two servers losing connection between each other, but still serving clients.
+
+#### Peer
+A single device on a mesh network. Usually takes both roles of client and server.
 
 #### Pseudo-merge/Union
 An intelligent merge between two objects. Unlike `Object.assign`, it uses the [HAM](https://github.com/amark/gun/wiki/Conflict-Resolution-with-Guns) conflict resolution engine to ensure updates are merged commutatively.
