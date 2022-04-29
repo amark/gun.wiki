@@ -48,6 +48,9 @@ A special type of node in gun used for adding secondary indices (via the [`.key(
 #### Relation, Reference, Gun reference
 A link from one graph node to another. The is denoted by the `#` in the node's object. Looks like `{ '#': 'aOCLhos5ADx3' }`
 
+#### Root, Root node
+The zeroth node, the node with no key. The node at which a users starts to traverse their view of the _Universe_
+
 #### Soul
 A synonym for an object [Universally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier). Each node in gun has one (named "`#`" in the object metadata).
 
