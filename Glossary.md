@@ -16,7 +16,7 @@ A reserved field in a gun node object acting as a key for the node's metadata. E
 3. Symbol used to denote a gun reference when acting as a key in a node's object
 
 #### `>`
-Symbol used to denote a node's metadata in the node's object.
+Symbol used to denote state vectors (represented by an number) for a node's properties. Used by the Hypothetical Amnesia Machine.
 
 #### `~`
 Symbol used to say "the following represents an public key"
@@ -29,6 +29,9 @@ A mapping from a utf encoded string to a public key. denoted with `@`, e.g. `@bo
 
 #### Graph
 An object that contains unique nodes.
+
+#### Hypothetical Amnesia Machine, HAM
+A state machine held by each node that is used to determine which is the correct version of a given object to use.
 
 #### Mesh
 A collaborative network where each peer is responsible for forwarding others' messages (and responding to requests if it has the data). Refers to the concept of a [mesh network](https://en.wikipedia.org/wiki/Mesh_networking).
