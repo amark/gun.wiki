@@ -35,8 +35,8 @@ An intelligent merge between two objects. Unlike `Object.assign`, it uses the [H
 #### Pseudo-node/Key Node
 A special type of node in gun used for adding secondary indices (via the [`.key()`](https://github.com/amark/gun/wiki/API-(v0.3.x)#key) method). It provides a list of unique IDs to pseudo-merge into an aggregate node.
 
-#### Reference, Gun reference
-A link from one graph node to another. The is denoted by the `#` in the node's object.
+#### Relation, Reference, Gun reference
+A link from one graph node to another. The is denoted by the `#` in the node's object. Looks like `{ '#': 'aOCLhos5ADx3' }`
 
 #### Soul
 A synonym for an object [Universally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier). Each node in gun has one (named "`#`" in the object metadata).
