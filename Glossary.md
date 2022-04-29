@@ -24,6 +24,9 @@ Symbol used to say "the following represents an public key"
 #### `@`
 Symbol used to say that "the following text is an alias to a public key"
 
+#### Alias
+A mapping from a utf encoded string to a public key. denoted with `@`, e.g. `@bob`, `@alice`. _Note. Unclear to me whether this applies locally in a user context or globally across whole gun system._
+
 #### Graph
 An object that contains unique nodes.
 
