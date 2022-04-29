@@ -1,5 +1,13 @@
 Warning, many of these entries added by a new user whilst attempting to get to grips with GUN:
 
+#### `_`
+A reserved field in a gun node object acting as a key for the node's metadata. E.g.
+``` {    
+        "_" : { ... }, // meta data object
+        ...
+    } //node object```
+
+
 #### `#`
 1. Symbol used to denote a node's soul in a node's metadata object.
 2. Symbol used to enter frozen space, roughly "the following is a hash, data got from this context should match it"
