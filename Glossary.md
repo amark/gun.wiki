@@ -16,7 +16,7 @@ A reserved field in a gun node object acting as a key for the node's metadata. E
 3. Symbol used to denote a gun reference when acting as a key in a node's object
 
 #### `>`
-Symbol used to denote state vectors (represented by an number) for a node's properties. Used by the [Hypothetical Amnesia Machine](https://github.com/amark/gun/wiki/Glossary#hypothetical-amnesia-machine-ham)Hypothetical Amnesia Machine.
+Symbol used to denote state vectors (represented by an number) for a node's properties. Used by the [Hypothetical Amnesia Machine](https://github.com/amark/gun/wiki/Glossary#hypothetical-amnesia-machine-ham).
 
 #### `~`
 Symbol used to say "the following represents an public key"
