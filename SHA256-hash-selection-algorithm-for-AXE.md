@@ -5,17 +5,21 @@ Example code for Node. Will need to be adapted for browser support.
 const crypto = require('crypto')
 
 ```js
-let peers = []
+import SEA from 'gun/sea/sea.js'
 
-const p1 = crypto.createHash('sha256').update('mark/name').digest('hex')
-const p2 = crypto.createHash('sha256').update('mark/age').digest('hex')
-const p3 = crypto.createHash('sha256').update('mark/phone').digest('hex')
+let data = []
 
-peers.push(p1, p2, p3)`
-console.log(peers)
+let data1 = await SEA.work('mark/name', null, null, {name: "SHA-256"})
+let data2 = await SEA.work('mark/phone', null, null, {name: "SHA-256"})
+let data3 = await SEA.work('mark/age', null, null, {name: "SHA-256"})
 
-let closest = peers.reduce((min, c) => c < min? c : min)
-let furthest = peers.reduce((max, c) => c > max? c : max)
+console.log(data1)
+
+data.push(data1, data2, data3)
+console.log(data)
+
+let closest = data.reduce((min, c) => c < min? c : min)
+let furthest = data.reduce((max, c) => c > max? c : max)
 
 console.log('closest', closest, 'furthest', furthest)
 ```
