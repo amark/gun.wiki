@@ -9,11 +9,9 @@ import SEA from 'gun/sea/sea.js'
 
 let data = []
 
-let data1 = await SEA.work('mark/name', null, null, {name: "SHA-256"})
-let data2 = await SEA.work('mark/phone', null, null, {name: "SHA-256"})
-let data3 = await SEA.work('mark/age', null, null, {name: "SHA-256"})
-
-console.log(data1)
+let data1 = await SEA.work('mark/name', null, null, {name: "SHA-256", encode: 'hex'})
+let data2 = await SEA.work('mark/phone', null, null, {name: "SHA-256", encode: 'hex'})
+let data3 = await SEA.work('mark/age', null, null, {name: "SHA-256", encode: 'hex'})
 
 data.push(data1, data2, data3)
 console.log(data)
