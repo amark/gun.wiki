@@ -21,9 +21,6 @@ GUN messages may have extra properties on it, especially if DAM is used, that ma
  - `get` is a [lexical](#Lexical) lookup.
  - `put` is a [graph](./Porting-GUN#graph).
  - `err` text.
-
-Non-standard:
-
  - `ok` text.
 
  ## WIP
