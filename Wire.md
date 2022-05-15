@@ -20,8 +20,8 @@ GUN messages may have extra properties on it, especially if DAM is used, that ma
  - `@` is the identifier that this message is acknowledging a reply to.
  - `get` is a [lexical](#Lexical) lookup.
  - `put` is a [graph](./Porting-GUN#graph).
- - `err` text.
- - `ok` text.
+ - `ok` object (dictionary/set)
+ - `err` text / number / object
 
  ## WIP
 
