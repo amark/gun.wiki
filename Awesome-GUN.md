@@ -154,8 +154,10 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
   - An example of using Google Cloud Function + Gun by [mimiza](https://github.com/mimiza)
 - [svelte gundb example](https://github.com/ak5/svelte-gun-example)
   - This is a project template for Svelte apps with the gun database.
+- [Remix.GUN - React v18](https://github.com/bresnow/remix.gun-react-18-streaming)
+  - Project template for deploying [Remix](https://remix.run) http server/GUN relay server. Shipped with loader/ action context api.
 - [sapper/svelte gundb example](https://gitlab.com/trokster/svelte-sapper-gun-template)
-  - This is a project template for Sapper/Svelte apps with the gun database. The server is served alongside the page and accessigne at location.origin + "/gun". Sapper is a framework designed with svelte to facilitate offline first functionality and all svelte goodness.
+  - This is a project template for Sapper/Svelte apps with the gun database. The server is served alongside the page and accessing at location.origin + "/gun". Sapper is a framework designed with svelte to facilitate offline first functionality and all svelte goodness.
 - [Weir](https://github.com/rm-rf-etc/weir)
   - Auto-generate react component data bindings to gundb nodes
 - [vue-gun](https://github.com/sjones6/vue-gun)
