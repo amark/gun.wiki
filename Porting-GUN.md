@@ -7,7 +7,7 @@
  - [@xmonader's Python](https://github.com/xmonader/pygundb)
  - @LaPingvino's Go
  - [@go1dfish's JS](https://github.com/notabugio/gun-receiver)
- - @mmalmi's [Rust](https://github.com/mmalmi/gun-rs) and [Rust/WASM](https://github.com/mmalmi/gun-rs-wasm)
+ - @mmalmi's [Rust](https://github.com/mmalmi/rod) and [Rust/WASM](https://github.com/mmalmi/gun-rs-wasm)
  - @masterex1000 's (?)
  - [@kappasquare 's dart](https://github.com/kappasquare/dartgun)
 
