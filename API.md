@@ -1031,13 +1031,14 @@ Returns true if `data` is a gun node, otherwise false.
 
 
 
-## Gun.node.soul(data)
+## Gun.node.soul(data) 
 
-Returns `data`'s `gun` ID (instead of manually grabbing its metadata i.e. `data["_"]["#"]`, which is faster but could change in the future).
+**Deprecated!** It was used to return `data`'s `gun` ID. Use `data._.["#"]` instead. NOTE! It works only if received data is an object, not a primitive value.
 
-Returns `undefined` if `data` is not correct gun data.
-
-
+```js
+gun.get('test').get('node').put({text:'hello'})
+gun.get('test').get('node').once(data=> console.log(data._['#']))  // test/node
+```
 
 ## Gun.node.ify(json)
 
