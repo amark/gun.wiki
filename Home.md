@@ -59,7 +59,7 @@ server.listen(8080, () => {
 ```
 
 ### Without require
-If you want to use import instead of require, just update your package.json file with "type":"module" right after "main":<br>
+If you want to use import instead of require, just update your package.json file with `"type":"module"` right after `"main":`<br>
 Making your code ES6 makes life a lot easier when it comes to needing async/await.<br>
 You can just await anywhere without needing an async function
 ```
