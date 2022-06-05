@@ -25,6 +25,8 @@ Please feel free to improve the docs itself, we need contributions!
 
 ## Basically
 ```
+// server.js
+
 const GUN = require('gun');
 const server = require('http').createServer().listen(8080);
 const gun = GUN({web: server});
@@ -33,6 +35,8 @@ const gun = GUN({web: server});
 ### With require
 
 ```
+// server.js
+
 const http = require('http')
 const Gun = require('gun')
 
@@ -61,8 +65,10 @@ server.listen(8080, () => {
 ### Without require
 If you want to use import instead of require, just update your package.json file with `"type":"module"` right after `"main":`<br>
 Making your code ES6 makes life a lot easier when it comes to needing async/await.<br>
-You can just await anywhere without needing an async function
+You can just await anywhere without needing an async function (but not inside constructors)
 ```
+// server.js
+
 import http from 'http'
 import Gun from 'gun'
 
