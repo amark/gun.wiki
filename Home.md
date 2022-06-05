@@ -13,9 +13,12 @@ Please feel free to improve the docs itself, we need contributions!
 **INSTALLATION:** https://github.com/amark/gun/wiki/Installation<br>
 **API:** https://github.com/amark/gun/wiki/API<br>
 <br>
-**GETTING STARTED on GitHub Wiki** https://github.com/amark/gun/wiki/Getting-Started-(v0.3.x)
-
+**GETTING STARTED on GitHub Wiki** https://github.com/amark/gun/wiki/Getting-Started-(v0.3.x)<br>
 **GETTING STARTED on GUN website (with interactive tutorials)** https://gun.eco/docs/
+
+**React-Tutorial** https://gun.eco/docs/React-Tutorial<br>
+**Vue Tutorial** https://youtu.be/4hpVRgVQvsY<br>
+**Svelte-Tutorial** https://gun.eco/docs/Svelte
 <br><br>
 
 # How to run a node - Deploy a GUN relay server everywhere
