@@ -40,7 +40,7 @@ Start a new repo:
 
 # Make your mobile gun server available from the outside.
 
-https://www.noip.com/integrate/request
+https://www.noip.com/integrate/request (free user account neccessary)
 
 # Use cases
 
