@@ -16,6 +16,43 @@ npm start
 
 Reference [this gist for automatic setup of GunDB with systemctl service creation](https://gist.github.com/bioshazard/6c7ef1538e6f5deb2b2ede6301109e5c).
 
+## Detailed Tutorial
+
+Run your Node.js application on a headless Raspberry Pi https://dev.to/bogdaaamn/run-your-nodejs-application-on-a-headless-raspberry-pi-4jnn
+
+Here is a simple gun relay server.
+
+Start a new repo:
+
+```
+// server.js
+
+;(function(){
+  var gun = require('gun/examples/http');
+  if(!gun.back){ return } // http example auto spawns subprocess
+
+  var fs = require('fs');
+  var server = gun.back('opt.web');
+  var route = server.route = {}
+
+  fs.readdir('./route', function(err, dir){
+      if(err || !dir){ return }
+      dir.forEach(function(file){
+          if(!file){ return }
+          route[file.split('.')[0]] = require('./route/'+file);
+      });
+  });
+ 
+// with this line you can type a message on http://localhost:8765/basic/paste.html and check if the server works.
+  gun.get('test').on(data => console.log(data))
+
+}());
+```
+
+-npm gun
+
+-npm start
+
 ## Exposing to the Public Internet
 
 If you are behind a NAT, follow along below for some options on how to expose the service publicly.
@@ -46,3 +83,5 @@ Dynamic DNS provides a convenient domain that is constantly updated to your late
 
 * https://support.google.com/domains/answer/6147083?hl=en (I think this is actually permanent if you set it up with a purchased Google Domain)
 * https://www.noip.com/remote-access (requires infrequent manual renewal for free tier)
+
+https://www.noip.com/integrate/request (free user account neccessary)
