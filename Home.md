@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/67427045/172033183-04bdf055-d412-4aa3-84d3-76256f00445e.png)
+[![image](https://user-images.githubusercontent.com/67427045/172033183-04bdf055-d412-4aa3-84d3-76256f00445e.png)](https://youtu.be/oTQXzhm8w_8)
 
 This wiki is where all the GUN website documentation comes from.
 
