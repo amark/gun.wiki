@@ -38,10 +38,6 @@ Start a new repo:
 -npm gun
 -npm start
 
-# Make your mobile gun server available from the outside.
-
-https://www.noip.com/integrate/request (free user account neccessary)
-
 # Use cases
 
 ## Decentralized Subscription Service (decentralized database/storage server)
@@ -64,6 +60,10 @@ A simple service for looking up your IP address. This is the code that powers ht
 ## Gun emailserver
 
 A Gun based email server on your mobile. by by classic email provider! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/ to improve further)
+
+## Make your mobile gun server available from the outside (centralized way, for fallback or scaling eventually)
+
+https://www.noip.com/integrate/request (free user account neccessary)
 
 ## Contribute
 
