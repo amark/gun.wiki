@@ -58,6 +58,7 @@ Same as with `require`, but using the latest ES6 syntax:
 ```javascript
 import GUN from "https://cdn.skypack.dev/gun";
 ```
+<br>
 
 ## Node
 
@@ -88,6 +89,7 @@ Please see the [HTTP(S) example](https://github.com/amark/gun/blob/master/exampl
 
 Or using --experimental-modules in NodeJS might make `import GUN from './node_modules/gun/lib/server.js'` work.
 
+<br>
 
 ## Server with basic example (gun in action)
 
@@ -121,11 +123,13 @@ Start a new repo:
 -npm gun
 
 -npm start
-### Check if the server works
+<br><br>
+
+## Check if the server works
 
 ![image](https://user-images.githubusercontent.com/67427045/172033890-7fa3cf13-32ea-473a-a7d7-dcdff46de349.png)
 ![image](https://user-images.githubusercontent.com/67427045/172033963-8d3ab3a0-a2b8-4dc1-bf01-91682e14a662.png)
-
+<br>
 
 ## 1-Click Deploy
 
