@@ -44,11 +44,19 @@ https://www.noip.com/integrate/request (free user account neccessary)
 
 # Use cases
 
-- You can use it to collect data 24/7 with your mobile from a subscribe form, or customer/user chat, or whichever datasource, which is on your static website on a CDN.<br>
+#### Decentralized database/storage server
+
+You can use it to collect data 24/7 with your mobile from a subscribe form, or customer/user chat, or whichever datasource, which is on your static website on a CDN.<br>
 Without the need for any DynDNS service or centralized back-ends! Without the need to stay 24/7 online with your phone!
 
 ![image](https://user-images.githubusercontent.com/67427045/172037252-54ac7e41-520d-423d-afbc-6513430bcffc.png)
 
-- Gun emailserver on your mobile. by by classic email provider! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/)
+#### Decentralized STUN server
+
+![image](https://user-images.githubusercontent.com/67427045/172065526-e83b3101-78a5-441b-a3e0-00d4b6493b35.png)
+
+#### Gun emailserver
+
+On your mobile. by by classic email provider! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/)
 
 feel free to add more use cases...
