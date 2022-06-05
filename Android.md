@@ -40,7 +40,9 @@ Start a new repo:
 
 # Make your mobile gun server available from the outside.
 
-https://ifconfig.co
+https://ifconfig.co (decentralized)
+
+https://www.noip.com/integrate/request (user account neccessary)
 
 # Use cases
 
