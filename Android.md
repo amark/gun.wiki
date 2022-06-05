@@ -44,7 +44,7 @@ https://ifconfig.co
 
 # Use cases
 
-- i use it to collect data from a subscribe form, which is on my static website on a CDN.
-- thinking about a gun emailserver on my mobile.
+- i use it to collect data from a subscribe form, which is on my static website on a CDN. by by back-ends!
+- thinking about a gun emailserver on my mobile. by by email providers! (take a look on Cloudflare Email Routing)
 
 feel free to add more...
