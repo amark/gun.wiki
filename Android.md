@@ -46,7 +46,7 @@ https://www.noip.com/integrate/request (user account neccessary)
 
 # Use cases
 
-- i use it to collect data from a subscribe form, which is on my static website on a CDN. by by back-ends!
+- i use it to collect data 24/7 with my mobile from a subscribe form, which is on my static website on a CDN. by by classic back-ends!
 - thinking about a gun emailserver on my mobile. by by email providers! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/)
 
 feel free to add more...
