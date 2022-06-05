@@ -44,19 +44,27 @@ https://www.noip.com/integrate/request (free user account neccessary)
 
 # Use cases
 
-#### Decentralized database/storage server
+## Decentralized Subscription Service (decentralized database/storage server)
 
 You can use it to collect data 24/7 with your mobile from a subscribe form, or customer/user chat, or whichever datasource, which is on your static website on a CDN.<br>
 Without the need for any DynDNS service or centralized back-ends! Without the need to stay 24/7 online with your phone!
 
-![image](https://user-images.githubusercontent.com/67427045/172037252-54ac7e41-520d-423d-afbc-6513430bcffc.png)
+_!!!Heroku becomes unnecessary or fallback if you use Decentralized-STUN-Service. But this concept is for showing how to decentralize your back-end with gun for something simple like `<input>`!!!_
 
-#### Decentralized STUN server
 
-![image](https://user-images.githubusercontent.com/67427045/172065526-e83b3101-78a5-441b-a3e0-00d4b6493b35.png)
+![image](https://user-images.githubusercontent.com/67427045/172067781-57f48212-2686-4fa9-afdc-02d60b57a2be.png)
 
-#### Gun emailserver
+## Decentralized STUN Service (decentralized database/storage server with STUN)
 
-On your mobile. by by classic email provider! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/)
+Run your own IP Lookup server (or multiple) if you like https://github.com/mpolden/echoip<br>
+A simple service for looking up your IP address. This is the code that powers https://ifconfig.co/ 
+
+![image](https://user-images.githubusercontent.com/67427045/172067603-2cc471b7-095a-41e7-bd1e-dae919d785f0.png)
+
+## Gun emailserver
+
+A Gun based email server on your mobile. by by classic email provider! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/ to improve further)
+
+## Contribute
 
 feel free to add more use cases...
