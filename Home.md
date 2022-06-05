@@ -30,6 +30,61 @@ const server = require('http').createServer().listen(8080);
 const gun = GUN({web: server});
 ```
 
+### With require
+
+```
+const http = require('http')
+const Gun = require('gun')
+
+// Uncomment for ES6, and remove requires above
+// import http from 'http'
+// import Gun from 'gun'
+
+const server = http.createServer()
+
+const host = 'localhost'
+const port = 8080
+
+var gun = Gun({
+  web: server,
+  peers: ['https://relayname.providername.com/gun']
+})
+
+server.listen(8080, () => {
+  console.log(
+    'Server started on port ' + port + ' with /gun',
+  )
+  gun.get('test').on(data => console.log(data))
+})
+```
+
+### Without require
+If you want to use import instead of require, just update your package.json file with "type":"module" right after "main":
+making your code ES6 makes life a lot easier when it comes to needing async/await
+you can just await anywhere without needing an async function
+```
+import http from 'http'
+import Gun from 'gun'
+
+const server = http.createServer()
+
+const host = 'localhost'
+const port = 8080
+
+var gun = Gun({
+  web: server,
+  peers: ['https://relayname.providername.com/gun']
+})
+
+server.listen(8080, () => {
+  console.log(
+    'Server started on port ' + port + ' with /gun',
+  )
+  gun.get('test').on(data => console.log(data))
+})
+```
+
+
 ## Browser
 
 https://github.com/amark/gun/wiki/Browser
