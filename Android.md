@@ -57,6 +57,14 @@ A simple service for looking up your IP address. This is the code that powers ht
 
 ![image](https://user-images.githubusercontent.com/67427045/172067603-2cc471b7-095a-41e7-bd1e-dae919d785f0.png)
 
+## Decentralized CDN Service
+
+Peer-CDN https://rafallorenz.com/peer-cdn/docs/installation.html<br>
+Serve your website/apps build files from your gun nodes and peers.<br>
+The source-code of your website/app in this example comes from Android, but can come from anywhere you like.
+
+![image](https://user-images.githubusercontent.com/67427045/172069611-80beaba5-4786-4645-b1d3-f7f5ec896b77.png)
+
 ## Gun emailserver
 
 A Gun based email server on your mobile. by by classic email provider! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/ to improve further)
