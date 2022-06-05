@@ -5,18 +5,38 @@ This wiki is where all the GUN website documentation comes from.
 You can read it here or on the website, but the website has some special features like rendering some markdown extensions to create interactive coding tutorials.
 
 Please feel free to improve the docs itself, we need contributions!
+<br>
 
 # Quickstart guides - Start creating apps with GUN in a few lines
 
+**INSTALLATION:** https://github.com/amark/gun/wiki/Installation<br>
+**API:** https://github.com/amark/gun/wiki/API<br>
+<br>
 **GETTING STARTED WIKI:** https://github.com/amark/gun/wiki/Getting-Started-(v0.3.x)
 
 **GETTING STARTED DOCS** https://gun.eco/docs/
-
-**INSTALLATION:** https://gun.eco/docs/Installation
-
-**API:** https://gun.eco/docs/API
+<br><br>
 
 # How to run a node - Deploy a GUN relay server everywhere
+
+#### GUN can be used in browsers, NodeJS, and [mobile](https://gun.eco/docs/React-Native).
+<br>
+
+## Basically
+```
+const GUN = require('gun');
+const server = require('http').createServer().listen(8080);
+const gun = GUN({web: server});
+```
+
+
+## Browser
+```
+<script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+<script>
+gun = GUN(); // your code here
+</script>
+```
 
 ## Node.js
 
