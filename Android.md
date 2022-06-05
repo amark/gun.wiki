@@ -44,9 +44,10 @@ https://www.noip.com/integrate/request (free user account neccessary)
 
 # Use cases
 
-- You can use it to collect data 24/7 with your mobile from a subscribe form, which is on your static website on a CDN.
+- You can use it to collect data 24/7 with your mobile from a subscribe form, or customer/user chat, or whichever datasource, which is on your static website on a CDN.<br>
+Without the need for any DynDNS service or centralized back-ends! Without the need to stay 24/7 online with your phone!
 
-![image](https://user-images.githubusercontent.com/67427045/172036938-5ae65ed4-3f77-494b-80a4-32ecd92ff261.png)
+![image](https://user-images.githubusercontent.com/67427045/172037252-54ac7e41-520d-423d-afbc-6513430bcffc.png)
 
 - Gun emailserver on your mobile. by by classic email provider! (take a look on Cloudflare Email Routing https://developers.cloudflare.com/email-routing/)
 
