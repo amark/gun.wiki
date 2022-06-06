@@ -1,8 +1,16 @@
-# You can easily run NodeJS apps on an Android phone with Termux
+# Apache Cordova (more complicated then Termux, but stable)
+
+Mobile apps with HTML, CSS & JS<br>
+Target multiple platforms with one code base<br>
+Free and open source<br><br>
+**Website:** https://cordova.apache.org/<br>
+**Tutorial:** https://cordova.apache.org/docs/en/11.x/guide/cli/index.html
+
+# You can easily run NodeJS apps on an Android phone with Termux (NOTICE: Termux is broken on Android 10-12, work in progress)
 
 Termux is an Android terminal emulator and Linux environment app that works directly with no rooting or setup required. A minimal base system is installed automatically - additional packages are available using the APT package manager.
 
-APK: https://f-droid.org/en/packages/com.termux/
+**APK:** https://f-droid.org/en/packages/com.termux/
 
 # Setup
 
@@ -35,5 +43,5 @@ Start a new repo:
 }());
 ```
 
--npm gun
+-npm gun<br>
 -npm start
