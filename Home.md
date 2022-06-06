@@ -7,8 +7,9 @@ You can read it here or on the website, but the website has some special feature
 Please feel free to improve the docs itself, we need contributions!
 <br>
 
-# Quickstart guides - Start creating apps with GUN in a few lines
-<br>
+# Quickstart guides and tutorials - Start creating apps with GUN in a few lines
+
+## General
 
 **INSTALLATION:** https://github.com/amark/gun/wiki/Installation<br>
 **API:** https://github.com/amark/gun/wiki/API<br>
@@ -16,9 +17,24 @@ Please feel free to improve the docs itself, we need contributions!
 **GETTING STARTED on GitHub Wiki** https://github.com/amark/gun/wiki/Getting-Started-(v0.3.x)<br>
 **GETTING STARTED on GUN website (with interactive tutorials)** https://gun.eco/docs/
 
-**React-Tutorial** https://gun.eco/docs/React-Tutorial<br>
-**Vue Tutorial** https://youtu.be/4hpVRgVQvsY<br>
-**Svelte-Tutorial** https://gun.eco/docs/Svelte
+## React
+
+**React Tutorial** https://github.com/amark/gun/wiki/React-Tutorial<br>
+**React Video Tutorial** https://youtu.be/Rc2sIPDrX_k<br>
+**React Native Tutorial** https://github.com/amark/gun/wiki/React-Native<br><br>
+
+## Vue
+
+**gun-vue development setup and p2p db tooling** https://youtu.be/4hpVRgVQvsY<br><br>
+
+## Svelte
+
+**Svelte Tutorial** https://github.com/amark/gun/wiki/Svelte<br>
+**Svelte Video Tutorial** https://youtu.be/J5x3OMXjgMc<br><br>
+
+## Vite Bundler
+
+**Vite** https://github.com/amark/gun/wiki/Vite
 <br><br>
 
 # How to run a node - Deploy a GUN relay server everywhere
