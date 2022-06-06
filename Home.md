@@ -124,6 +124,8 @@ https://github.com/amark/gun/wiki/Server-with-basic-example-(gun-in-action)
 
 ## 1-Click Deploy
 
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/amark/gun)
+
 https://www.heroku.com/deploy/?template=https://github.com/amark/gun
 
 ## Local-Desktop-Gun-Relay-(Windows,-Linux,-MAC)
