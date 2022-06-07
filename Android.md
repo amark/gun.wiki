@@ -1,3 +1,10 @@
+Android is tricky in general. There are restrictions due to Androids storage access measurements.
+
+# Dory Node JS for Android
+
+**Playstore:** https://play.google.com/store/apps/details?id=io.tempage.dorynode<br>
+**Github:** https://github.com/tempage/dorynode
+
 # Apache Cordova (more complex then installing Termux, but stable)
 
 Mobile apps with HTML, CSS & JS<br>
