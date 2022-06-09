@@ -23,14 +23,18 @@ Without the need for any DynDNS service or centralized back-ends! Without the ne
 _!!!Heroku becomes unnecessary or fallback if you use Decentralized-STUN-Service. But this concept is for showing how to decentralize your back-end with gun for something simple like `<input>`!!!_
 
 
-![image](https://user-images.githubusercontent.com/67427045/172738769-f049a518-2ffb-473c-9e59-b1c9f5e32180.png)
+![image](https://user-images.githubusercontent.com/67427045/172740619-e714e7f8-07b5-4528-8e81-a99db40d8b5c.png)
 
 ## Decentralized STUN Service (decentralized database/storage server with STUN)
 
 Run your own IP Lookup server (or multiple) if you like https://github.com/mpolden/echoip<br>
 A simple service for looking up your IP address. This is the code that powers https://ifconfig.co/ 
 
-![image](https://user-images.githubusercontent.com/67427045/172174805-4c9d36f2-55e0-440b-ba7a-7b73cb4bccac.png)
+Gun + Public IP Version
+![image](https://user-images.githubusercontent.com/67427045/172740669-0223e421-970b-40c1-9737-e44b611edb0e.png)
+
+Gun + Public IP + Decentralized File Version
+![image](https://user-images.githubusercontent.com/67427045/172741154-617c5eba-0df0-4192-a3dd-db20ba59b6f5.png)
 
 ## Decentralized CDN Service
 
@@ -38,7 +42,7 @@ Peer-CDN https://rafallorenz.com/peer-cdn/docs/installation.html<br>
 Serve your website/apps build files from your gun nodes and peers.<br>
 The source-code of your website/app in this example comes from the desktop relay, but can come from anywhere you like.
 
-![image](https://user-images.githubusercontent.com/67427045/172174853-84e6c13d-ee26-4e00-bf2f-086c00a4d9f0.png)
+![image](https://user-images.githubusercontent.com/67427045/172741491-d1be8a6d-2c30-4945-abb6-aa2f02f63dd4.png)
 
 ## Gun emailserver
 
