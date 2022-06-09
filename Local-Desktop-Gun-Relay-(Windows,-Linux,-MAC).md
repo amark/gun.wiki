@@ -23,7 +23,7 @@ Without the need for any DynDNS service or centralized back-ends! Without the ne
 _!!!Heroku becomes unnecessary or fallback if you use Decentralized-STUN-Service. But this concept is for showing how to decentralize your back-end with gun for something simple like `<input>`!!!_
 
 
-![image](https://user-images.githubusercontent.com/67427045/172174756-2555e69d-0b30-400a-baa1-e069bbae87a8.png)
+![image](https://user-images.githubusercontent.com/67427045/172738769-f049a518-2ffb-473c-9e59-b1c9f5e32180.png)
 
 ## Decentralized STUN Service (decentralized database/storage server with STUN)
 
