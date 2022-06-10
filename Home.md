@@ -12,7 +12,7 @@ Please feel free to improve the docs itself, we need contributions!
 ## General
 
 **INSTALLATION:** https://github.com/amark/gun/wiki/Installation<br>
-**API:** https://github.com/amark/gun/wiki/API<br>
+**API:** https://gun.eco/docs/API<br>
 <br>
 **GETTING STARTED on GitHub Wiki** https://github.com/amark/gun/wiki/Getting-Started-(v0.3.x)<br>
 **GETTING STARTED on GUN website (with interactive tutorials)** https://gun.eco/docs/
