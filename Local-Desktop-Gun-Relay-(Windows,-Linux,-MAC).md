@@ -1,6 +1,6 @@
 # A Gun Relay Server executable for Desktop
 
-https://github.com/worldpeaceenginelabs/gun-relay-desktop
+https://github.com/worldpeaceenginelabs/ELECTRON-GUN
 
 ## SETUP
 
