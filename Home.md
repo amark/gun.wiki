@@ -139,7 +139,16 @@ https://github.com/amark/gun/wiki/Android
 ## Raspberry Pi
 
 https://github.com/amark/gun/wiki/RaspberryPi
+<br><br><br>
 
-## Gun Relay Donation Tool - Taking the dev 1-click-deploy and turning it into a consumer 1-click deploy!
+# Tools
+
+## FORM-GUN
+#### A decentralized form handler with Gun for "static" JAMStack websites on a CDN. Plus "Svelte Compiler Tutorial with Gun"
+
+https://github.com/worldpeaceenginelabs/FORM-GUN
+
+## DONATE-DECENTRALIZE
+#### Gun Relay Donation Tool - Taking the dev 1-click-deploy and turning it into a consumer 1-click deploy!
 
 https://github.com/amark/gun/wiki/Gun-Relay-Donation-Tool
