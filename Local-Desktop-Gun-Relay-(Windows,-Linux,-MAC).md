@@ -17,6 +17,8 @@ https://github.com/worldpeaceenginelabs/ELECTRON-GUN
 
 ## Decentralized Subscription Service (decentralized database/storage server)
 
+Repository with tutorial: https://github.com/worldpeaceenginelabs/FORM-GUN
+
 You can use it to collect data 24/7 with your desktop relay from a subscribe form, or customer/user chat, or whichever datasource, which is on your static website on a CDN.<br>
 Without the need for any DynDNS service or centralized back-ends! Without the need to stay 24/7 online with your desktop!
 
