@@ -45,3 +45,15 @@ As-of-current (tho I might have to change this again), here is roughly what my s
 And so on.
 
 One last detail is, if you run the file as-is in NodeJS, you have to deal with the "master" module.export (not the per-USE polyfill), I've done this by successfully by defining a `common = module` in the outer scope during unbuild setup. Then in my "main" module I `common.export = foo` which NodeJS correctly handles.
+
+
+
+Post Unbuild Process 
+------------
+
+Using unbuild on `prebuild-source` is simple, But using the `unbuild-source` after may has some catches.
+
+__The Problem__ is in the `./lib` folder.  The source files in `./lib` uses  `require("../gun")` to load gun.. but this causes it to load `prebuild-source`
+
+__The Fix__ is to "over-write" the `./gun.js` file after unbuild execution. with `module.exports = require("./src/index");` doing this will loop back into the `unbuild-source` directory instead of using the `prebuild-source` file.
+
