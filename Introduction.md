@@ -21,6 +21,8 @@ Beware! Anyone can edit the data by default - to fix this, we have to use the [U
  - **[Frozen Space](./Frozen)**. This data cannot be changed or removed, only added to. Nobody owns this data.
 > Note: If nobody stores the data it may be forgotten, if the peers that store it are offline the data may not be found until they are online again. This is true of data in any space though.
 
+![image](https://user-images.githubusercontent.com/67427045/174619682-82807f70-07cc-4bac-8bbe-7394256b2945.png)
+
 Data can be in graphs that link across different spaces. So don't assume data is only in one space! For instance, user data can point to public data which can be edited by anyone, just not the link itself. Likewise, public data could link to frozen or user data, but anyone could edit the link itself. One very **powerful combination** is frozen links to user data, nobody can edit the link but the data itself can be updated by the owner.
 
 ```javascript
