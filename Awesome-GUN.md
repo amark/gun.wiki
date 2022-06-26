@@ -77,7 +77,7 @@
 - [Agregore](https://github.com/AgregoreWeb/agregore-browser)
   - a p2p web browser that uses gundb along with other p2p protocols. ~ By [RangerMauve](https://github.com/RangerMauve)
 - [Gunsafe (beta)](https://github.com/draeder/gunsafe), NPM: [Gunsafe](https://www.npmjs.com/package/gunsafe)
-  - A command-line password manager utility for NPM with SEA & TOTP secured device synchronization
+  - A command-line password manager utility for NPM with SEA & TOTP secured device synchronization ~ By [Daniel Raeder](https://github.com/draeder)
 
 ## Plugins / Helpers
 
