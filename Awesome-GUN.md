@@ -76,8 +76,6 @@
   - Distributed manufacture and blueprint sharing. ~ By [Antony Perillo](https://github.com/ixnay-main)
 - [Agregore](https://github.com/AgregoreWeb/agregore-browser)
   - a p2p web browser that uses gundb along with other p2p protocols. ~ By [RangerMauve](https://github.com/RangerMauve)
-- [Gunsafe (alpha API & CLI)](https://github.com/draeder/gunsafe), NPM: [Gunsafe](https://www.npmjs.com/package/gunsafe)
-  - A decentralized secure vault API and CLI built on Gun chain, secured by SEA, with gunsafe vault synchronization across devices ~ By [Daniel Raeder](https://github.com/draeder)
 
 ## Plugins / Helpers
 
@@ -145,6 +143,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
   - A decentralized messaging protocol built with Gun.
 - [gun-fetch](https://github.com/resession/gun-fetch)
   - Use Gun with fetch and a uri scheme. ~ By [resession](https://github.com/resession)
+- [Gunsafe (alpha API & CLI)](https://github.com/draeder/gunsafe), NPM: [Gunsafe](https://www.npmjs.com/package/gunsafe)
+  - A decentralized secure vault API and CLI built on Gun chain, secured by SEA, with gunsafe vault synchronization across devices ~ By [Daniel Raeder](https://github.com/draeder)
 
 
 ## Framework Integrations
