@@ -174,8 +174,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
   - (Still under development to fit the latest Gun version ( 0.9.x ) )
   - Add a GunDB controlled gauge to your webpage ~ By [Stefdv](https://github.com/Stefdv)
 - [Node-RED](https://github.com/TotallyInformation/node-red-contrib-gun-db) ~ By [TotallyInformation](https://github.com/TotallyInformation)
-- [purescript-bf-gun]
-  - (https://github.com/yornaath/purescript-bf-gun) gundb bindings for purescript ~ by [Yornaath](https://github.com/yornaath)
+- [purescript-bf-gun](https://github.com/yornaath/purescript-bf-gun)
+  - gundb bindings for purescript ~ by [Yornaath](https://github.com/yornaath)
 
 ## Alternative Implementations
 
