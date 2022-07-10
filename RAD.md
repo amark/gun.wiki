@@ -44,7 +44,7 @@ You have probably noticed GUN's soul `{'#': 'uuid'}`, this is how GUN does `get`
 gun.get('chat').get({'.': {'*': '2019/06/'}}).map().once(cb)
 ```
 
-This will grab keys with `'2019/06/'` matching prefix (grab all chats in July!) *up to a limited number of bytes*.
+This will grab keys with `'2019/06/'` matching prefix (grab all chats in June!) *up to a limited number of bytes*.
 
  > Note: To prevent flooding the network, any response to a lexical lookup that does not have an exact match will be limited. You are responsible for asking for more data if you run over the byte limit.
 
