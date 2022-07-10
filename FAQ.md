@@ -1,4 +1,4 @@
-### FAQ<a name="top"></a>
+### FAQ <a name="top"></a>
 [Is GUN a distributed database?](#is-gun-a-distributed-database)
 
 [Is there a single graph across all users in the network?](#is-there-a-single-graph-across-all-users-in-the-network)
@@ -35,9 +35,8 @@
 
 ***
 
-<a name="is-gun-a-distributed-database">&nbsp;</a>
+#### Is GUN a distributed database?<a name="is-gun-a-distributed-database"></a>
 
-#### Is GUN a distributed database?
 Yes. Data is kept and shared between peers, across the network. 
 To give an example: 
 - We assume a network configuration of 3 peers with Alice - Bob - Charlie.
@@ -47,9 +46,8 @@ To give an example:
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-<a name="is-there-a-single-graph-across-all-users-in-the-network">&nbsp;</a>
+#### Is there a single graph across all users in the network?<a name="is-there-a-single-graph-across-all-users-in-the-network"></a>
 
-#### Is there a single graph across all users in the network?
 Each peer initiates an instance of gun. Depending on application logic, the peers will sync their data into their instance of the graph, with a goal to be consistent across the application that they are connected to. Depending on data structure you may have multiple roots available which can act as a division of data in the instance of the peer. That way, all graphs can start with one root node or multiple root nodes to divide app logic.
 
 <a href='FAQ#top'>Back to Top</a>
@@ -66,16 +64,14 @@ When you put null and a peer comes online, he in turn will receive an update to 
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### How are conflicts handled?
-<a name="how-are-conflicts-handled"></a>
+#### How are conflicts handled?<a name="how-are-conflicts-handled"></a>
 
 Conflicts are handled by the conflict resolution algorithm. see [Hypothetical Amnesia Machine](https://gun.eco/docs/Hypothetical-Amnesia-Machine)
 
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### How is GUN distributed / replicated across peers?
-<a name="how-is-gun-distributed--replicated-across-peers"></a>
+#### How is GUN distributed / replicated across peers?<a name="how-is-gun-distributed--replicated-across-peers"></a>
 
 Gun uses 'websockets' underneath. In the future Gun will have a system called AXE that will do smart routing and encrypted transports. (Work is in progress)
 Whenever a client 'puts' something in a graph, a message is sent to the [network](https://gun.eco/docs/DAM) and other clients that have subscribed to that data, or relay peers, will pick it up and update their internal state. The guarantee is, that it will be real-time for those who are online at the same time and that even those who are offline, will eventually receive those updates. (this is called eventual consistency [CAP](https://gun.eco/docs/CAP-Theorem))
@@ -83,8 +79,7 @@ Whenever a client 'puts' something in a graph, a message is sent to the [network
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### What is the difference between Relay Peer and other Peers?
-<a name="what-is-the-difference-between-super-peer-and-other-peers"></a>
+#### What is the difference between Relay Peer and other Peers?<a name="what-is-the-difference-between-super-peer-and-other-peers"></a>
 
 Gun saves data in two ways. Browser - localStorage, Node - RAD (Radix Storage Engine to files).
 Due to Browser Limitations, not all data is stored on all clients, persistence at this time is what is left in your localStorage (5mb limit) and what the 'relay peer' (node.js out of necessity right now) saves to files on hard disk. Clients subscribe to the data they need to stay informed on and the relay peer will dispatch data. Once the data is on the client, the client may serve data to other clients as well.
@@ -92,8 +87,7 @@ Due to Browser Limitations, not all data is stored on all clients, persistence a
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### What is a soul? What does a node look like?
-<a name="what-is-a-soul-what-does-a-node-look-like"></a>
+#### What is a soul? What does a node look like?<a name="what-is-a-soul-what-does-a-node-look-like"></a>
 
 When using gun to add data to a graph, or to retrieve data from a graph, gun creates metadata, such as a unique identifier for each node that is generated. This is called a soul in 'gun lingo'.
 The data structure of a node is as follows, assuming a node Alice with a relation of friend Bob.
@@ -113,8 +107,7 @@ The data structure of a node is as follows, assuming a node Alice with a relatio
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### Can you use SQL like queries? What about pagination and aggregation?
-<a name="can-you-use-sql-like-queries-what-about-pagination-and-aggregation"></a>
+#### Can you use SQL like queries? What about pagination and aggregation?<a name="can-you-use-sql-like-queries-what-about-pagination-and-aggregation"></a>
 
 ##### Pagination and Aggregation
 
@@ -133,8 +126,7 @@ Modeling your data for your use case and for your most common queries can greatl
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### How does GUN work underneath?
-<a name="how-does-gun-work-underneath"></a>
+#### How does GUN work underneath?<a name="how-does-gun-work-underneath"></a>
 
 GUN is a modular library. [Internal Workings](https://gun.eco/docs/javascript)
 
@@ -152,8 +144,7 @@ Each component builds on top of the others and can be used based on the needs of
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### How do subscriptions work?
-<a name="how-do-subscriptions-work"></a>
+#### How do subscriptions work?<a name="how-do-subscriptions-work"></a>
 
 Subscriptions are like event hooks that each instance of GUN can add at specific points. 
 When data is subscribed to by using gun.get('myKey').on(callback, change-only-flag) [ON](https://gun.eco/docs/API#on), peers indicate to their Storage Adapter, that the data of 'myKey' should be stored when seen, and if seen, to then fire the callback provided. 
@@ -163,8 +154,7 @@ To subscribe or not subscribe from data, does not mean, that the network will re
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### How can I change a user password? (SEA)
-<a name="how-can-i-change-a-user-password"></a>
+#### How can I change a user password? (SEA)<a name="how-can-i-change-a-user-password"></a>
 
 ```javascript
 user.auth(alias, passphrase, callback, { change: 'new-pass-value' })
@@ -173,8 +163,7 @@ user.auth(alias, passphrase, callback, { change: 'new-pass-value' })
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### Does GUN have some form of ACL (access rights)?
-<a name="acl"></a>
+#### Does GUN have some form of ACL (access rights)?<a name="acl"></a>
 
 Not yet. But you can add ACL yourself.
 If you want an example of how to implement ACL, check out this short demo video:
@@ -207,8 +196,7 @@ Again, this is more "centralized" logic which is perfectly possible in GUN, the 
 <a href='FAQ#top'>Back to Top</a>
 ***
 
-#### Can a lost password be recovered?
-<a name="lost_password"></a>
+#### Can a lost password be recovered?<a name="lost_password"></a>
 
 Because of the p2p design of GUN, there is no server storing the password, so a lost password cannot be recovered unless you use one of the following designs:
 
@@ -225,8 +213,7 @@ Here is a link to some code examples on how to implement account recovery, as di
 
 <a href='FAQ#top'>Back to Top</a>
 ***
-#### Can I use GUN timestamps for ordering lists of nodes in UI?
-<a name="timestamps"></a>
+#### Can I use GUN timestamps for ordering lists of nodes in UI? <a name="timestamps"></a>
 
 GUN already stores vector/timestamp for every item, you can do Gun.state.is(node, 'key') to get it (node needs to be data node), if you want to generate a timestamp (using time sync, if gun/nts.js is enabled) do Gun.state().
 
@@ -234,8 +221,7 @@ GUN already stores vector/timestamp for every item, you can do Gun.state.is(node
 
 
 ***
-#### Can i use .on with event.off as an alternative for .once?
-<a name="event.off"></a>
+#### Can i use .on with event.off as an alternative for .once? <a name="event.off"></a>
 
 Yes! But .on() may give partials. So maybe consider adding a schema check on the object, that way you only event.off() after you know you have the full object. Here's a small extension for it:
 ```
@@ -252,8 +238,7 @@ Now gun.get('comment').onceComment(cb) only fires once with valid comment
 <a href='FAQ#top'>Back to Top</a>
 
 ***
-#### Can I use GUN in a Web Worker?
-<a name="webworker"></a>
+#### Can I use GUN in a Web Worker? <a name="webworker"></a>
 
 Yes! You just need to fake the `window` object and then load all the scripts with `importScipts()`. Web Workers don't have access to localStorage, so you'll have to use indexedDB RAD adapter to be able to persist data in the browser IndexedDB. So you can have a separate thread to handle GUN requests. But mind that a worker will have to load and execute all those scripts at the start and that may create a delay before the first message being processed.
 
@@ -316,8 +301,7 @@ Flexibility:
  - Multiuser collab, yes majorly supported, please see the list of apps I mentioned in my first tag to you (Iris, old DTube PMs, Linked In example, Cale's video tutorial, etc.)
  - Hmm, `LWW-Map` actually not too bad, I know I was just complaining about that above, but this seemed more accurate in thsi context
 
-#### Collaborative document or text editing?
-<a name="text"></a>
+#### Collaborative document or text editing?<a name="text"></a>
 
  - Collaborative text been built on top a bunch of times :D check out (A) our cartoon explainer on this stuff https://gun.eco/explainers/school/class.html , (B) @nmaro's CRDT library on top of GUN for this https://github.com/nmaro/crdt-continuous-sequence (C) demo of it in a wiki editor here https://gun-preview.nmaro.now.sh/?id=collabtext (tho just noticed terribly slow currently, was fast few months ago) and (D) even early prototypes I demoed in 2016 ( https://www.youtube.com/watch?v=rci89p0o2wQ ) and (E) been working on a project in examples/docs.html that takes a slightly different approach that is more scalable but "cheats" a little, see my explanation at https://twitter.com/marknadal/status/1216976371617947649
 
