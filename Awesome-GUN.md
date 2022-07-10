@@ -45,8 +45,6 @@
   - ~ By [PsychoLlama](https://github.com/PsychoLlama) - **[live demo](https://gun-c4.herokuapp.com/)**
 - [TodoMVC](https://github.com/jveres/todomvc) 
   - ~ By [jveres](https://github.com/jveres) - **[live demo](http://todos.loqali.com/)**
-- [creeper.im](https://creeper.im)
-  - Send public messages to nearby people.
 - [GoShareData](https://github.com/zubairq/GoShareData)
   - An enterprise system for data sharing database data with colleagues 
 - [JS-Trafficlights](https://github.com/niccord/js-trafficlights)
@@ -276,6 +274,16 @@ Example on how to save a list of items in Gun, index them by name (or whatever p
 
  - [arsenal-dock](https://github.com/sjones6/arsenal-dock)
 A Docker container for running GunJS
+
+## Defunct
+
+Items that have succumbed to link rot.
+
+- Items with archived links
+  - _Add any links to Internet Archive / Wayback machine or other sources here!_
+- These items unfortunately have no known archived links
+  - [creeper.im](https://creeper.im)
+    - Send public messages to nearby people.
 
 ## Archive
 
