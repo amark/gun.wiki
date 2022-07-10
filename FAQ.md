@@ -36,7 +36,6 @@
 ***
 
 #### Is GUN a distributed database?
-
 Yes. Data is kept and shared between peers, across the network. 
 To give an example: 
 - We assume a network configuration of 3 peers with Alice - Bob - Charlie.
@@ -47,8 +46,6 @@ To give an example:
 ***
 
 #### Is there a single graph across all users in the network?
-<a name="is-there-a-single-graph-across-all-users-in-the-network"></a>
-
 Each peer initiates an instance of gun. Depending on application logic, the peers will sync their data into their instance of the graph, with a goal to be consistent across the application that they are connected to. Depending on data structure you may have multiple roots available which can act as a division of data in the instance of the peer. That way, all graphs can start with one root node or multiple root nodes to divide app logic.
 
 <a href='FAQ#top'>Back to Top</a>
