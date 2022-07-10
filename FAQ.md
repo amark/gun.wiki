@@ -41,7 +41,7 @@ Yes. Data is kept and shared between peers, across the network.
 To give an example: 
 - We assume a network configuration of 3 peers with Alice - Bob - Charlie.
 - Alice and Charlie do not share a direct connection. 
-- When Charlie asks for a record that only Alice has, Alice will return the record to Charlie, because they are connected via Bob.
+- When Charlie asks for a record that only Alice has, Alice will return the record to Charlie, because they are connected via Bob..
 
 <a href='FAQ#top'>Back to Top</a>
 ***
