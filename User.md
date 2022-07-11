@@ -1,4 +1,4 @@
-This page will explain [SEA](./SEA)'s `user` API as well as explain architectural decisions underneath each method for security purposes.(.)[#test-to-be-removed]
+This page will explain [SEA](./SEA)'s `user` API as well as explain architectural decisions underneath each method for security purposes.[.](#test-to-be-removed)
 
 Assume:
 
