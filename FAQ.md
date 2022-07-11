@@ -35,7 +35,7 @@
 
 ***
 
-#### Is GUN a distributed database?<a name="is-gun-a-distributed-database"></a>
+#### Is GUN a distributed database?
 
 Yes. Data is kept and shared between peers, across the network. 
 To give an example: 
