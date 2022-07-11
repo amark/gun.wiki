@@ -3,35 +3,35 @@
 
 [Is there a single graph across all users in the network?](#is-there-a-single-graph-across-all-users-in-the-network)
 
-[How do I delete data?](#delete)
+[How do I delete data?](#how-do-I-delete-data)
 
 [How are conflicts handled?](#how-are-conflicts-handled)
 
 [How is GUN distributed / replicated across peers?](#how-is-gun-distributed--replicated-across-peers)
 
-[What is the difference between Relay Peer and other Peers?](#what-is-the-difference-between-super-peer-and-other-peers)
+[What is the difference between Relay Peer and other Peers?](#what-is-the-difference-between-relay-peer-and-other-peers)
 
-[What is a soul? What does a node look like?](#what-is-a-soul-what-does-a-node-look-like)
+[What is a soul, What does a node look like](#what-is-a-soul-what-does-a-node-look-like)
 
-[Can you use SQL like queries? What about pagination and aggregation?](#can-you-use-sql-like-queries-what-about-pagination-and-aggregation)
+[Can you use SQL like queries, What about pagination and aggregation?](#can-you-use-sql-like-queries-what-about-pagination-and-aggregation)
 
 [How does GUN work underneath?](#how-does-gun-work-underneath)
 
 [How do subscriptions work?](#how-do-subscriptions-work)
 
-[How can I change a user password? (SEA)](#how-can-i-change-a-user-password)
+[How can I change a user password (SEA)](#how-can-i-change-a-user-password-sea)
 
-[Does GUN have some form of ACL (access rights)?](#acl)
+[Does GUN have some form of ACL (access rights)?](#does-gun-have-some-form-of-ACL-access-rights)
 
-[Can a lost password be recovered?](#lost_password)
+[Can a lost password be recovered?](#can-a-lost-password-be-recovered)
 
-[Can I use GUN timestamps for ordering lists of nodes in UI?](#timestamps)
+[Can I use GUN timestamps for ordering lists of nodes in UI?](#can-i-use-GUN-timestamps-for-ordering-lists-of-nodes-in-ui)
 
-[Can I use .on with event.off as an alternative for .once?](#event.off)
+[Can I use .on with event.off as an alternative for .once?](#can-i-use-on-with-eventoff-as-an-alternative-for-once)
 
-[Can I use GUN inside a Web Worker?](#webworker)
+[Can I use GUN inside a Web Worker?](#can-i-use-gun-inside-a-web-worker)
 
-[Collaborative document or text editing?](#text)
+[Collaborative document or text editing?](#collaborative-document-or-text-editing)
 
 ***
 
@@ -53,7 +53,7 @@ Each peer initiates an instance of gun. Depending on application logic, the peer
 [Back to Top](#faq)
 ***
 
-#### How do I delete data?<a name="delete"></a>
+#### How do I delete data
 
 Tombstoning problem in distributed system:
 To delete, you need to null data with `gun.get('data').put(null)`, so anytime someone comes online, they know it's to be deleted. If you do not 'tombstone' a peer may overwrite your data, as it thinks your data doesn't exist.
@@ -61,33 +61,33 @@ To delete, you need to null data with `gun.get('data').put(null)`, so anytime so
 Many a solution has been proposed to deleting in distributed systems, including adding 'expiration dates' on data, but the base issue remains, that if you delete something, whilst not all peers are available at the same time to also do the delete. (e.g. a user is offline) When another peer comes, from their standpoint, their 'old' data is new data to be sent to other clients. And you would receive back the data you have deleted as new data.
 When you put null and a peer comes online, he in turn will receive an update to null their 'old' data, making it eventually consistent across the world (and the universe).
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### How are conflicts handled?<a name="how-are-conflicts-handled"></a>
+#### How are conflicts handled
 
 Conflicts are handled by the conflict resolution algorithm. see [Hypothetical Amnesia Machine](https://gun.eco/docs/Hypothetical-Amnesia-Machine)
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### How is GUN distributed / replicated across peers?<a name="how-is-gun-distributed--replicated-across-peers"></a>
+#### How is GUN distributed / replicated across peers
 
 Gun uses 'websockets' underneath. In the future Gun will have a system called AXE that will do smart routing and encrypted transports. (Work is in progress)
 Whenever a client 'puts' something in a graph, a message is sent to the [network](https://gun.eco/docs/DAM) and other clients that have subscribed to that data, or relay peers, will pick it up and update their internal state. The guarantee is, that it will be real-time for those who are online at the same time and that even those who are offline, will eventually receive those updates. (this is called eventual consistency [CAP](https://gun.eco/docs/CAP-Theorem))
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### What is the difference between Relay Peer and other Peers?<a name="what-is-the-difference-between-super-peer-and-other-peers"></a>
+#### What is the difference between Relay Peer and other Peers
 
 Gun saves data in two ways. Browser - localStorage, Node - RAD (Radix Storage Engine to files).
 Due to Browser Limitations, not all data is stored on all clients, persistence at this time is what is left in your localStorage (5mb limit) and what the 'relay peer' (node.js out of necessity right now) saves to files on hard disk. Clients subscribe to the data they need to stay informed on and the relay peer will dispatch data. Once the data is on the client, the client may serve data to other clients as well.
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### What is a soul? What does a node look like?<a name="what-is-a-soul-what-does-a-node-look-like"></a>
+#### What is a soul, What does a node look like
 
 When using gun to add data to a graph, or to retrieve data from a graph, gun creates metadata, such as a unique identifier for each node that is generated. This is called a soul in 'gun lingo'.
 The data structure of a node is as follows, assuming a node Alice with a relation of friend Bob.
@@ -104,10 +104,10 @@ The data structure of a node is as follows, assuming a node Alice with a relatio
 ```
 (This may vary on your data)
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### Can you use SQL like queries? What about pagination and aggregation?<a name="can-you-use-sql-like-queries-what-about-pagination-and-aggregation"></a>
+#### Can you use SQL like queries, What about pagination and aggregation
 
 ##### Pagination and Aggregation
 
@@ -123,10 +123,10 @@ If you have arbitrary values, such as ages or numbers or multi-node data points,
 
 Modeling your data for your use case and for your most common queries can greatly increase the performance of your queries. Often the best approach is to start studying graphs and knowledge representation in depth instead of trying to use something like SQL queries in an attempt to keep using old data approaches.
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### How does GUN work underneath?<a name="how-does-gun-work-underneath"></a>
+#### How does GUN work underneath
 
 GUN is a modular library. [Internal Workings](https://gun.eco/docs/javascript)
 
@@ -141,29 +141,29 @@ The main functional 'layers' of the system are:
 
 Each component builds on top of the others and can be used based on the needs of the developer.
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### How do subscriptions work?<a name="how-do-subscriptions-work"></a>
+#### How do subscriptions work
 
 Subscriptions are like event hooks that each instance of GUN can add at specific points. 
 When data is subscribed to by using gun.get('myKey').on(callback, change-only-flag) [ON](https://gun.eco/docs/API#on), peers indicate to their Storage Adapter, that the data of 'myKey' should be stored when seen, and if seen, to then fire the callback provided. 
 
 To subscribe or not subscribe from data, does not mean, that the network will reject or stop propagating data requested by other peers via your peer instance. The network layer operates independent from the storage layer and all peers participate in data relay regardless of subscriptions.
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### How can I change a user password? (SEA)<a name="how-can-i-change-a-user-password"></a>
+#### How can I change a user password (SEA)
 
 ```javascript
 user.auth(alias, passphrase, callback, { change: 'new-pass-value' })
 ```
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### Does GUN have some form of ACL (access rights)?<a name="acl"></a>
+#### Does GUN have some form of ACL (access rights)
 
 Not yet. But you can add ACL yourself.
 If you want an example of how to implement ACL, check out this short demo video:
@@ -193,10 +193,10 @@ https://github.com/zrrrzzt/gun-restrict-examples
 Again, this is more "centralized" logic which is perfectly possible in GUN, the community just mostly focuses around building tooling for P2P/decentralized logic.
 
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
 
-#### Can a lost password be recovered?<a name="lost_password"></a>
+#### Can a lost password be recovered
 
 Because of the p2p design of GUN, there is no server storing the password, so a lost password cannot be recovered unless you use one of the following designs:
 
@@ -211,17 +211,18 @@ There may be variations to this approach that are more secure. Shamir secret sha
 
 Here is a link to some code examples on how to implement account recovery, as discussed in the [chatroom](https://discord.com/channels/612645357850984470/612645357850984473/854843844674846740).
 
-<a href='FAQ#top'>Back to Top</a>
+[Back to Top](#faq)
 ***
-#### Can I use GUN timestamps for ordering lists of nodes in UI? <a name="timestamps"></a>
+
+#### Can I use GUN timestamps for ordering lists of nodes in UI
 
 GUN already stores vector/timestamp for every item, you can do Gun.state.is(node, 'key') to get it (node needs to be data node), if you want to generate a timestamp (using time sync, if gun/nts.js is enabled) do Gun.state().
 
-<a href='FAQ#top'>Back to Top</a>
-
-
+[Back to Top](#faq)
 ***
-#### Can i use .on with event.off as an alternative for .once? <a name="event.off"></a>
+
+
+#### Can i use .on with event.off as an alternative for .once
 
 Yes! But .on() may give partials. So maybe consider adding a schema check on the object, that way you only event.off() after you know you have the full object. Here's a small extension for it:
 ```
@@ -235,10 +236,10 @@ Gun.chain.onceComment = function(cb){
 ```
 Now gun.get('comment').onceComment(cb) only fires once with valid comment 
 
-<a href='FAQ#top'>Back to Top</a>
-
+[Back to Top](#faq)
 ***
-#### Can I use GUN in a Web Worker? <a name="webworker"></a>
+
+#### Can I use GUN inside a Web Worker
 
 Yes! You just need to fake the `window` object and then load all the scripts with `importScipts()`. Web Workers don't have access to localStorage, so you'll have to use indexedDB RAD adapter to be able to persist data in the browser IndexedDB. So you can have a separate thread to handle GUN requests. But mind that a worker will have to load and execute all those scripts at the start and that may create a delay before the first message being processed.
 
@@ -269,10 +270,8 @@ onmessage = (e) => {
 }
 ```
 
-<a href='FAQ#top'>Back to Top</a>
-
------------------
-
+[Back to Top](#faq)
+***
 
 
 A response to ["A Local-first Database"](https://jaredforsyth.com/posts/local-first-database-gun-js/) while it was in draft. Below sections cover a lot of subject areas and worth being added here until that article finalizes or this information is merged into the FAQ.
@@ -301,7 +300,10 @@ Flexibility:
  - Multiuser collab, yes majorly supported, please see the list of apps I mentioned in my first tag to you (Iris, old DTube PMs, Linked In example, Cale's video tutorial, etc.)
  - Hmm, `LWW-Map` actually not too bad, I know I was just complaining about that above, but this seemed more accurate in thsi context
 
-#### Collaborative document or text editing?<a name="text"></a>
+[Back to Top](#faq)
+***
+
+#### Collaborative document or text editing
 
  - Collaborative text been built on top a bunch of times :D check out (A) our cartoon explainer on this stuff https://gun.eco/explainers/school/class.html , (B) @nmaro's CRDT library on top of GUN for this https://github.com/nmaro/crdt-continuous-sequence (C) demo of it in a wiki editor here https://gun-preview.nmaro.now.sh/?id=collabtext (tho just noticed terribly slow currently, was fast few months ago) and (D) even early prototypes I demoed in 2016 ( https://www.youtube.com/watch?v=rci89p0o2wQ ) and (E) been working on a project in examples/docs.html that takes a slightly different approach that is more scalable but "cheats" a little, see my explanation at https://twitter.com/marknadal/status/1216976371617947649
 
@@ -312,5 +314,8 @@ Production Ready:
 Other Notes:
  - valid point that all gun peers treat all protocol operations as allowed. I feel you present this in a negative light "oh you'll get spammed", if all peers enforce app-specific rules the whole network will be broken, walled gardened, incompatible, and siloed off, not useful to anyone. Now, that said (and my strong words for it!), many of the most popular apps are already doing this anyways, notabug (p2p reddit, quite popular, beware of content!) rejects any update not matching its schema (go1dfish even wrote custom typescript ports of GUN), and https://github.com/zrrrzzt/bullet-catcher frequently referenced by community on how to add custom rules.
  - I think as others mentioned, IndexedDB very much supported https://gun.eco/docs/RAD#install
+
+[Back to Top](#faq)
+***
 
 Have a question? Jump into the [chat](http://chat.gun.eco)!
