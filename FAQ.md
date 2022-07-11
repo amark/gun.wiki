@@ -7,7 +7,7 @@
 
 [How are conflicts handled?](#how-are-conflicts-handled)
 
-[How is GUN distributed/replicated across peers?](#how-is-gun-distributedreplicated-across-peers)
+[How is GUN distributed / replicated across peers?](#how-is-gun-distributed--replicated-across-peers)
 
 [What is the difference between Relay Peer and other Peers?](#what-is-the-difference-between-relay-peer-and-other-peers)
 
@@ -19,9 +19,9 @@
 
 [How do subscriptions work?](#how-do-subscriptions-work)
 
-[How can I change a user password/SEA?](#how-can-i-change-a-user-passwordsea)
+[How can I change a user password (SEA)?](#how-can-i-change-a-user-password-sea)
 
-[Does GUN have some form of ACL/access rights?](#does-gun-have-some-form-of-ACLaccess-rights)
+[Does GUN have some form of ACL (access rights)?](#does-gun-have-some-form-of-ACL-access-rights)
 
 [Can a lost password be recovered?](#can-a-lost-password-be-recovered)
 
@@ -71,7 +71,7 @@ Conflicts are handled by the conflict resolution algorithm. see [Hypothetical Am
 [Back to Top](#faq)
 ***
 
-#### How is GUN distributed/replicated across peers
+#### How is GUN distributed / replicated across peers
 
 Gun uses 'websockets' underneath. In the future Gun will have a system called AXE that will do smart routing and encrypted transports. (Work is in progress)
 Whenever a client 'puts' something in a graph, a message is sent to the [network](https://gun.eco/docs/DAM) and other clients that have subscribed to that data, or relay peers, will pick it up and update their internal state. The guarantee is, that it will be real-time for those who are online at the same time and that even those who are offline, will eventually receive those updates. (this is called eventual consistency [CAP](https://gun.eco/docs/CAP-Theorem))
@@ -154,7 +154,7 @@ To subscribe or not subscribe from data, does not mean, that the network will re
 [Back to Top](#faq)
 ***
 
-#### How can I change a user password/SEA
+#### How can I change a user password (SEA)
 
 ```javascript
 user.auth(alias, passphrase, callback, { change: 'new-pass-value' })
@@ -163,7 +163,7 @@ user.auth(alias, passphrase, callback, { change: 'new-pass-value' })
 [Back to Top](#faq)
 ***
 
-#### Does GUN have some form of ACL/access rights
+#### Does GUN have some form of ACL (access rights)
 
 Not yet. But you can add ACL yourself.
 If you want an example of how to implement ACL, check out this short demo video:
