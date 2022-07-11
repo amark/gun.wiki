@@ -17,6 +17,11 @@ Creates a new user and calls callback upon completion.
 user.create(alias, pass, cb, opt)
 ```
 
+#### Test to be removed
+
+Sample text here.
+
+
 ### Parameters
 
 `alias` (string) - Username or Alias which can be used to find a user. 
