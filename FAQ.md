@@ -19,9 +19,9 @@
 
 [How do subscriptions work?](#how-do-subscriptions-work)
 
-[How can I change a user password (SEA)](#how-can-i-change-a-user-password-sea)
+[How can I change a user password - SEA?](#how-can-i-change-a-user-password---sea)
 
-[Does GUN have some form of ACL (access rights)?](#does-gun-have-some-form-of-ACL-access-rights)
+[Does GUN have some form of ACL - access rights?](#does-gun-have-some-form-of-ACL---access-rights)
 
 [Can a lost password be recovered?](#can-a-lost-password-be-recovered)
 
@@ -154,7 +154,7 @@ To subscribe or not subscribe from data, does not mean, that the network will re
 [Back to Top](#faq)
 ***
 
-#### How can I change a user password (SEA)
+#### How can I change a user password - SEA
 
 ```javascript
 user.auth(alias, passphrase, callback, { change: 'new-pass-value' })
@@ -163,7 +163,7 @@ user.auth(alias, passphrase, callback, { change: 'new-pass-value' })
 [Back to Top](#faq)
 ***
 
-#### Does GUN have some form of ACL (access rights)
+#### Does GUN have some form of ACL - access rights
 
 Not yet. But you can add ACL yourself.
 If you want an example of how to implement ACL, check out this short demo video:
