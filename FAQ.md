@@ -7,7 +7,7 @@
 
 [How are conflicts handled?](#how-are-conflicts-handled)
 
-[How is GUN distributed / replicated across peers?](#how-is-gun-distributed--replicated-across-peers)
+[How is GUN distributed / replicated across peers?](#how-is-gun-distributed-replicated-across-peers)
 
 [What is the difference between Relay Peer and other Peers?](#what-is-the-difference-between-relay-peer-and-other-peers)
 
