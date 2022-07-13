@@ -19,7 +19,7 @@
 
 [How do subscriptions work?](#how-do-subscriptions-work)
 
-[How can I change a user password (SEA)?](#how-can-i-change-a-user-password-sea-)
+[How can I change a user password (SEA)?](#how-can-i-change-a-user-password-sea)
 
 [Does GUN have some form of ACL (access rights)?](#does-gun-have-some-form-of-ACL-access-rights)
 
