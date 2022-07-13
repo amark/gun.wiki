@@ -3,7 +3,7 @@
 
 [Is there a single graph across all users in the network?](#is-there-a-single-graph-across-all-users-in-the-network)
 
-[How do I delete data?](#how-do-I-delete-data)
+[How do I delete data?](#how-do-i-delete-data)
 
 [How are conflicts handled?](#how-are-conflicts-handled)
 
