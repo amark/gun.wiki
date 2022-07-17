@@ -13,7 +13,7 @@ react-native link
 
  > Make sure to check out [WebviewCrypto](https://github.com/webview-crypto/react-native-webview-crypto) instructions!
 
-If you **need any help**, contact @sirpy or @aethiop on [the chat](http://chat.gun.eco)!
+If you **need any help**, contact @adamblvck, @sirpy, or @aethiop on [the chat](http://chat.gun.eco)!
 
 Now in your app initiate GUN like so:
 
