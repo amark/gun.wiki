@@ -37,9 +37,9 @@ Yes, though I think the "fun" game is a better place for that, not the economic 
 
 Having half-a-year's worth of storyline is a lot tho, so I'm trying to figure out the best way to address this:
 
- + (A) intentionally rate-limit how many episodes they can play through per-day, such that it is maybe only 1 episode per day or week, then we only need 25ish episodes to hit half a year. This is my preferred approach because it helps create "habit forming" (checking back in on the website for new content) however requires getting an email to notify people of the new episode they can unlock, which understandably not everyone wants to provide.
+ + (A) intentionally rate-limit how many episodes they can play through per-day, such that it is maybe only 1 episode per day or week, then we only need 25ish episodes to hit half a year. This is my preferred approach because it helps create "habit forming" (reducing binge behavior, and making opening up the game be routine) however requires getting an email to notify people of the new episode they can unlock, which understandably not everyone wants to provide.
 
- + (B) The other approach is to let people binge, but this risks them leaving after being "done" (no retention).
+ + (B) The other approach is to let people binge, but this produces a very unhealthy consumer-only oriented mentality that would make things more demanding and stressful for makers. Possibly, to disincentive binging, they pay the creator to unlock episodes faster than the per-day/week limit? 
 
 Whatever, this matters a little less, cause eventually I'll fill it out with enough story/content of my own that either approach works
 and fortunately, as long as we have X number of episodes to start, the fact that the remaining ones aren't written yet will naturally force (A) to happen just like a real TV show :P. So for now I don't have another option other than they have to subscribe for notifications to be notified when *for reals* I actually finish the next episode. Anyways, after making content, things will probably get more clear on how to address retention.
