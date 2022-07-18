@@ -54,7 +54,7 @@ Yes. The [tweet](https://twitter.com/marknadal/status/1320847693971812352) again
 + Design tools that let you shape AI curves to generate art
 + An app that does crazy social/economic experiments: like what if FB let 1 random user play CEO for 1 week?
 
-Many of the episodes depend upon Meta Editor being completed or finished - the "game" I'm talking about is not just the experimental app, but also is the design tool itself!
+Many of the episodes depend upon the <s>Meta Editor</s> (this conversation happened before FB renamed itself, we'll rename the editor to just "THE") being completed or finished - the "game" I'm talking about is not just the experimental app, but also is the design tool itself!
 
 There are plenty of great tools out there (Figma, etc.) but unless it is Open Source and Web based, my philosophy is there inevitably needs to be a competing solution. The goal is not to be feature complete, the goal as far as the game/story is purely to build out each design tool feature enough to make a "passable" experience for the game & for ourselves to use in building the game.
 
@@ -76,7 +76,7 @@ Yeah - again, even asking for help and accepting help is scary for me, but I'm t
 
  > I will be happy to contribute although i can't be sure that I can be committed as I get busy.
 
-Cool, so then... if you saw my earlier post, we already have [working prototypes](https://youtu.be/_COBMx1Re3w?t=211) of Meta Editor including the Music Making tool (this demo here is about 5% of the features already built in the actual demo). However Meta Editor and the Music Maker are... still, woefully unfinished. But I was able to make a handful of cute songs of different styles - obviously it still has strong limits, but part of art is rolling with those punches in the meanwhile and still trying to create content that fits within the limits of those constraints without people being able to tell. Any progress - especially if others are willing to help - is hugely exciting for me.
+Cool, so then... if you saw my earlier post, we already have [working prototypes](https://youtu.be/_COBMx1Re3w?t=211) of THE editor including the THE music making tools (this demo here is about 5% of the features already built in the actual demo). However THE editor and the Music Maker are... still, woefully unfinished. But I was able to make a handful of cute songs of different styles - obviously it still has strong limits, but part of art is rolling with those punches in the meanwhile and still trying to create content that fits within the limits of those constraints without people being able to tell. Any progress - especially if others are willing to help - is hugely exciting for me.
 
 The "fun" game is a little more meandering... fluffy, entertainmenty, the adult game is more... well, abrupt, short, to the point, and doesn't have as much nonfiction story to it - it is almost... religious, "do this, do not do that" etc. And this is intentional (maybe it'll fail) in my attempt/process at explaining the ideal values I invision for humanity (maybe I'm wrong about my ideals, but... it is a whole lot more ethical than what exists today, so any progress is good here). And that circles back around to what I was saying about people can write their own games - I hope they are inspired to do so in the same "culture" as the values we establish from the first game they play in the main storyline. However I do intend for this game's story to be more blunt/straightforward with the values it teaches (Freeism, altruism, free-will, agency, compassion, empathy, anti-monopoly, decentralization, voluntaryism, etc. etc. etc.).
 
@@ -90,7 +90,7 @@ So if you watched the "Furball Forces" (the "fun" game) you'll see within just 5
 
  > Multiplayer will be cool.
 
-Yeah, so something that will be hard for anyone who wants to help me out in any or all of these creative directions is that I do not want to rely upon Unity/Unreal etc.
+Yeah, so something that will be hard for anyone who wants to help me out in any or all of these creative directions is that I want to make something like Epic's Unreal Nanite engine but that runs in the browser (probably impossible, but I'm [trying](https://www.youtube.com/watch?v=x7K0JqFGcsk).), and do not want to rely upon any commercial/proprietary system like Unity.
 
 I want to build our own engine - item 1 in the [tweet](https://twitter.com/marknadal/status/1320847693971812352), If I was not building infrastructure, I'd want to:
 
