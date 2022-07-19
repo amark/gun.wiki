@@ -101,9 +101,11 @@ I want to build our own engine - item 1 in the [tweet](https://twitter.com/markn
 I have a much more complicated series of explanation for why we should roll our own that I'm not gonna cover here, one of the things is taht even stuff like ThreeJS/BabylonJS (which are great), aren't able to do what I want done. Of course I'm potentially OK with using them to "polyfill" some of the graphics engine until we can do it ourselves, it is just that the problem is... polyfilling it with ThreeJS would require a ton of development/building time ourselves because it is not something ThreeJS/others really provide, so if we're going to build it we might as well do it with the simplest and lowest common denominator of tools (WebGL/GLSL, etc.) directly. But that is a distracted topic, so let me shut up on that about the "fun" game (for kids) and come back to this experimental game for adults:
 
 Same thing happened here, within just a couple pages of my text adventure, I'm already at the point where I need to teach people how to "code"
-and my goal isn't to teach people how to write real code or use Figma or photoshop etc., my goal is to teach them to use the tools we build within the game itself, which runs Meta Editor. So that way these things they build are "tweets/posts" that get synced thru GUN and are end-to-end encrypted for their friends to play using... Meta Editor itself, that they can then remix into their own games, etc.! The amount of external export/importing I'll support is probably (A) rich text (B) jpg/png/gif (C) mp4/webm, but most of these "posts/tweets" or "content/games" that are made in the system are going to be native to the game itself.
+and my goal isn't to teach people how to write real code or use Figma or photoshop etc., my goal is to teach them to use the tools we build within the game itself, which runs THE editor. So that way these things they build are "tweets/posts" that get synced thru GUN and are end-to-end encrypted for their friends to play using... THE editor itself, that they can then remix into their own games, etc.! The amount of external export/importing I'll support is probably (A) rich text (B) jpg/png/gif (C) mp4/webm, but most of these "posts/tweets" or "content/games" that are made in the system are going to be native to the game itself.
 
-If you're familiar with the http://Party.lol tool, that is what will be used for most of the "exporting" which is basically a way to encrypt or preview your post on all external platforms, but most of the time it'll either (A) link back to the game so it actually works (B) if people have the browser extension automatically run the game inline inside of Facebook/Twitter etc.
+All exported content will default to Open Source Creative Commons licenses. Businesses may not like this, so maybe we should support an option for them to switch from an Open Source license to a commercial proprietary license - but ironically, that "switch" feature should itself be proprietary, so they have to pay a monthly subscription to use it. Just like with the binge watching, this should help discourage people and incentivize more Open Source participation.
+
+If you're familiar with the http://Party.lol tool (now being upgraded to [SecureRender](https://twitter.com/securerender)], that is what will be used for most of the "exporting" which is basically a way to encrypt or preview your post on all external platforms, but most of the time it'll either (A) link back to the game so it actually works (B) if people have the browser extension automatically run the game inline inside of Facebook/Twitter etc.
 
  > So some of it will be stored in GUN and some as an html page?
 
@@ -111,23 +113,17 @@ Yes, all dynamic data will be stored in GUN, and including at some point, self-h
 
  > Seems interesting. GUN as static hosting.
 
-:D! If that takes 4 years, whatever, I'd still prioritize improving Meta Editor itself over that than being "purist" about GUN serving itself or not. The end impact of having self-hosted games with more features that leads to way more exciting content and usecases, is much more important than if GUN happens to self host its own bootstrapping. Self-hosting doesn't really create any real value add for anybody, it just is a bragging rights for ourself that doesn't serve any greater purpose.
+:D! If that takes 4 years, whatever, I'd still prioritize improving THE editor itself over that than being "purist" about GUN serving itself or not. The end impact of having self-hosted games with more features that leads to way more exciting content and usecases, is much more important than if GUN happens to self host its own bootstrapping. Self-hosting doesn't really create any real value add for anybody, it just is a bragging rights for ourself that doesn't serve any greater purpose.
 
-So to conclude, now that I've explained everything, my question and game for you is a a choose your own adventure itself for the next steps of what you want to help with?
+So to conclude, now that I've explained everything, my question and game for you is a choose your own adventure itself for the next steps - what do you want to help with? Help us create games of compassion? [Message me](https://twitter.com/marknadal)!
 
- > Music interests me. Where is the source code of meta editor? Do you use any library for music synthesis?
+ # THE
 
-Meta Editor source code is here https://github.com/amark/gun/blob/master/lib/meta.js however this will confuse you as it does not include any of the Music Maker features, because Meta Editor itself is "Meta", all the features to Meta Editor are themselves separate modules. So the ones relating to music were prototyped by @jussi who has his own coding platform that I'll just send you the link to his demo that is undocumented but has more features included, here: http://edide.xyz/musicmakers . I'll fill you in on first steps into the code in our next session (if you're willing). As much as possible I want to use our own ^ synth to create music, but obviously if we don't support a certain feature yet that is extremely complicated to build and it is absolutely required for an "initial first impression" to the game, then we'll cheat with Garage Band or other. But what I did with Furball Forces that was simpler, is I just literally just embeded an invisible youtube video with some fun songs :P, so that is an example realistically of closer hacks I'll do to shortcut things until we can do it properly via our own system.
+To learn more about the design philosophy behind THE prototype, check out this [article](https://hackernoon.com/if-i-could-create-worlds-yr1k3zoc).
 
-Its 7am here, I've been up all night... so I gotta run but I'm super super super excited (if you're willing) if you're up for helping continue building this. If so, next section I'll show you the 4 pages of (extremely) short content I have for the game already, introduce you to why I'm presenting those ideas as the games intro, and then you'll see where I got "stuck" in the next steps involving Meta Editor and therefore where in the code to start learning and hacking and building! :D
+ # Music
 
- > I am super excited to contribute.
-
-<3 <3 <3 <3
-
- > Do take rest and sleep!
-
-And you, dear reader, do you want to help us create games of compassion? [Message me](https://twitter.com/marknadal)!
+We need people who know how to do FFTs and work with browser Audio APIs!
 
  # Video
 
