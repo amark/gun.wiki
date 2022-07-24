@@ -13,7 +13,7 @@ react-native link
 
  > Make sure to check out [WebviewCrypto](https://github.com/webview-crypto/react-native-webview-crypto) instructions!
 
-If you **need any help**, contact @adamblvck, @sirpy, or @aethiop on [the chat](http://chat.gun.eco)!
+If you **need any help**, contact @adamblvck, @alterx, @sirpy, or @aethiop on [the chat](http://chat.gun.eco)!
 
 Now in your app initiate GUN like so:
 
@@ -37,7 +37,11 @@ To see a working example, check out [this repo](https://github.com/gooddollar/gu
 
 To change this, add a `android/gradle.properties` file with `AsyncStorage_db_size_in_MB=99`!
 
+Or you may want to try @alterx 's [Expo SQLite](https://github.com/alterx/gundb-expo-sqlite-adapter) adapter.
+
  # Tutorial
+
+@aethiop wrote a much nicer, in-depth, [tutorial](https://github.com/aethiop/jot) - check it out!
 
 We will show you how to build a mobile app version of the Hello World [example](https://gun.eco/docs/Hello-World) with live synchronization between the mobile and the web app.
 
