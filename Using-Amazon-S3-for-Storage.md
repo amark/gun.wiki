@@ -29,7 +29,9 @@ To enable S3 persistence in your pwa / app, follow these steps:
 | `AWS_ACCESS_KEY_ID`  | `paste your key here `  |
 | `AWS_S3_BUCKET`  | `paste bucket key here`  |
 | `AWS_SECRET_ACCESS_KEY`  | `paste secret here`  |
+| 'AWS_REGION' | 'paste your s3 region' |
 | `NPM_CONFIG_PRODUCTION` | `false` |
+
 
 6. Configure your gun instance in the following way:
 
