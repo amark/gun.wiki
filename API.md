@@ -111,7 +111,35 @@ Gun({
 })
 ```
 
+### Am I Connected? (Peer counting)
 
+There's currently no single method provisioned to quickly check whether you're connected, or to how many peers. However, you can retrieve gun's backend list of peers, and then filter the list on specific parameters (which might change as Gun is currently reaching an alchemical state of transmutation).
+
+```javascript
+const opt_peers = gun.back('opt.peers'); // get peers, as configured in the setup
+let connectedPeers = _.filter(Object.values(opt_peers), (peer) => {
+	return  peer
+		&& peer.wire
+		&& peer.wire.readyState === 1
+		&& peer.wire.OPEN === 1
+		&& peer.wire.constructor.name === 'WebSocket';
+});
+```
+The length of `connectedPeers` corresponds to the connected peers, which you can now use in your UI.
+
+### Reconnecting
+
+Here again, due to convoluted reasons which need high priority addressing, after going offline and then hopping back on, GUN doesn't reliably re-connect to its peers (unless you'd refresh the page/app). In some cases, the peers even get removed from the `opt.peers` list which we've accessed above to count connected peers.
+
+It's being debated how to approach this most reasonably. In the meantime you can trigger a reconnect by re-adding the peers to GUN's opt list using the following code:
+
+```javascript
+gun.opt({peers: ['http://server1.com/gun', 'http://server2.com/gun']}); // re-add peers to GUN-options
+
+gun.get('heartbeat').put("heartbeat") // optional: tell GUN to put something small, forcing GUN to establish connection, as GUN is lazy by nature to make it save on data transfer.
+```
+
+In the case of counting your peers using the previous example, after reconnecting you'll see the peer count go back up.
 
 ## <a name="put"></a>gun.put(data, callback)
 
