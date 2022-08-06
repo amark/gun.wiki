@@ -16,7 +16,7 @@
 * https://us-west.xerberus.net/gun
 * https://dletta.rig.airfaas.com/gun
 * https://e2eec.herokuapp.com/gun
-* https://gun-us.herokuapp.com/gun
+* gun-us.herokuapp.com/gun
 * https://www.raygun.live/gun
 * https://gun-sjc1.maddiex.wtf:443/gun
 
