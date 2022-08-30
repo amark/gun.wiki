@@ -18,6 +18,5 @@
 * https://e2eec.herokuapp.com/gun
 * https://gun-us.herokuapp.com/gun
 * https://www.raygun.live/gun
-* https://gun-sjc1.maddiex.wtf:443/gun
 
 #### The gun-relays repo may be used in your application to return & use these results: github.com/draeder/gun-relays
