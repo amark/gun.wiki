@@ -130,7 +130,7 @@ gun.get('alice').get('spouse').get('employer').get('employees').map().get('name'
 });
 ```
 
-Awesome, now run it all together: http://jsbin.com/webikepoxa/edit?js,console (Hit "Run", all logs except for the last one have been commented out).
+Awesome, now run it all together: https://jsbin.com/jururin/1/edit?js,console (Hit "Run", all logs except for the last one have been commented out).
 
 GUN is that easy! And it all syncs in realtime across devices when you connect to other peers! Imagine what you can build?
 
