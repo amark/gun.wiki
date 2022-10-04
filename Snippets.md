@@ -92,7 +92,7 @@ Summary:
 # Saving Arrays in Gun
 Gun does not allow saving arrays directly. Because of this, we have to turn arrays into indexed objects. Technically, they become objects but practically we can still use it as collections of items.
 
-In order to do achieve this, we need to functions. The function `getIndexedObjectFromArray` converts Arrays into something that Gun likes. The second one, `getArrayFromIndexedObject` turns them back into plain Arrays.
+In order to do achieve this, we need two functions. The function `getIndexedObjectFromArray` converts Arrays into something that Gun likes. The second one, `getArrayFromIndexedObject` turns them back into plain Arrays.
 ```javascript
 const getIndexedObjectFromArray = (arr) => {
   return arr.reduce((acc, item) => {
