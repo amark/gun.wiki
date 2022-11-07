@@ -3,7 +3,6 @@
 * https://shockblox-gun-server.herokuapp.com/gun
 * https://mg-gun-manhattan.herokuapp.com/gun
 * https://gunmeetingserver.herokuapp.com/gun
-* https://gun-eu.herokuapp.com/gun
 * https://gunjs.herokuapp.com/gun
 * https://myriad-gundb-relay-peer.herokuapp.com/gun
 * https://gun-armitro.herokuapp.com/
