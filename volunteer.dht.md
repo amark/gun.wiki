@@ -8,7 +8,6 @@
 * https://myriad-gundb-relay-peer.herokuapp.com/gun
 * https://gun-armitro.herokuapp.com/
 * https://fire-gun.herokuapp.com/gun
-* http://34.101.247.230:8765/gun
 * https://gun-sashimi.herokuapp.com/gun
 * https://gun-ams1.cl0vr.co:443/gun
 * https://gun-manhattan.herokuapp.com/gun
