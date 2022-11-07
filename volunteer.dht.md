@@ -1,5 +1,4 @@
 * https://relay.peer.ooo/gun
-* https://replicant.adamantium.online/gun
 * http://gun-matrix.herokuapp.com/gun
 * https://shockblox-gun-server.herokuapp.com/gun
 * https://mg-gun-manhattan.herokuapp.com/gun
