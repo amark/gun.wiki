@@ -26,7 +26,7 @@ https://www.facebook.com/BlockchainatBerkeley/videos/2006069823011271/ (starts a
 
 The actual whitepaper is hosted here:
 
-https://storage.googleapis.com/memphis/939ad570735644f9ac4d0e98325a15741620341827734.pdf
+https://web.archive.org/web/20190129194522/http://web.stanford.edu/~nadal/A-Decentralized-Data-Synchronization-Protocol.pdf
 
 However, we will be moving it to our new website when we launch it and officially hosting it there for future reference.
 
