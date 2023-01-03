@@ -16,7 +16,7 @@ this is good for setting up a pool of relay servers that the community can utili
 4. add or update security list to allow http/https traffic (ports 80 and 443), screenshot below
 5. generate free certificates with letsencrypt / certbot
 > - install certbot `sudo snap install certbot --classic`
-> - generate certificates with a regular dns name or the free one by `nip.io` `sudo certbot certonly --standalone -d 129.153.63.74.nip.io
+> - generate certificates with a regular dns name or the free one by `nip.io` `sudo certbot certonly --standalone -d 129.153.63.74.nip.io`
 > - should have certificates in filesystem `/etc/letsencrypt/live`
 6. run the relay with podman (docker)
 > - install podman `sudo apt install podman`
