@@ -133,7 +133,7 @@ ENDF
 9. notes: 29.153.59.37 is the ip address of my vm, replace with yours
 
 ## Reference - container image
-### docker.io/lospringliu/gun-js-relay
+### docker://docker.io/lospringliu/gun-js-relay
 * supports both amd64 and arm64 architectures
 * supports `http` protocol (testing/ingress) or `https` protocol [HTTPS, HTTPS_KEY, HTTPS_CERT]
 * supports relay only or persist locally [RELAY_ONLY]
