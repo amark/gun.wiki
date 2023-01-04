@@ -70,6 +70,7 @@ ENDF
 7. create gun relay deployment and service
 ```sh
 microk8s kubectl create -f- << ENDF
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -111,6 +112,7 @@ spec:
       schedulerName: default-scheduler
       securityContext: {}
       terminationGracePeriodSeconds: 30
+---
 apiVersion: v1
 kind: Service
 metadata:
