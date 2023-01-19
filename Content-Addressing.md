@@ -1,1 +1,1 @@
-"Frozen" will be the official naming for content-addressed or hashed data. You will find their docs [here](../Frozen).
+"Frozen" will be the official naming for content-addressed or hashed data. You will find their docs [here](../docs/Frozen).
