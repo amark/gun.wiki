@@ -11,10 +11,8 @@
 ##### He writes me prototypes and POCs, and i just modify them myself.
 ##### It makes everything soo much easier. It's perfect for checking ideas right away. [See for yourself](https://www.youtube.com/watch?v=ng438SIXyW4&t=100s)
 <br>
-
-Browser: https://openai.com/blog/chatgpt/ <br>
+Browser: https://openai.com/blog/chatgpt/<br>
 Desktop App (Win, Mac, Linux) https://github.com/lencx/ChatGPT (installables under releases)<br>
-
 <br>
 
 ##### GunJS can be explained as a decentralized alternative to cloud-based services like Dropbox and Firebase. Both Dropbox and Firebase provide cloud-based storage and synchronization of data, but with GunJS, the data is stored and synchronized across a decentralized network of peers, rather than relying on a central server. In this setup, each user's device acts as a node in the network, storing a copy of the data and making it available to other nodes. This means that data is always accessible, even if one node goes offline, because it can be retrieved from another node. GunJS also provides real-time synchronization, ensuring that all nodes in the network have the latest version of the data, similar to Dropbox and Firebase, but with the added benefits of improved security and privacy, as data is not controlled by a central authority. Additionally, GunJS allows for peer-to-peer data sharing, enabling users to directly exchange data without having to go through a central server. This makes it a flexible and scalable solution for real-time data storage and synchronization, similar to Firebase, but with a decentralized approach.<br>
@@ -67,12 +65,6 @@ Desktop App (Win, Mac, Linux) https://github.com/lencx/ChatGPT (installables und
 ### https://github.com/antelle/argon2-browser
 #### Argon2 library compiled for browser runtime
 
-### https://github.com/emn178/js-sha3
-#### A simple SHA-3 / Keccak hash function for JavaScript supports UTF-8 encoding.
-
-### https://github.com/brix/crypto-js
-#### JavaScript library of crypto standards.
-
 ### https://github.com/ai/nanoid
 #### A tiny (130 bytes), secure, URL-friendly, unique string ID generator for JavaScript
  
@@ -101,5 +93,41 @@ Desktop App (Win, Mac, Linux) https://github.com/lencx/ChatGPT (installables und
 ### The ```.on(graphname)``` subscribes to the GUN graph. Everything's new to the graph will automatically be rendered on the globe. Both local storage graph and/or relay graph changes!
 <br>
 
+# Spaces
+
+##### GUN supports more than just key/value pairs, it is a graph database that can store SQL-like tables, JSON-like documents, files and livestreaming video, plus relational and hypergraph data!
+##### Beware! Anyone can edit the data by default - to fix this, we have to use the User system. GUN is a universal graph which has 3 logical "spaces" protected by SEA:
+<br>
+
+## Public Space - ```.get(graphname).put(data)```
+### Anyone can add, change, or remove data from here. Think of it as a giant wiki.
+##### Note: Some data here may be encrypted such that the content stays secret, but it can always be overwritten. Imagine in real life someone hides a prize in a vault at the beach: Once it is found it may be damaged or moved, but only a person who knows the key can unlock it.
+<br>
+
+## User Space - ```user.get(graphname).put(data)```
+### This data can only be be changed, added or removed, by the owner. The data can be either private or publicly readable.
+##### Note: Data is cryptographically owned by the user, there is no "app admin" or "website owner", this may change how you build apps but it guarantees better safety. Owners can authorize or give other users permission to edit the owner's data. Again, the owner does this, not the app developer or database admin.
+<br>
+
+## Frozen Space
+### This data cannot be changed or removed, only added to. Nobody owns this data.
+##### Note: If nobody stores the data it may be forgotten, if the peers that store it are offline the data may not be found until they are online again. This is true of data in any space though.
+<br>
+
+![image](https://user-images.githubusercontent.com/67427045/216159085-d90bd35e-8b6b-421d-8e7e-5a3f4a1ae365.png)<br>
+<br><br>
+
 # SEA - Security, Encryption, & Authorization
-https://gun.eco/docs/SEA
+### https://gun.eco/docs/SEA
+<br>
+
+## Sign-up, login, authentication, session management, and log-out
+### When a user signs up, the signup function creates a new user account with the given username and password. When a user logs in, the login function authenticates the user with the given username and password. When a user is authenticated, they are able to access their session data through the user object. The logout function logs the user out of their session.
+<br>
+
+![image](https://user-images.githubusercontent.com/67427045/216167021-18b9e79b-8b47-4e41-8d79-7060c0dd2fed.png)
+<br><br>
+
+## Store data encrypted to User Space
+### This code encrypts the text 'secret text' with the user's public key using the Gun.SEA.encrypt method. The encrypted text is then stored in the user's private space using the gun.user().get('encryptedText').put(encryptedText) method. NOTE: We need an authenticated (logged-in) user for this code to work.
+![image](https://user-images.githubusercontent.com/67427045/216165080-53222ac5-ee5a-49a1-9704-e506366a1b25.png)
