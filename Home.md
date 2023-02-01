@@ -11,7 +11,7 @@ Please feel free to improve the docs itself, we need contributions!
 
 ## General
 
-[**GUN STARTER KIT + QUICKSTART INSTRUCTIONS**](https://github.com/amark/gun/wiki/GunJS-Starterkit---Quickstart)<br>
+[**GUN STARTER KIT + QUICKSTART INSTRUCTIONS + ARTIFICIAL INTELLIGENCE PAIR PROGRAMMING**](https://github.com/amark/gun/wiki/GunJS-Starterkit---Quickstart)<br>
 
 **INSTALLATION:** https://github.com/amark/gun/wiki/Installation<br>
 **API:** https://gun.eco/docs/API<br>
