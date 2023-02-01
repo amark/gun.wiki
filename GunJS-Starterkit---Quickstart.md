@@ -1,4 +1,3 @@
-# GUNJS-Starterkit + Quickstart
 #### A collection of tools you need to run a local-first, decentralized graph database.
 <br>
 
