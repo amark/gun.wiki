@@ -11,6 +11,8 @@ Please feel free to improve the docs itself, we need contributions!
 
 ## General
 
+[**GUN STARTER KIT + QUICKSTART INSTRUCTIONS**](https://github.com/worldpeaceenginelabs/GUNJS-STARTERKIT-QUICKSTART/blob/main/README.md)<br>
+
 **INSTALLATION:** https://github.com/amark/gun/wiki/Installation<br>
 **API:** https://gun.eco/docs/API<br>
 <br>
