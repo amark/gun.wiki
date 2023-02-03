@@ -31,6 +31,7 @@ Please feel free to improve the docs itself, we need contributions!
 
 ## Svelte
 
+**Building a Decentralized Chat App using GUN.js and Svelte(2022)** https://dev.to/envoy_/building-a-decentralized-chat-app-using-gunjs-and-svelte-29h6<br>
 **Svelte Tutorial** https://github.com/amark/gun/wiki/Svelte<br>
 **Svelte Video Tutorial** https://youtu.be/J5x3OMXjgMc<br><br>
 
