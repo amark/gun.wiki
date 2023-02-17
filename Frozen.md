@@ -52,7 +52,7 @@ You may want your users to create immutable links to their private mutable nodes
 ```javascript
 // Logged in user writes a message in his signed graph. Notice, it should be an object in order to have a soul
 gun.user().get('messages').set({text:'hello'}).on(async data => {
-    let soul = Gun.node.soul(data)
+    let soul = data._["#"]
     let hash = await SEA.work(soul, null, null,{name:'SHA-256'})
     gun.get('#messages').get(hash).put(soul)  // User puts a hashed soul of the message in a public content-addressed node
 })
