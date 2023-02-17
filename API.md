@@ -1061,7 +1061,7 @@ Returns true if `data` is a gun node, otherwise false.
 
 ## Gun.node.soul(data) 
 
-**Deprecated!** It was used to return `data`'s `gun` ID. Use `data._.["#"]` instead. NOTE! It works only if received data is an object, not a primitive value.
+**Deprecated!** It was used to return `data`'s `gun` ID. Use `data._["#"]` instead. NOTE! It works only if received data is an object, not a primitive value.
 
 ```js
 gun.get('test').get('node').put({text:'hello'})
