@@ -158,7 +158,7 @@
 ##### Note: If nobody stores the data it may be forgotten, if the peers that store it are offline the data may not be found until they are online again. This is true of data in any space though.<br><br>
 
 ### Content Addressing (general explainer)
-![image](https://user-images.githubusercontent.com/67427045/219853154-14ccf5b3-a924-43f7-93f1-eda76df163ee.png)
+![image](https://user-images.githubusercontent.com/67427045/219853021-062d9d2e-df96-4ad3-9094-43e0270d9d98.png)
 
 ##### When data is added to a hash space, its contents are hashed using a cryptographic algorithm, producing a unique hash value. This hash value is then appended to the location in the content ID space where the data is being added.
 
@@ -196,6 +196,60 @@ gun.user().get('messages').set({text:'hello'}).on(async data => { //store messag
 gun.get('#messages').map().on(data=> {
     gun.get(data).once((d=>console.log(d))) // {text:'hello'} 
 })
+```
+<br>
+
+### Immutable links to mutable user content with data from variable
+###### Content-addressed post
+
+##### Storing data
+```javascript
+function onSubmit{
+// Logged in user stores a post in his signed graph. Notice, it should be an object in order to have a soul
+let data = {name: 'Alex', city: 'New York', description: 'blabla', zoomLink: 'https://zoom.us/5sdf4w', long: '50.00', lat: '14.0'}
+
+gun.user(user.is).get('post1').put(data).on(async data => { //store message in User Space then...
+    let soul = data._["#"] // gets us the Soul of the just stored node
+    let hash = await SEA.work(soul, null, null,{name:'SHA-256'}) // gets us the hash of the above data
+    gun.get('#post1').get(hash).put(soul)  // User puts a hashed soul of post1 in a public content-addressed node
+})}
+```
+
+##### Fetching data
+```javascript
+// Others can read the post later with the soul
+gun.get('#post1').map().on()
+```
+<br>
+
+### Immutable links to mutable user content with [SEA.certify](https://gun.eco/docs/SEA.certify)
+###### Content-addressed post, other users can react to our post (user.is and user(123) are the same in example)
+
+##### Storing data
+```javascript
+function onSubmit{
+// Logged in user(123) stores a post in his signed graph. Notice, it should be an object in order to have a soul
+let data = {name: 'Alex', city: 'New York', description: 'blabla', zoomLink: 'https://zoom.us/5sdf4w', long: '50.00', lat: '14.0'}
+
+gun.user(user.is).get('post1').put(data).on(async data => { //store message in User Space of user(123) then...
+    let soul = data._["#"] // gets us the Soul of the just stored node
+    let hash = await SEA.work(soul, null, null,{name:'SHA-256'}) // gets us the hash of the above data
+    let certificate = await SEA.certify("*", {"*": "interestedpost1", "+": "*"}, user._.sea); // let users write into User Space of the post issuer. (user.is/user(123))
+    gun.get('#post1').get(hash).put(soul, {opt: {cert: certificate}})  // User puts a hashed soul of post1 in a public content-addressed node
+})}
+```
+
+##### Fetching data
+```javascript
+// Others can read the post later with the soul
+gun.get('#post1').map().on()
+```
+
+##### Now we have a content-addressed post and users will store their interest or participation in the user space of the post issuer/publisher. (user(123))
+
+```javascript
+gun.user(123)
+.get(interestedpost1).put({pubkey: {user.is}, interested: true/false}, {opt: {cert: certificate}})
 ```
 <br>
 
