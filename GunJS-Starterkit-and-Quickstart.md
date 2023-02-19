@@ -257,7 +257,7 @@ gun.user(123)
 
 # Comparing the graph structure to a folder system
 
-![image](https://user-images.githubusercontent.com/67427045/219680043-de1cf0ee-ff0b-4f7a-9726-a58966197ca5.png)
+![image](https://user-images.githubusercontent.com/67427045/219963193-117af816-3cf2-48a0-9a1a-59cb4226f271.png)
 <br><br>
 
 ### Allowed types
