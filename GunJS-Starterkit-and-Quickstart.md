@@ -22,6 +22,7 @@
 
 **Browser:** https://openai.com/blog/chatgpt/ <br>
 **Desktop App (Win, Mac, Linux)** https://github.com/lencx/ChatGPT (installables at releases) <br>
+**NEW! Supertools** https://supertools.therundown.ai All available AI Tools on one page (with filter options)
 <br>
 
 # What is GunJS?
