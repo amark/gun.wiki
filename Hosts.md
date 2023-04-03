@@ -5,4 +5,6 @@ Since Heroku kicked Open Source projects off the free plan, here are a list of t
  - OVH had a $6/mo unmetered 250mbps server.
  - tnahosting.net possibly
 
+Check out https://lowendbox.com/ for other potential options.
+
 I feel like I am missing a few we found before. Any 
