@@ -1,4 +1,4 @@
-We're going to build a P2P dApp! This tutorial assumes you have moderate web development experience (don't? Check out our [beginner's guide](./Learn-Code)!), and will walk you through each step.
+We're going to build a P2P dApp! This tutorial assumes you have moderate web development experience (Don't have any experience? Check out our [beginner's guide](./Learn-Code)!), and will walk you through each step.
 
 Let's start with some basic HTML, to create a multi-user public todo app:
 
@@ -55,7 +55,7 @@ For security purposes, we recommend you include these dependencies with your app
 
 ### What about require, import, etc.?
 
-What about `require` and minified bundles? Yupe, you can do that too! Just follow the [instructions](./Installation). For sake of simplicity and accessibility, this article uses the most-common-denominator of tools. Any developer with advanced experience should be able to easily follow along and independently switch from plain script tags into ES6 syntax. However, any developer that does not understand how script tags work, needs to re-learn the basics.
+What about `require` and minified bundles? Yup, you can do that too! Just follow the [instructions](./Installation). For sake of simplicity and accessibility, this article uses the most-common-denominator of tools. Any developer with advanced experience should be able to easily follow along and independently switch from plain script tags into ES6 syntax. However, any developer that does not understand how script tags work, needs to re-learn the basics.
 
 ### What is RTC, SEA, etc.?
 
@@ -227,7 +227,7 @@ So first up, we need to handle the item form's submission. Replace `/* 1 */` wit
 
 `user.is` will be falsy if the user is not logged in. You could use this to then redirect users to a login screen.
 
-If we are logged in, then `user.get('said').set(data)` adds an item to a table inside the `'said'` document on the `user` graph. Yupe, GUN can easily handle multi-model, key/value, and all! See the [Crash Course](./Crash-Course) for more examples.
+If we are logged in, then `user.get('said').set(data)` adds an item to a table inside the `'said'` document on the `user` graph. Yup, GUN can easily handle multi-model, key/value, and all! See the [Crash Course](./Crash-Course) for more examples.
 
 Now, we want these items to actually display in the UI. So paste this jQuery juice into `/* 2 */`:
 
@@ -307,7 +307,7 @@ Now **you** can use this as a template to build the dApp of your dreams! Or chec
 
 ### But wait, what if I want items private, have permissions, or have an ACL?
 
-Yupe, that is possible too! We'll be adding a [`user`](./User) method for it, but for now you'll need to use [SEA](./SEA) directly. Here is a [video demo](https://youtu.be/ZiELAFqNSLQ) of it working in action, 1:1 or even in [groups](https://gun.eco/docs/Cartoon-Cryptography#privacy)!
+Yup, that is possible too! We'll be adding a [`user`](./User) method for it, but for now you'll need to use [SEA](./SEA) directly. Here is a [video demo](https://youtu.be/ZiELAFqNSLQ) of it working in action, 1:1 or even in [groups](https://gun.eco/docs/Cartoon-Cryptography#privacy)!
 
 ### How can I search for other users or find things?
 
