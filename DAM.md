@@ -38,6 +38,37 @@ Object.keys(peers).forEach(id => mesh.bye(id)); // if this doesn't work, please 
  ### Neighbor Messages
 
 From chat: yeah, DAM has a feature for this... you'll find it on var dam = gun.back('opt.mesh'); then you can send messages via gun's internal event emitter if you know how, or mesh.say({dam: 'myModule', ...}) for all (directly) connected peers or optionally ...}, peer) to specific peer. NOW IT IS IMPORTANT, to make sure message stays within those neighbors (not rebroadcast) you add a dam.hear.myModule = function(msg, peer){} which will only get called for dammed 'myModule' messages (dam will restrict messages from escaping). I use this system to create a shared state machine between connected peers, so they can send short lived messages/protocol/handshakes that may change/influence how the rest of their communications is processed. For instance, if anybody watches the gun socket network tab, you'll see the ~first 2 messages are the peers using DAM to handshake a peer ID, this is because the GUN layer does not assume network, network topology, peer, or require peers to be identifiable (the sync algorithm could work with a bunch of blindfolded people in a room who stay anonymous), however IF we are willing to identify ourselves, DAM can create significant optimizations compared to the brute force approach.
+```javascript
+var gun = Gun('http://localhost:8765/gun'); // Connect to a local peer
+var mesh = gun.back('opt.mesh'); // DAM
+// Send a message to all nodes.
+mesh.say({ nodeCommand: 'countMyCats'});
+```
+```javascript
+// On other Nodes
+const Gun = require('gun')
+Gun.on('opt', function (context) {
+	// console.log('gun opt event')
+	if (context.once) {
+		return
+	}
+	// Pass to subsequent opt handlers
+	this.to.next(context)
+
+
+	// Check all incoming traffic
+	context.on('in', function (msg) {
+		//console.log( 'gun.in', msg )
+		this.to.next(msg)
+
+		// check message for valid command
+		if (msg.nodeCommand  && msg.nodeCommand === 'countMyCats') {
+                   // jobs.countMyCats()
+		}
+	})
+	
+})
+```
 
 See this [dWeb Podcast](https://anchor.fm/dweb/episodes/Data-Dimensions--DAM-Networking--Kanban--Single-Sessions--In-Memory-e592v6) episode for a code walkthrough of DAM's algorithm.
 
