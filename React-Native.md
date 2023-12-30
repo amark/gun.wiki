@@ -1,5 +1,7 @@
 _this is tested on windows host , building for android_
 
+[ExpoGo Support Found here](./ExpoGo) 
+
 # prereqs:
   * some expierence using gun and sea
   * node_version 16
