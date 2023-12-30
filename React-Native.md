@@ -64,8 +64,9 @@ export default function App() {
 
 ```
 
-# whats just happened?
+# what just happened?
+
 the above should output the current logged in user in the console..  that's it .. noting in the the app is displayed.
 
-#whats nest?
+# what's nest?
 this documentation is new,  so check the old one [React-Native-Example](./React-Native-Example)
