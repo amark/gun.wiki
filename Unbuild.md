@@ -57,3 +57,16 @@ __The Problem__ is in the `./lib` folder.  The source files in `./lib` uses  `re
 
 __The Fix__ is to "over-write" the `./gun.js` file after unbuild execution. with `module.exports = require("./src/index");` doing this will loop back into the `unbuild-source` directory instead of using the `prebuild-source` file.
 
+Auto Post Unbuild Process
+------------
+
+The community provided a solution for doing the unbuild process during the `npm install` process.
+
+```
+npm install github:bmatusiak/gun-unbuild
+```
+
+By adding this module to the same package that installs gun, will run the unbuild process on `npm install` .
+
+* this will also re-minify/uglify  `gun.js` to `gun.min.js`
+* does not _currently_ "over-write" the `./gun.js` file after unbuild execution. 
