@@ -76,6 +76,8 @@ var gun = Gun({peers: ['http://localhost:8765/gun', 'http://gun-manhattan.heroku
    - `options.uuid` allows you to override the default 24 random alphanumeric soul generator with
       your own function.
 
+   - `option.web` allows to define a web socket server to which web pages can connect. This is can be used for Gun instances running as a Node server to provide access for web page clients under http://domainname/gun.
+
    - `options['module name']` allows you to pass options to a 3rd party module. Their project README
      will likely list the exposed options.
      [Here is a list of such modules...](https://github.com/amark/gun/wiki/Modules)
@@ -110,6 +112,20 @@ Gun({
   uuid: function () {...}
 })
 ```
+
+Start web socket server
+~~~javascript
+    const server = createServer()
+    const host = 'localhost'
+    const port = 9999
+    const gun = Gun({web: server});
+
+    server.listen(port, () => {
+        console.info(
+            'Gun server started on port ' + port + ' with /gun',
+        )
+    })
+~~~
 
 ### Am I Connected? (Peer counting)
 
