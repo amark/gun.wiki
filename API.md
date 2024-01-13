@@ -305,7 +305,7 @@ It takes two parameters:
 You will usually be using [gun.on](#-a-name-on-a-gun-on-callback-option-) or [gun.once](#-a-name-once-a-gun-once-callback-option-) to actually retrieve your data, not this `callback` (it is intended for more low level control, for module and extensions).
 
 ### Key
-The `key` is the ID or property name of the data that you saved from earlier (or that will be saved later).
+The `key` is the ID or property name of the data that you saved from earlier (or that will be saved later). It can also be a [Lex expression](https://gun.eco/docs/RAD#lex) allowing to filter, limit and paginate results.
 
 > Note that if you use `.put` at any depth after a `get` it first reads the data and then writes, merging the data as a partial update.
 
