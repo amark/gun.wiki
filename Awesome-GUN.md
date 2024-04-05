@@ -2,7 +2,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > [GUN](https://github.com/amark/gun) is a realtime, decentralized, offline-first, graph protocol to sync the web.
+**Guide Last Updated**: 4/5/2024; _Added Gustav's Guide, Bullet-Catcher, Gun-Vue again, Oshu-Gun, Buns And Guns, new Gun Azure Adapter_
 
+- [GUN Guides](
 - [Apps](#apps)
 - [Plugins / Helpers](#plugins--helpers)
 - [Framework Integrations](#framework-integrations)
@@ -11,6 +13,23 @@
 - [Deployment](#deployment)
 
 ---
+
+## GUN Guides
+### Written Guides
+- [Gustav Corpus' take: Decentralized Database Mastery: A Unified Guide from Basics to Advanced with gunDB](https://gustavcorpas.medium.com/a-beginners-guide-to-decentralized-database-programming-with-gundb-c009d77207ad) - Series Began, Jan 5th 2024; Intro to GUN, Graph Nodes, and Decentralized Systems
+### Alternate Javascript Engine
+- [BUNS and GUNS by JamesGibson14](https://github.com/jamesgibson14/bunsAndGuns) [James Gibson](https://github.com/jamesgibson14/)'s use of BUN for JS Runtime for GUN
+### Permissions Systems
+- [Bullet Catcher by zrrzzt](https://github.com/zrrrzzt/bullet-catcher); By [Geir Gåsodden](https://github.com/zrrrzzt) "Restrict Put on GUN"; Create an inline reject/accept policy framework for changes to GUN DB Graphs, outside of Certificates (see Gustav's guide)
+- [Gun-Restrict by zrrzzt](https://github.com/zrrrzzt/gun-restrict-examples) by [Geir Gåsodden](https://github.com/zrrrzzt), Run GUN server with three methods of access: to GUN server directly, Authenticated Service Port, and Public Service Port
+### Framework Implementation Libraries
+- See _*Gun-vue*_, as demonstration and Vue framework library; lower in [Framework Implementations](#framework-implementations)
+### Multi-Videoconferencing
+- See [Meething](https://github.com/meething/meething), a [multi-user online conference software] (https://meething.space/) [implementing GUN as NAT Relay, Database, and Network](https://github.com/meething), thanks to a [coalition of work and gifts/grants](https://github.com/meething/meething/blob/master/README.md).
+### Alternate Networking Socket Protocols
+- [Dletta's](https://github.com/Dletta) [DHT-Proxy](https://github.com/Dletta/dht-proxy) for GUN, allowing GUN nodes and peers to find each other over DHT versus NAT-relaying through a GUN relay service. And [Johannes Valbjørn](https://github.com/sloev)'s [gun_torrent_signaling](https://github.com/sloev/gundb_torrent_signalling) signaling based on Dletta's work.
+- [Oshu-Gun](#apps) is a service that implements a POP-like mail server. It and other service protocols are listed in the [Apps](#apps) section and [Plugins / Helpers](#plugins--helpers) section below.
+
 
 ## Apps
 - [splitio](https://github.com/cryptoboid/splitio) [demo](https://splitio.vercel.app/)
@@ -74,6 +93,12 @@
   - Distributed manufacture and blueprint sharing. ~ By [Antony Perillo](https://github.com/ixnay-main)
 - [Agregore](https://github.com/AgregoreWeb/agregore-browser)
   - a p2p web browser that uses gundb along with other p2p protocols. ~ By [RangerMauve](https://github.com/RangerMauve)
+- [Oshu-gun](https://github.com/dweorh/oshu)
+  - a POP-like mail system, [supporting invitation and group chat links](https://www.oshu-gun.com/)
+- [gun-overlays](https://github.com/filiphanes/gun-overlays)
+  - Livestreaming Overlay along with Admin Interface, ala other broadcasting software controllers
+
+
 
 ## Plugins / Helpers
 
@@ -215,6 +240,9 @@ Micro-framework for building Gun adapters ~ By [sjones6](https://github.com/sjon
 
  - [gun-adapter-perf](https://github.com/sjones6/gun-adapter-perf)
 https://github.com/sjones6/gun-adapter-perf ~ By [sjones6](https://github.com/sjones6)
+
+ - [gun-azure](https://github.com/amark/gun/pull/1366) Microsoft Azure GUN Storage Plugin ~ By [ironic833](https://github.com/ironic833)
+
  
 
 ## Examples
