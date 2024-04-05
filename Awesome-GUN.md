@@ -25,7 +25,7 @@
 ### Framework Implementation Libraries
 - See _*Gun-vue*_, as demonstration and Vue framework library; lower in [Framework Implementations](#framework-implementations)
 ### Multi-Videoconferencing
-- See [Meething](https://github.com/meething/meething), a [multi-user online conference software] (https://meething.space/) [implementing GUN as NAT Relay, Database, and Network](https://github.com/meething), thanks to a [coalition of work and gifts/grants](https://github.com/meething/meething/blob/master/README.md).
+- See [Meething](https://github.com/meething/meething), a [multi-user online conference software](https://meething.space/) [implementing GUN as NAT Relay, Database, and Network](https://github.com/meething), thanks to a [coalition of work and gifts/grants](https://github.com/meething/meething/blob/master/README.md).
 ### Alternate Networking Socket Protocols
 - [Dletta's](https://github.com/Dletta) [DHT-Proxy](https://github.com/Dletta/dht-proxy) for GUN, allowing GUN nodes and peers to find each other over DHT versus NAT-relaying through a GUN relay service. And [Johannes Valbjørn](https://github.com/sloev)'s [gun_torrent_signaling](https://github.com/sloev/gundb_torrent_signalling) signaling based on Dletta's work.
 - [Oshu-Gun](#apps) is a service that implements a POP-like mail server. It and other service protocols are listed in the [Apps](#apps) section and [Plugins / Helpers](#plugins--helpers) section below.
