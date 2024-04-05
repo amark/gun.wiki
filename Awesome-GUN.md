@@ -4,7 +4,7 @@
 > [GUN](https://github.com/amark/gun) is a realtime, decentralized, offline-first, graph protocol to sync the web.
 **Guide Last Updated**: 4/5/2024; _Added Gustav's Guide, Bullet-Catcher, Gun-Vue again, Oshu-Gun, Buns And Guns, new Gun Azure Adapter_
 
-- [GUN Guides](
+- [GUN Guides](#gun-guides)
 - [Apps](#apps)
 - [Plugins / Helpers](#plugins--helpers)
 - [Framework Integrations](#framework-integrations)
