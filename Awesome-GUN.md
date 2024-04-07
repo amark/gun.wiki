@@ -16,7 +16,7 @@
 
 ## GUN Guides
 ### Written Guides
-- [Gustav Corpus' take: Decentralized Database Mastery: A Unified Guide from Basics to Advanced with gunDB](https://gustavcorpas.medium.com/a-beginners-guide-to-decentralized-database-programming-with-gundb-c009d77207ad) - Series Began, Jan 5th 2024; Intro to GUN, Graph Nodes, and Decentralized Systems
+- [Gustav Corpas' take: Decentralized Database Mastery: A Unified Guide from Basics to Advanced with gunDB](https://gustavcorpas.medium.com/a-beginners-guide-to-decentralized-database-programming-with-gundb-c009d77207ad) - Series Began, Jan 5th 2024; Intro to GUN, Graph Nodes, and Decentralized Systems
 ### Alternate Javascript Engine
 - [BUNS and GUNS by JamesGibson14](https://github.com/jamesgibson14/bunsAndGuns) [James Gibson](https://github.com/jamesgibson14/)'s use of BUN for JS Runtime for GUN
 ### Permissions Systems
