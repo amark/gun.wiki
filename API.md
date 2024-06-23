@@ -61,9 +61,12 @@ var gun = Gun(options)
 
  - passing a URL `string` creates the above local datastore that also tries to sync with the URL.
 
-   - or you can pass in an `array` of URLs to sync with multiple peers within the options object. An array alone is not valid. e.g.
+   - or you can pass in an `array` of URLs to sync with multiple peers within the options object. An array alone is also valid. e.g.
 ```javascript
 var gun = Gun({peers: ['http://localhost:8765/gun', 'http://gun-manhattan.herokuapp.com/gun']})
+```
+```javascript
+var gun = Gun(['http://localhost:8765/gun', 'http://gun-manhattan.herokuapp.com/gun'])
 ```
  - the previous options are actually aggregated into an `object`, which you can pass in yourself.
 
@@ -152,7 +155,7 @@ It's being debated how to approach this most reasonably. In the meantime you can
 ```javascript
 gun.opt({peers: ['http://server1.com/gun', 'http://server2.com/gun']}); // re-add peers to GUN-options
 
-gun.get('heartbeat').put("heartbeat") // optional: tell GUN to put something small, forcing GUN to establish connection, as GUN is lazy by nature to make it save on data transfer.
+gun.get('key').get('heartbeat').put('heartbeat') // optional: tell GUN to put something small, forcing GUN to establish connection, as GUN is lazy by nature to make it save on data transfer. necessary for receiving missing on() events.
 ```
 
 In the case of counting your peers using the previous example, after reconnecting you'll see the peer count go back up.
