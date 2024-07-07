@@ -32,6 +32,8 @@
 
 
 ## Apps
+- [live-loc](https://github.com/isitraghav/live-loc) [demo](https://live-loc.vercel.app/)
+  - A decentralized live location sharing and navigation platform ~ By [Raghav Yadav](https://github.com/isitraghav)
 - [splitio](https://github.com/cryptoboid/splitio) [demo](https://splitio.vercel.app/)
   - A decentralized, p2p, e2ee, splitwise clone (bill splitting / expense-sharing webapp)
 - [readthis.space](https://github.com/thrownness/readthis.space) [demo](https://readthis.space/)
