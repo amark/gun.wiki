@@ -99,7 +99,8 @@
   - a POP-like mail system, [supporting invitation and group chat links](https://www.oshu-gun.com/)
 - [gun-overlays](https://github.com/filiphanes/gun-overlays)
   - Livestreaming Overlay along with Admin Interface, ala other broadcasting software controllers
-
+- [CIFNEW](https://github.com/SystemdSailor/CIFNEW)
+  - Decentralized Career Information For NewFish, a decentralized career information sharing application.
 
 
 ## Plugins / Helpers
