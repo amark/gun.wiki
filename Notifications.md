@@ -2,6 +2,20 @@ Notifications still pose a problem for decentralized applications because Google
 
 ServiceWorkers can (last time we tested) do a notification up to about 15 minutes past app tab focus.
 
+Here is an alternative approach and solution, but **please do not use it until** you've read this full document (which if you do, please reach out to us on chat to help! We need it.) 
+
+# API
+
+Example:
+
+```
+gun.back('opt.mesh').say({dam: 'tag', email: 'user@to.notify', src: 'https:// static.page/app.html#notifications'});
+```
+
+_Warning_: Not all relays support this! See below. Help contribute yours to help as well!
+
+_Note_: You should not/cannot send the text of the notification itself in this, to prevent spam, the actual notification message should be loaded when/if a user clicks thru to an app. 
+
 Unfortunately, email is probably the best option, but requires relay operators to opt in `require('gun/lib/email').send({subject: "", text: "", from: "", to: ""}, cb)` with `npm install emailjs` added on relay and `ENV` params set for `process.env.EMAIL` `process.env.EMAIL_KEY` `process.env.EMAIL_HOST` and (with gmail, last tried) only works with a special app key. If we get more people to opt into providing one of their emails as a proxy for sending notifications out, this could create a free notification service but MUST be limited to ~1 notification per day by default (user opt in/out frequency) that groups all notifications. Also note, that email notification seems delayed on some devices too.
 
 It may be worth looking into operators opting into providing SMS notifications that group and link to app notifications next.
