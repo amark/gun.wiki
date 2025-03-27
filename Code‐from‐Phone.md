@@ -2,7 +2,9 @@
 
 ![CfP_Hero_v6A](https://github.com/user-attachments/assets/4835cf81-3b4e-4fd8-836d-44a6a8cf1894)
 
-We love keyboards, but sometimes we're on the go and don't have our laptop, or its just easier to pull out our phone...so wouldn't it be super nice to have an epic mobile code editor that's fun to use? **🤳 Code from Phone (CfP)** reimagines coding as a fun, calculator-like experience. Instead of typing every character on a cramped keyboard, you tap buttons and drag modular “bricks” to form code. This lets you focus on the logic of your program rather than the mechanics of typing while always preserving the full fidelity of your code under the hood.
+We love keyboards, but sometimes we're on the go and don't have our laptop, or its just easier to pull out our phone...so wouldn't it be super nice to have an epic mobile code editor that's fun to use?
+
+**🤳 Code from Phone (CfP)** reimagines coding as a fun, calculator-like experience. Instead of typing every character on a cramped keyboard, you tap buttons and drag modular “bricks” to form code. This lets you focus on the logic of your program rather than the mechanics of typing while always preserving the full fidelity of your code under the hood.
 
 ## 1. Introduction
 
