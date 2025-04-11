@@ -30,7 +30,7 @@ or in pseudocode
 
 ```js
 n > 999 ? ->  
-n = n | 2 + 10
+n = n | 0 + 10
 odd ? odd = ! @
 odd = .
 ordinal = ordinal | 0 + 1
