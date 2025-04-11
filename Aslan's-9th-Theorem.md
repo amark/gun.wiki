@@ -25,3 +25,20 @@ setTimeout(every = function(){ if(ordinal >= 9999){ return } setTimeout(every,0.
 };
 Aslan9thTheorem();
 ```
+
+or in pseudocode
+
+```js
+n > 999 ? ->  
+n = n | 2 + 10
+odd ? odd = ! @
+odd = .
+ordinal = ordinal | 0 + 1
+theorem = n - (10 * ordinal) + 5
+test = (theorem * 2) : n
+show [ordinal, n, "half with Aslan's 9th Theorem", theorem, test]
+test ? show "we were wrong!!!!" ->
+@
+```
+
+`?` is if statements, `->` means 'done'/`return` exit, `|` is `||` or, `!` `.` is `false` and `true`, `@` means **retry**/loop/`continue`, `:` means `===` equality check.
