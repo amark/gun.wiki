@@ -4,7 +4,7 @@
 
 We love keyboards, but sometimes we're on the go and don't have our laptop, or its just easier to pull out our phone...so wouldn't it be super nice to have an epic mobile code editor that's fun to use?
 
-**🤳 Code from Phone (CfP)** reimagines coding as a fun, calculator-like experience. Instead of typing every character on a cramped keyboard, you tap buttons and drag modular “bricks” to form code. This lets you focus on the logic of your program rather than the mechanics of typing while always preserving the full fidelity of your code under the hood.
+**🤳 Code from Phone (CfP)** reimagines coding as a fun, calculator-like experience. Instead of typing every character on a cramped keyboard, you tap T9 style controls & modular “bricks” to form code. This lets you focus on the logic of your program rather than the mechanics of typing while always preserving the full fidelity of your code under the hood.
 
 Here are some quick historical demo or video explainers to get started:
 
@@ -73,7 +73,7 @@ Here are some quick historical demo or video explainers to get started:
 ### 3.3 Mobile Interface Goals
 
 - **Structural Editing**  
-  - Tapping or dragging “bricks” is easier on touch screens than pinpoint text selection.  
+  - Tapping “bricks” is easier on touch screens than pinpoint text selection.  
   - Syntactic errors are harder to introduce when code is manipulated at the AST level.
 
 - **Collapsible Decorators**  
@@ -156,7 +156,7 @@ Here are some quick historical demo or video explainers to get started:
   Verify that we can easily hide or show tokens like `var`, `function`, and semicolons.
 
 - [ ] **User Interaction Model**  
-  Prototype how a user taps and drags these bricks on a phone screen.  
+  Prototype how a user taps and interacts with these bricks on a phone screen.  
   Ensure we can do basic structural edits without forcing raw text editing.
 
 - [ ] **Theming System**  
