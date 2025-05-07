@@ -6,6 +6,15 @@ We love keyboards, but sometimes we're on the go and don't have our laptop, or i
 
 **🤳 Code from Phone (CfP)** reimagines coding as a fun, calculator-like experience. Instead of typing every character on a cramped keyboard, you tap buttons and drag modular “bricks” to form code. This lets you focus on the logic of your program rather than the mechanics of typing while always preserving the full fidelity of your code under the hood.
 
+Here are some quick historical demo or video explainers to get started:
+
+ - 13:33 - What is Code? (AST as Data) https://vimeo.com/208899228?share=copy#t=813.985
+ - 31:09 - What is Code from Phone? (aka: Tactile Spatial Programming: Syntaxless Code) https://vimeo.com/208899228?share=copy#t=1869.677
+ - 2022 Mark X Intro Thread https://x.com/marknadal/status/1555964368596004864
+ - Nov 2022 Mark Intros @aethiop_io https://x.com/marknadal/status/1587593752100700162
+ - Oct 2024 Mark X Update https://x.com/marknadal/status/1850289663585792226
+ - Dec 2024 @aethiop_io AI Podcast https://x.com/marknadal/status/1865633040246165535
+
 ## 1. Introduction
 
 ### 1.1 Developer-Focused Overview
