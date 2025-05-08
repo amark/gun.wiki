@@ -15,6 +15,8 @@ Here are some quick historical demo or video explainers to get started:
  - Oct 2024 Mark X Update https://x.com/marknadal/status/1850289663585792226
  - Dec 2024 @aethiop_io AI Podcast https://x.com/marknadal/status/1865633040246165535
 
+The source code for it is being *temporarily* held at https://github.com/eraeco/joy/blob/master/the/examples/toy.html .
+
 ## 1. Introduction
 
 ### 1.1 Developer-Focused Overview
