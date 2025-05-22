@@ -17,6 +17,8 @@ Here are some quick historical demo or video explainers to get started:
 
 The source code for it is being *temporarily* held at https://github.com/eraeco/joy/blob/master/the/examples/toy.html .
 
+Please message Mark on X to be added to the group chat. 
+
 ## 1. Introduction
 
 ### 1.1 Developer-Focused Overview
