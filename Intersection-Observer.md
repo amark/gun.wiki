@@ -10,6 +10,6 @@ The boxes are still "in memory" in SecureRender, but note: These in-memory boxes
 
 Note that infinity scroll or streaming will have to be supported, so whether these boxes are getting memory swapped by Book or streaming via GUN etc. ultimately doesn't matter.
 
-A good approach to start is probably creating a non-SecureRender self-contained testing demo that generates X random number of DIVs that you then render their top/bottom visibility status in an animation loop so you get the "feel" of how Intersection Observer works, etc. no dependencies other than plain vanilla HTML/JS, as concise code as possible, and you then work on perfecting the DOM removal/re-injection buffering to be as silky smooth as possible. Then once this is demo-able and working we do stage 2 of integrating it into SecureRender.
+A good approach to start is probably creating a non-SecureRender self-contained testing demo that generates X random number of DIVs that you then render their top/bottom visibility status in an animation loop so you get the "feel" of how Intersection Observer works, etc. no dependencies other than plain vanilla HTML/JS, as concise code as possible, and you then work on perfecting the DOM removal/re-injection buffering to be as silky smooth as possible. Then once this is demo-able and working we do stage 2 of integrating it into SecureRender. Especially beware of testing boxes in different layout configurations, with different nesting/parent combinations, etc.
 
 Happy to answer any Qs or jump on a call, etc.
