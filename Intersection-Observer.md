@@ -13,3 +13,65 @@ Note that infinity scroll or streaming will have to be supported, so whether the
 A good approach to start is probably creating a non-SecureRender self-contained testing demo that generates X random number of DIVs that you then render their top/bottom visibility status in an animation loop so you get the "feel" of how Intersection Observer works, etc. no dependencies other than plain vanilla HTML/JS, as concise code as possible, and you then work on perfecting the DOM removal/re-injection buffering to be as silky smooth as possible. Then once this is demo-able and working we do stage 2 of integrating it into SecureRender. Especially beware of testing boxes in different layout configurations, with different nesting/parent combinations, etc.
 
 Happy to answer any Qs or jump on a call, etc.
+
+ ## Prototypes
+
+Here is a broken & unfinished little prototype of deleting all elements before a clicked on item and snapping buffer elements to keep the clicked on item where it is at. It doesn't handle situations where earlier taller elements cause later elements a different reflow tho.
+
+```html
+<!DOCTYPE html>
+<html>
+<head><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"></head>
+<style>
+:root {
+ --bufferH: 1px;
+ --bufferW: 100px;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+div {
+    position: relative;
+    float: left;
+}
+body::before {
+    content: "";
+    display: block;
+    height: var(--bufferH);
+    width: var(--bufferW);
+    background-color: red;
+    position: relative;
+    float: left;
+    z-index: 1;
+}
+</style>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/gun/examples/jquery.js"></script>
+<script>(function(){
+    console.log("testing...");
+    var css = document.documentElement.style;
+    var rsize = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+    var rcolor = () => '#' + Math.floor(Math.random() * 16777215).toString(16);
+    function r(){
+        r.at = r.at || $(document.body);
+        r.at = $("<div></div>").css({width: rsize(100, 500), height: rsize(100, 500), background: rcolor()}).appendTo(1 > Math.random()? document.body : r.at);
+    }
+    window.onkeydown = r;
+    var i = 50; while(--i){ r() }
+
+    document.onclick = function(eve){
+        var at = $(eve.target);
+        if(!at.is('div')){ return }
+        var b = at[0].getBoundingClientRect();
+        at.prevAll().remove();
+        console.log(b);
+        $('body').css('border-top', b.y+'px solid black');
+        //css.setProperty('--bufferH', b.y+'px');
+        css.setProperty('--bufferW', b.x+'px');
+    }
+}());</script>
+</body>
+</html>
+```
