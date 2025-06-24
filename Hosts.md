@@ -5,6 +5,7 @@ Since Heroku kicked Open Source projects off the free plan, here are a list of t
  - [BuyVM](https://buyvm.net/kvm-dedicated-server-slices/) had a $2/mo unmetered bandwidth.
  - OVH had a $6/mo unmetered 250mbps server.
  - tnahosting.net possibly
+ - hetzner.com/sb/ sales
 
 Check out https://lowendbox.com/ for other potential options.
 
