@@ -18,6 +18,12 @@ in most apps... sliding between different pages results in completely different 
 
 With sliding between these "pages" nothing is actually different mechanically about them, its just the sliding is adjusting the filter criteria - it then gets SUPER powerful if then you can also sort the filter by time or popularity or etc. etc. etc.
 
+# Views
+
+this is part of the larger goal with SecureRender (now renamed to just THE game console graphics engine), the goal is that there is no such thing as apps. There is only data (from GUN), and then there are "views" for that data's media-types - which is closer to all apps being more like browser extensions, than apps.
+
+apps are just media-type "views" that are constantly running on streams/feeds of data, and when the "view" (extension / "app") sees media-type data it recognizes it then renders it. When you now apply this same concept to video games, it gets cooler: its like you're wearing many special types of glasses that give you superpowers to see new types of 3D models & objects in the game, if you take off 1 of the layers of glasses... suddenly you don't see Dragons anymore.
+
 # Metaphor
 
 from ABOVE = external/search/discovery, and from BELOW = productivity/creativity/practical as metaphors in all my UX designs. So for a game: health status at bottom of screen, goal status at top of screen. So for apps or OS: notifications / time / feed / messages come from top, while writing / editing / creating comes from below.
