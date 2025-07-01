@@ -27,3 +27,23 @@ apps are just media-type "views" that are constantly running on streams/feeds of
 # Metaphor
 
 from ABOVE = external/search/discovery, and from BELOW = productivity/creativity/practical as metaphors in all my UX designs. So for a game: health status at bottom of screen, goal status at top of screen. So for apps or OS: notifications / time / feed / messages come from top, while writing / editing / creating comes from below.
+
+and if you notice, the 0 ~ 4 degrees of separation, LEFT to RIGHT is the exact same thing as the UP DOWN metaphor. Down = closer to yourself, your thoughts, private settings, etc. & Up = further from you, discovery, world events. Same concept but just mapped to left -> right instead. (combining them is helpful tho since we can only fit so much space on 1 screen, we don't want to infinity scroll thru doom to get to our drafts, so the UP/DOWN kinda work nicely as video-game style HUD elements... search up top, create post at bottom, and then the inbetween space is scrollable and left/right helps teleport/zoom the severity of that filtering)
+
+# Combining
+
+if you're scrolling thru your feed and you see a video media-type, clicking makes it full screen.
+
+Likewise, if you're scrolling thru feed and see a "2pm lunch confirmed" you notice it is a end-to-end encrypted DM media-type and it is clickable... initially it seems like it has no context, but clicking it then goes into thread view were you can scroll thru the whole chat.
+
+Likewise, if you're scrolling thru a feed and you see a blog/tweet/post media looking type, clicking will expand to load the whole thing to scroll thru (notice: when the feed is fullscreen, the item is only a preview that must not exceed 99% screen/view height, however once clicked IT then BECOMES the fullscreen, so it is scrollable. There's never sub-scrolling, only FEED of previews, then preview -> full scrolling, etc.) scrolling thru the blog you might see that each paragraph/post has its own micro-preview underneath which when clicked goes into scrollable comments which are of course just its own feed (top/down sort by popularity or time, etc., left/right sort by degree of separation, etc.)
+
+Now let's rewind. Back in private chats, there might be a micro preview above one of the DMs which indicates what it is replying to... which is again the exact same mechanic as the comments, but uses it to indicate a more direct threading than the time-sorted "feed" of the DM.
+
+Micro-previews generally should not be displayed, unless the media-type is hovered or center of focus. so I'm kinda imagining the Feed of Media-Types having a slight (ever so tiny) magnifying effect as previews comes into focus/center-of-view where then the micro-preview metadata kinda fade/peeks into view to show time of post, what it was responding to, that there are comments responding to it, etc.
+ 
+This illustrates even from a design standpoint everything follows the same type of design rules, there's only 3 "types" of things: micro-previews, previews, full-screen (which then once something has gone from preview to fullscreen mode it is scrollable, and its micro-previews are now previews, which when clicked, become fullscreen and their micro-previews are previews, etc. etc. etc. loop loop loop).
+
+Now a preview can be a preview of a game, and when clicked, it becomes fullscreen and is "scrollable" in its own special way (1st person), vs say... a video having a preview and when clicked becomes fullscreen and is "scrollable" (fast forwarding, etc.)
+
+This is how we escape sub-scrolling views && when expanded into this FEED&preview + Filtering, we get super rich, super expressive, super consistent & therefore predictive -> intuitive interface navigation of just about any type of media-type , system, information!
