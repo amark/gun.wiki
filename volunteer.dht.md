@@ -4,6 +4,7 @@
 * https://plankton-app-6qfp3.ondigitalocean.app/
 * https://gun.defucc.me/gun
 * https://relay.shogun-eco.xyz/gun
+* https://v5g5jseqhgkp43lppgregcfbvi.srv.us/gun
 
 NOTE: IF YOU HAVE ANY RELAYS PLEASE EDIT THIS PAGE AND INFORM SO IT WILL BE VERY HELPFUL
 
