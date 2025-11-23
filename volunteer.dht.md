@@ -3,6 +3,7 @@
 * https://gundb-relay-mlccl.ondigitalocean.app/gun
 * https://plankton-app-6qfp3.ondigitalocean.app/
 * https://gun.defucc.me/gun
+* https://gun.o8.is/gun
 
 NOTE: IF YOU HAVE ANY RELAYS PLEASE EDIT THIS PAGE AND INFORM SO IT WILL BE VERY HELPFUL
 
