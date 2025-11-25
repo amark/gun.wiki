@@ -5,6 +5,7 @@
 * https://gun.defucc.me/gun
 * https://gun.o8.is/gun
 * https://shogun-relay.scobrudot.dev/gun
+* https://shogun-linda-relay.scobrudot.dev/gun
 
 NOTE: IF YOU HAVE ANY RELAYS PLEASE EDIT THIS PAGE AND INFORM SO IT WILL BE VERY HELPFUL
 
