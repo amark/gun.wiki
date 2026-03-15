@@ -123,7 +123,7 @@ To learn more about the design philosophy behind THE prototype, check out this [
 
  # Music
 
-We need people who know how to do FFTs and work with browser Audio APIs!
+We need people who know how to do FFTs and work with browser Audio APIs! Here is a great explanation of [Music Theory Distilled](https://www.youtube.com/watch?v=mdEcLQ_RQPY). 
 
  # Video
 
