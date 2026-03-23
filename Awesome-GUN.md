@@ -101,7 +101,7 @@
   - Livestreaming Overlay along with Admin Interface, ala other broadcasting software controllers
 - [CIFNEW](https://github.com/SystemdSailor/CIFNEW)
   - Decentralized Career Information For NewFish, a decentralized career information sharing application.
-- [LINDA](https://github.com/scobru/shogun-linda) [live](https://linda.shogun-eco.xyz/)
+- [Linda](https://github.com/scobru/shogun-linda) [website](https://linda.shogun-eco.xyz/)
   - A decentralized chat protocol based on Signal protocol encrypted messages and GunDB for storage. ~ By [scobru](https://github.com/scobru)
 
 
