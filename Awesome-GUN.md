@@ -101,9 +101,20 @@
   - Livestreaming Overlay along with Admin Interface, ala other broadcasting software controllers
 - [CIFNEW](https://github.com/SystemdSailor/CIFNEW)
   - Decentralized Career Information For NewFish, a decentralized career information sharing application.
-- [Linda](https://github.com/scobru/shogun-linda) [website](https://linda.shogun-eco.xyz/)
+- [Shogun Linda](https://github.com/scobru/shogun-linda) [website](https://linda.shogun-eco.xyz/)
   - A decentralized chat protocol based on Signal protocol encrypted messages and GunDB for storage. ~ By [scobru](https://github.com/scobru)
-
+- [Shogun Wormhole)(https://github.com/scobru/shogun-wormhole) [website](https://wormohole.shogun-eco.xyz/)
+  - Secure P2P file transfer tool built with IPFS and GunDB. End-to-end encrypted file sharing with human-readable codes. ~ By [scobru](https://github.com/scobru)
+- [Shogun Auth](https://github.com/scobru/shogun-auth) [website](https://auth.shogun-eco.xyz/)
+  - Decentralized authentication system built on GunDB. Secure, private, and user-controlled identity management. ~ By [scobru](https://github.com/scobru)
+- [Shogun Stealth](https://github.com/scobru/shogun-stealth) [website](https://shogun-stealth.vercel.app/)
+  - Privacy-focused address system for the powered by gundb. Anonymous transactions and identity protection. ~ By [scobru](https://github.com/scobru)
+- [Shogun Space](https://github.com/scobru/shogun-space) [website](https://shogun-space.vercel.app/)
+  - Decentralized social space. Customize your profile and connect with others in a peer-to-peer network. ~ By [scobru](https://github.com/scobru)
+- [Shogun Scan](https://github.com/scobru/shogun-scan) [website](https://scan.shogun-eco.xyz/)
+  - GunDB Network Monitor. Real-time visualization of network health and mesh connectivity. ~ By [scobru](https://github.com/scobru)
+- [Shogun Tunecamp](https://github.com/scobru/shogun-tunecamp) [website](https://tunecamp.vercel.app/) [example instance](https://sudorecords.scobrudot.dev/)
+  - A decentralized music streaming platform for independent artists and labels. ~ By [scobru](https://github.com/scobru)
 
 
 ## Plugins / Helpers
