@@ -185,6 +185,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
   - Use Gun with fetch and a uri scheme. ~ By [resession](https://github.com/resession)
 - [Gunsafe (alpha API & CLI)](https://github.com/draeder/gunsafe), NPM: [Gunsafe](https://www.npmjs.com/package/gunsafe)
   - A decentralized secure vault API and CLI built on Gun chain, secured by SEA, with gunsafe vault synchronization across devices ~ By [Daniel Raeder](https://github.com/draeder)
+- [Shogun Core](https://github.com/scobru/shogun-core)
+  - A comprehensive SDK for building decentralized applications that simplifies authentication, wallet management, and decentralized data storage. ~ By [scobru](https://github.com/scobru)
 
 
 ## Framework Integrations
@@ -216,6 +218,8 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
 - [Node-RED](https://github.com/TotallyInformation/node-red-contrib-gun-db) ~ By [TotallyInformation](https://github.com/TotallyInformation)
 - [purescript-bf-gun](https://github.com/yornaath/purescript-bf-gun)
   - gundb bindings for purescript ~ by [Yornaath](https://github.com/yornaath)
+- [Shogun Starter](https://github.com/scobru/shogun-starter)
+  - TypeScript/React starter template with decentralized authentication and GunDB integration. ~ By [scobru](https://github.com/scobru)
 
 ## Alternative Implementations
 
@@ -312,6 +316,9 @@ Example on how to save a list of items in Gun, index them by name (or whatever p
     * multi-tab session syncing
     * access control using JWT access tokens and SEA certificates
 
+- [Shogun Button React](https://github.com/scobru/shogun-button-react)
+This library provides a simple yet powerful way to add multi-method authentication, account management, and real-time data synchronization to your React applications. ~ By [scobru](https://github.com/scobru)
+
 ## Snippets
 [Snippets page](https://github.com/amark/gun/wiki/Snippets) with various examples of Gun patterns/features.
 
@@ -319,6 +326,8 @@ Example on how to save a list of items in Gun, index them by name (or whatever p
 
  - [arsenal-dock](https://github.com/sjones6/arsenal-dock)
 A Docker container for running GunJS
+ - [Shogun Relay](https://github.com/scobru/shogun-relay)
+Relay server with UI dashboard, facilitating communication between decentralized nodes using GunDB and IPFS. ~ By [scobru](https://github.com/scobru)
 
 ## Defunct
 
