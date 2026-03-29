@@ -102,7 +102,7 @@
 - [CIFNEW](https://github.com/SystemdSailor/CIFNEW)
   - Decentralized Career Information For NewFish, a decentralized career information sharing application.
 - [Shogun Linda](https://github.com/scobru/shogun-linda) [website](https://linda.shogun-eco.xyz/)
-  - A decentralized chat protocol based on Signal protocol encrypted messages and GunDB for storage. ~ By [scobru](https://github.com/scobru)
+  - A decentralized chat protocol. ~ By [scobru](https://github.com/scobru)
 - [Shogun Wormhole](https://github.com/scobru/shogun-wormhole) [website](https://wormhole.shogun-eco.xyz/)
   - Secure P2P file transfer tool built with IPFS and GunDB. End-to-end encrypted file sharing with human-readable codes. ~ By [scobru](https://github.com/scobru)
 - [Shogun Auth](https://github.com/scobru/shogun-auth) [website](https://auth.shogun-eco.xyz/)
