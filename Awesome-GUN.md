@@ -227,6 +227,7 @@ Tag, untag, filter and find intersects on nodes  ~ By [Stefdv](https://github.co
 - Java: [JGUN](https://github.com/ChronosX88/JGUN), [Gun.Java](https://github.com/anubiann00b/Gun.Java) (not implemented fully)  
 - Python: [PyGUNDB](https://github.com/xmonader/pygundb)  
 - Golang: [GUNDB Port Go](https://github.com/miguelmota/gundb-port-go), [Esgopeta](https://github.com/cretz/esgopeta)
+- Rust: [BEAM](https://github.com/guan-tends/beam)
  
 ## Storage Adapters
 
